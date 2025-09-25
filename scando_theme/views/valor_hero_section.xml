@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Valor Educational Hero Section - Astonishing &amp; Clean -->
+    <template id="s_valor_hero_section" name="Valor Educational Hero">
+        <section class="ve-hero-wrapper" data-snippet="s_valor_hero_section" data-name="Valor Educational Hero">
+            <!-- Animated Background Elements -->
+            <div class="ve-hero-bg-elements">
+                <div class="ve-floating-element ve-element-1"></div>
+                <div class="ve-floating-element ve-element-2"></div>
+                <div class="ve-floating-element ve-element-3"></div>
+                <div class="ve-gradient-orb ve-orb-1"></div>
+                <div class="ve-gradient-orb ve-orb-2"></div>
+            </div>
+            
+            <!-- Main Content -->
+            <div class="container">
+                <div class="row align-items-center min-vh-80">
+                    <div class="col-lg-6 mb-5 mb-lg-0">
+                        <!-- Institution Badge -->
+                        <div class="ve-institution-badge">
+                            <div class="ve-badge-icon">🎓</div>
+                            <div class="ve-badge-content">
+                                <span class="ve-badge-title">Valor Egypt</span>
+                                <span class="ve-badge-subtitle">Educational Excellence</span>
+                            </div>
+                        </div>
+                        
+                        <!-- Main Heading -->
+                        <h1 class="ve-main-title">
+                            <span class="ve-title-super">Master</span>
+                            <span class="ve-title-primary">Clinical Research</span>
+                            <span class="ve-title-accent">Excellence</span>
+                        </h1>
+                        
+                        <!-- Subtitle -->
+                        <p class="ve-subtitle">
+                            Transform your career with industry-leading clinical research training designed for healthcare professionals who demand excellence.
+                        </p>
+                        
+                        <!-- Action Buttons -->
+                        <div class="ve-actions">
+                            <a href="/event" class="ve-btn-primary">
+                                <span class="ve-btn-text">Explore Programs</span>
+                                <div class="ve-btn-icon">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                                        <path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </div>
+                            </a>
+                            <a href="/contactus" class="ve-btn-secondary">
+                                <span class="ve-btn-text">Book Consultation</span>
+                            </a>
+                        </div>
+                        
+                        <!-- Trust Indicators -->
+                        <div class="ve-trust-indicators">
+                            <div class="ve-trust-item">
+                                <div class="ve-trust-number">500+</div>
+                                <div class="ve-trust-label">Certified Professionals</div>
+                            </div>
+                            <div class="ve-trust-item">
+                                <div class="ve-trust-number">98%</div>
+                                <div class="ve-trust-label">Success Rate</div>
+                            </div>
+                            <div class="ve-trust-item">
+                                <div class="ve-trust-number">15+</div>
+                                <div class="ve-trust-label">Years Experience</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Visual Content -->
+                    <div class="col-lg-6">
+                        <div class="ve-visual-container">
+                            <!-- Animated Learning Icon -->
+                            <div class="ve-learning-visual">
+                                <div class="ve-book-stack">
+                                    <div class="ve-book ve-book-1"></div>
+                                    <div class="ve-book ve-book-2"></div>
+                                    <div class="ve-book ve-book-3"></div>
+                                </div>
+                                <div class="ve-graduation-cap">
+                                    <div class="ve-cap-base"></div>
+                                    <div class="ve-cap-top"></div>
+                                    <div class="ve-tassel"></div>
+                                </div>
+                                <div class="ve-knowledge-particles">
+                                    <div class="ve-particle"></div>
+                                    <div class="ve-particle"></div>
+                                    <div class="ve-particle"></div>
+                                    <div class="ve-particle"></div>
+                                    <div class="ve-particle"></div>
+                                </div>
+                            </div>
+                            
+                            <!-- Accreditation Badges -->
+                            <div class="ve-accreditation-badges">
+                                <div class="ve-accred-badge">
+                                    <div class="ve-accred-icon">🏆</div>
+                                    <span class="ve-accred-text">Accredited</span>
+                                </div>
+                                <div class="ve-accred-badge">
+                                    <div class="ve-accred-icon">🌟</div>
+                                    <span class="ve-accred-text">Excellence</span>
+                                </div>
+                                <div class="ve-accred-badge">
+                                    <div class="ve-accred-icon">🎯</div>
+                                    <span class="ve-accred-text">Certified</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </template>
+</odoo>

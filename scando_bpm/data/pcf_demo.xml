@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <record id="demo_pcf_1" model="pcf">
+            <field name="name">APQC PCF</field>
+            <field name="version">7.2.1</field>
+            <field name="industry">Cross Industry</field>
+        </record>
+    </data>
+</odoo>

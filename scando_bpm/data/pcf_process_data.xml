@@ -1,0 +1,2458 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Description: PCF Process master data -->
+<!-- Version: 1.0 -->
+<!-- Last Updated: 2024-03-07 -->
+<odoo>
+    <data noupdate="1">
+        <!-- Category 1: Vision and Strategy Processes -->
+        <record id="pcf_process_1" model="pcf.process">
+            <field name="name">Assess the external environment</field>
+            <field name="reference">010101</field>
+            <field name="description">Assessing all forces, entities, and systems that are external to an organization but can affect its operation. Analyze far-reaching currents in the macroeconomic situation, assess the competition, evaluate technological changes, and identify societal as well as ecological issues of concern. Create a big-picture understanding of externalities, with sufficient depth across individual aspects.</field>
+            <field name="group_id" ref="pcf_group_1"/>
+        </record>
+
+        <record id="pcf_process_2" model="pcf.process">
+            <field name="name">Survey market and determine customer needs and wants</field>
+            <field name="reference">010102</field>
+            <field name="description">Examining the market to identify customer required solutions. Assess the relevant market(s) to determine the products/services that are needed or wanted by customers. Carry out quantitative and qualitative analyses to capture and investigate products/services. Employ creative techniques that allow for a closer appreciation of the customer, and design relevant solutions.</field>
+            <field name="group_id" ref="pcf_group_1"/>
+        </record>
+
+		<record id="pcf_process_3" model="pcf.process">
+			<field name="name">Assess the internal environment</field>
+			<field name="reference">010103</field>
+			<field name="description">Undertaking a review of the organization's in-house skills and resources in order to create a big-picture understanding of internal capacities. Assess the organization's capabilities in order to advance the advantageous and weed out the detrimental aspects. Identify synergic associations within the backdrop of the forces and players active in the market, and take into account all externalities.</field>
+			<field name="group_id" ref="pcf_group_1" />
+		</record>
+
+		<record id="pcf_process_4" model="pcf.process">
+			<field name="name">Establish strategic vision</field>
+			<field name="reference">010104</field>
+			<field name="description">Establishing the organization's long-term vision as a strategic positioning and engagement of stakeholders. Institute the vision by creating strategic orientations of all stakeholders. Understand the strategy development frameworks in this context.</field>
+			<field name="group_id" ref="pcf_group_1" />
+		</record>
+
+		<record id="pcf_process_5" model="pcf.process">
+			<field name="name">Conduct organization restructuring opportunities</field>
+			<field name="reference">010105</field>
+			<field name="description">Examining the scope and contingencies for restructuring based on market situation and internal realities. Map the market forces over which any and all probabilities can be probed for utility and viability. Once the restructuring options have been analyzed and the due-diligence performed, execute the deal. Consider seeking professional services for assistance in formalizing these opportunities.</field>
+			<field name="group_id" ref="pcf_group_1" />
+		</record>
+
+		<record id="pcf_process_6" model="pcf.process">
+			<field name="name">Develop overall mission statement</field>
+			<field name="reference">010201</field>
+			<field name="description">Establishing an overarching, compact statement that concisely underscores the mission of the organization. Define and communicate a clear and succinct mission statement, which encapsulates how the organization aims to proceed in order to Establish a strategic vision [10020]. Solicit critical inputs from senior management and strategy executives, and collaborate with marketing or personnel from allied functions.</field>
+			<field name="group_id" ref="pcf_group_2" />
+		</record>
+
+		<record id="pcf_process_7" model="pcf.process">
+			<field name="name">Define and evaluate strategic options to achieve the mission</field>
+			<field name="reference">010202</field>
+			<field name="description">Assessing sets of strategic decisions designed to drive the organization's long-term objectives. Identify various strategies concerning core functional areas. Appraise strategic options in light of auxiliary decision frameworks that ensure smooth functioning, the advancement of functional efficiencies, and vitality. Involve senior management executives, especially strategy and/or business unit personnel, with need-based consultative assistance from professional services providers.</field>
+			<field name="group_id" ref="pcf_group_2" />
+		</record>
+
+		<record id="pcf_process_8" model="pcf.process">
+			<field name="name">Set/Develop long-term enterprise strategy</field>
+			<field name="reference">010203</field>
+			<field name="description">Developing a strategy for the achievement of business goals over the distant future. Adopt one of the strategic options for realizing its mission over the long term. Enlist senior management executives, comprising strategy and/or business unit personnel.</field>
+			<field name="group_id" ref="pcf_group_2" />
+		</record>
+
+		<record id="pcf_process_9" model="pcf.process">
+			<field name="name">Coordinate and align cross-functional and process strategies</field>
+			<field name="reference">010204</field>
+			<field name="description">Aligning the approach and method of individual units, departments, systems, and operations within the organization, in accordance with the larger strategic course adopted. Employ the organization's strategic path to guide the functions, divisions, and operations. Calibrate the plan and method of each functional area, as well as the processes therein, to Select the long-term business strategy [10039].</field>
+			<field name="group_id" ref="pcf_group_2" />
+		</record>
+
+		<record id="pcf_process_10" model="pcf.process">
+			<field name="name">Create organizational design</field>
+			<field name="reference">010205</field>
+			<field name="description">Formulating a design for the organization's resources that allow it to meet its objectives. Develop a new framework for molding the organization's various processes into a coherent and seamless whole.</field>
+			<field name="group_id" ref="pcf_group_2" />
+		</record>
+
+		<record id="pcf_process_11" model="pcf.process">
+			<field name="name">Develop and set organizational objectives</field>
+			<field name="reference">010206</field>
+			<field name="description">Developing overall goals for the organization that help in accomplishing its mission. Formulate organization-wide targets in the near to middle term, which will accumulate and propel the organization to realize its long-term objectives, as outlined in Develop an overall mission statement [10037]. Enlist business unit heads or equivalent personnel, in close collaboration with senior management executives.</field>
+			<field name="group_id" ref="pcf_group_2" />
+		</record>
+
+		<record id="pcf_process_12" model="pcf.process">
+			<field name="name">Formulate business unit strategies</field>
+			<field name="reference">010207</field>
+			<field name="description">Charting a strategic course for business units in order to leverage opportunities, sidestep hurdles, and create synergies among each other. Create strategic road maps for the organization's units--in light of their individual resources and requirements, as well as their relationships with other business units--to achieve organizational goals.</field>
+			<field name="group_id" ref="pcf_group_2" />
+		</record>
+
+		<record id="pcf_process_13" model="pcf.process">
+			<field name="name">Develop customer experience strategy</field>
+			<field name="reference">010208</field>
+			<field name="description">Defining a roadmap to meet customer expectations while considering how it will affect the business.</field>
+			<field name="group_id" ref="pcf_group_2" />
+		</record>
+
+		<record id="pcf_process_14" model="pcf.process">
+			<field name="name">Communicate strategies internally and externally</field>
+			<field name="reference">010209</field>
+			<field name="description">Conveying planned procedures and methods to both internal departments and external stakeholders like customers, suppliers, etc., in an effective manner based on organizational objective.</field>
+			<field name="group_id" ref="pcf_group_2" />
+		</record>
+
+		<record id="pcf_process_15" model="pcf.process">
+			<field name="name">Develop strategic initiatives</field>
+			<field name="reference">010301</field>
+			<field name="description">Developing strategic projects that help fulfill long-term goals. Develop time-bound projects that are discretionary in nature and lie beyond the scope of the organization's routine operations.</field>
+			<field name="group_id" ref="pcf_group_3" />
+		</record>
+
+		<record id="pcf_process_16" model="pcf.process">
+			<field name="name">Evaluate strategic initiatives</field>
+			<field name="reference">010302</field>
+			<field name="description">Examining projects of strategic significance that lie outside the purview of the organization's routine operations. Closely analyze strategic initiatives for their applicability and feasibility, given the organization's vision.</field>
+			<field name="group_id" ref="pcf_group_3" />
+		</record>
+
+		<record id="pcf_process_17" model="pcf.process">
+			<field name="name">Select strategic initiatives</field>
+			<field name="reference">010303</field>
+			<field name="description">Selecting relevant projects of strategic significance that create opportunities for the organization to realize its long-term objectives, on the basis of their suitability to the organization's constraints and reality. Select from the process Evaluate strategic initiatives [10058], based on their applicability and feasibility for the organization. Enlist senior management, especially strategy personnel.</field>
+			<field name="group_id" ref="pcf_group_3" />
+		</record>
+
+		<record id="pcf_process_18" model="pcf.process">
+			<field name="name">Establish high-level measures</field>
+			<field name="reference">010304</field>
+			<field name="description">Devising measures to examine strategic projects. Formulate evaluation criteria to assess the strategic initiatives for the level of impact.</field>
+			<field name="group_id" ref="pcf_group_3" />
+		</record>
+
+		<record id="pcf_process_19" model="pcf.process">
+			<field name="name">Execute strategic initiatives</field>
+			<field name="reference">010305</field>
+			<field name="description">Successfully implement strategic initiatives. Execution of strategy is also defined as the process of implementing logical set of connected activities by an organization to make a strategy work.</field>
+			<field name="group_id" ref="pcf_group_3" />
+		</record>
+
+		<record id="pcf_process_20" model="pcf.process">
+			<field name="name">Review execution of strategic initiatives</field>
+			<field name="reference">010306</field>
+			<field name="description">Periodic review of initiatives based performance, conditions, and marketplace response.</field>
+			<field name="group_id" ref="pcf_group_3" />
+		</record>
+
+		<record id="pcf_process_21" model="pcf.process">
+			<field name="name">Refine strategic initiatives and project plans as needed</field>
+			<field name="reference">010307</field>
+			<field name="description">Performing required updates to strategic initiatives based upon changes in the marketplace or performance.</field>
+			<field name="group_id" ref="pcf_group_3" />
+		</record>
+
+		<record id="pcf_process_22" model="pcf.process">
+			<field name="name">Develop business models</field>
+			<field name="reference">010401</field>
+			<field name="description">Creating an economic model that describes the goals of an organization and the business processes needed to achieve those goals. This involves information gathering, securing necessary approvals and authorizations, integrating with preexisting models, including the general business concept [10002] and business strategy [10015], and formally accepting the model as the basis for organization's day-to-day operations.</field>
+			<field name="group_id" ref="pcf_group_4" />
+		</record>
+
+		<record id="pcf_process_23" model="pcf.process">
+			<field name="name">Maintain business models</field>
+			<field name="reference">010402</field>
+			<field name="description">Revising and updating business models to reflect the changes in the marketed services, product inventory, market behavior, available resources or accrued expenses. Determine how and when to modify the accepted business model in response to incoming feedback.</field>
+			<field name="group_id" ref="pcf_group_4" />
+		</record>
+
+		<record id="pcf_process_24" model="pcf.process">
+			<field name="name">Establish business model governance</field>
+			<field name="reference">010403</field>
+			<field name="description">Creating and implementing a strategy, responsibilities and control mechanisms for managing business models that are timely, efficient and cost-effective.</field>
+			<field name="group_id" ref="pcf_group_4" />
+		</record>
+
+		<record id="pcf_process_25" model="pcf.process">
+			<field name="name">Manage product and service portfolio</field>
+			<field name="reference">020101</field>
+			<field name="description">Managing a portfolio of product/service offerings to take advantage of shifts in the market expectations, all the while coordinating with the overall business strategy. Revisit the product/service portfolio in light of market opportunities, and overhaul it to capture value created by these opportunities. Identify gaps between current offerings and the market expectations to direct the organization's R&amp;D activity. Create new solutions, and revise or retire existing ones so that the revamped portfolio aligns with Develop a business strategy [10015].</field>
+			<field name="group_id" ref="pcf_group_5"/>
+		</record>
+
+		<record id="pcf_process_26" model="pcf.process">
+			<field name="name">Manage product and service life cycle</field>
+			<field name="reference">020102</field>
+			<field name="description">Manage the introduction and withdrawal of products/services. Administer associated changes, namely measuring the performance of new solution offerings and the revision of master files in the archives.</field>
+			<field name="group_id" ref="pcf_group_5"/>
+		</record>
+
+		<record id="pcf_process_27" model="pcf.process">
+			<field name="name">Manage patents, copyrights, and regulatory requirements</field>
+			<field name="reference">020103</field>
+			<field name="description">Determining the attributes necessary to protect and safeguard intellectual assets, maximize the value of IP assets through streamlined process, and collaboration between departments. Focus on needs to safeguard, critical assets, and assets' value.</field>
+			<field name="group_id" ref="pcf_group_5"/>
+		</record>
+
+		<record id="pcf_process_28" model="pcf.process">
+			<field name="name">Manage product and service master data</field>
+			<field name="reference">020104</field>
+			<field name="description">Controlling/authorizing to enable services' and products' data and other critical data of these functions through a well secured storage and accessibility processes backed by siloed applications/IT systems.</field>
+			<field name="group_id" ref="pcf_group_5"/>
+		</record>
+
+		<record id="pcf_process_29" model="pcf.process">
+			<field name="name">Perform discovery research</field>
+			<field name="reference">020201</field>
+			<field name="description">Coordinating R&amp;D activity to identify new technologies to integrate into the revamped portfolio of products/services. Conduct early-stage R&amp;D activity to close gaps between existing solution offerings and changing market expectations. Triangulate appropriate technologies that can support the development of a revised product/service portfolio.</field>
+			<field name="group_id" ref="pcf_group_6"/>
+		</record>
+
+		<record id="pcf_process_30" model="pcf.process">
+			<field name="name">Generate new product/service concepts</field>
+			<field name="reference">020202</field>
+			<field name="description">Producing and defining ideologies for new product/service offerings.</field>
+			<field name="group_id" ref="pcf_group_6"/>
+		</record>
+
+		<record id="pcf_process_31" model="pcf.process">
+			<field name="name">Define product/service development requirements</field>
+			<field name="reference">020203</field>
+			<field name="description">Encompassing the identification and capture of new product/service requirements or potential improvements to current products/services. Collaborating with members of the supply chain to ensure the feasibility of what is being defined in the requirements. For example, a product with manufacturing requirements that supply chain cannot currently fulfill requires a corporate decision to either upgrade manufacturing capabilities or abandon the new product. Enterprise-level effects and needs must be considered. Depending on the nature of the final product or service, these requirements are often defined as a set of abilities, such as availability or reliability, that influence product development decisions.</field>
+			<field name="group_id" ref="pcf_group_6"/>
+		</record>
+
+		<record id="pcf_process_32" model="pcf.process">
+			<field name="name">Design and prototype products and services</field>
+			<field name="reference">020301</field>
+			<field name="description">Sketching and standardizing product and service based on the market. Analyze the data market competitiveness and innovation attained for the product and service development.</field>
+			<field name="group_id" ref="pcf_group_7"/>
+		</record>
+
+		<record id="pcf_process_33" model="pcf.process">
+			<field name="name">Test market for new or revised products and services</field>
+			<field name="reference">020302</field>
+			<field name="description">Expanding on the marketplace analysis that took place earlier in the product development lifecycle by testing the market against offerings. The results from this in-depth analysis will help the organization finalize product/service characteristics and technical requirements and also identify any needed changes in the manufacturing and delivery processes that support market delivery. To prepare a detailed market study that accounts for any changes in the global environment, the organization may want to conduct a series of interviews, workshops, and focus groups with potential and existing customers.</field>
+			<field name="group_id" ref="pcf_group_7"/>
+		</record>
+
+		<record id="pcf_process_34" model="pcf.process">
+			<field name="name">Prepare for production/service delivery</field>
+			<field name="reference">020303</field>
+			<field name="description">Devising business plans and procedures for manufacturing/operations/production and delivery of services offered by the organization. Further in general terms the total amount of output that the manufacturing department is responsible to produce for each period.</field>
+			<field name="group_id" ref="pcf_group_7"/>
+		</record>
+
+		<record id="pcf_process_35" model="pcf.process">
+			<field name="name">Perform customer and market intelligence analysis</field>
+			<field name="reference">030101</field>
+			<field name="description">Gathering intelligence on the market and customers. Closely examine the inherent attributes and collective behavior of the various market and customer segments. Track trends in the market. Determine what drives the customers to make purchasing decisions in order to identify opportunities in the market.</field>
+			<field name="group_id" ref="pcf_group_8" />
+		</record>
+
+		<record id="pcf_process_36" model="pcf.process">
+			<field name="name">Evaluate and prioritize market opportunities</field>
+			<field name="reference">030102</field>
+			<field name="description">Appraising market opportunities by quantifying and subjecting them to prioritization, as well as validation tests. Closely examine the market opportunities that have been identified by Perform customer and market intelligence analysis [10106]. Triangulate those opportunities to capitalize by finding a fit between identified opportunities and the composite of organizational capabilities and business strategy.</field>
+			<field name="group_id" ref="pcf_group_8" />
+		</record>
+
+		<record id="pcf_process_37" model="pcf.process">
+			<field name="name">Define offering and customer value proposition</field>
+			<field name="reference">030201</field>
+			<field name="description">Refining the attributes of organizational offerings to define their value proposition for the customer. Clearly define the suite of offerings in terms of the value delivered, from the perspective of what the customer desires. Validate the benefits delivered to the customers against target market segments, using techniques such as minimum viable product. Position brands for the respective products/services, in line with their unique value proposition and aligned with customers needs.</field>
+			<field name="group_id" ref="pcf_group_9" />
+		</record>
+
+		<record id="pcf_process_38" model="pcf.process">
+			<field name="name">Define pricing strategy</field>
+			<field name="reference">030202</field>
+			<field name="description">Creating a pricing strategy and mechanism that aligns with the benefits of the products/services, as perceived by customers. Chart a strategic course and a methodology that can guide the pricing of products/services. Draw heavily from the customer value proposition, and balance the expectations of different divisions inside the organization, while delivering the maximum ROI.</field>
+			<field name="group_id" ref="pcf_group_9" />
+		</record>
+
+		<record id="pcf_process_39" model="pcf.process">
+			<field name="name">Define and manage channel strategy</field>
+			<field name="reference">030203</field>
+			<field name="description">Establishing all the activities needed to identify the appropriate channels to market to different customer segments as defined in Determine target segments [10117]. This involves finding channel partners, ensuring that the channels align with organizational strategy for each segment, and the final channel selection process.</field>
+			<field name="group_id" ref="pcf_group_9" />
+		</record>
+
+		<record id="pcf_process_40" model="pcf.process">
+			<field name="name">Analyze and manage channel performance</field>
+			<field name="reference">030204</field>
+			<field name="description">Monitoring marketing and distribution efforts of all channels individually and as a network. Re-distribute or add resources to channels that perform better than expected. Purge or consolidate under-performing channels, and find more promising replacements.</field>
+			<field name="group_id" ref="pcf_group_9" />
+		</record>
+
+		<record id="pcf_process_41" model="pcf.process">
+			<field name="name">Develop marketing communication strategy</field>
+			<field name="reference">030205</field>
+			<field name="description">Establishing marketing communications that deliver promotional messages, in a coordinated way, through multiple marketing channels, such as print, radio, television, direct mail, online or mobile advertising, email, social media or personal selling.</field>
+			<field name="group_id" ref="pcf_group_9" />
+		</record>
+
+		<record id="pcf_process_42" model="pcf.process">
+			<field name="name">Design and manage customer loyalty program</field>
+			<field name="reference">030206</field>
+			<field name="description">Creating and managing a customer loyalty program. The loyalty program is a key part of marketing, with an elaborate strategy and process for acquiring, retaining, and engaging with members. Members are engaged and acquainted to the loyalty program, thus growing relationship and adding value through the program.</field>
+			<field name="group_id" ref="pcf_group_9" />
+		</record>
+
+		<record id="pcf_process_43" model="pcf.process">
+			<field name="name">Establish goals, objectives, and measures for products/services by channel/segment</field>
+			<field name="reference">030301</field>
+			<field name="description">Determining what to achieve by marketing. Create qualitative and quantitative targets. Establish metrics to track performance (for individual Market segments [10109] and Channels for target segments [10129]). Enlist the head of marketing to determine marketing priorities and the related measures. (The decision in establishing these goals, objectives, and metrics is founded in Develop marketing strategy [10102] and takes cues from current priorities and organizational strategy.)</field>
+			<field name="group_id" ref="pcf_group_10" />
+		</record>
+
+		<record id="pcf_process_44" model="pcf.process">
+			<field name="name">Establish marketing budgets</field>
+			<field name="reference">030302</field>
+			<field name="description">Creating a budget for the organization's marketing efforts, in line with the business-wide strategic outlook. Create a plan to distribute resources for achieving the marketing strategy in light of the overall business strategy. Make cost assumptions; calculate the estimated total revenue from the marketing activities against the costs/expenses of these activities. Forecast the return on investment. Attribute costs to the appropriate marketing activities such as promotional campaigns, advertising, marketing communications, PR campaigns, personnel, and office space. Enlist the financial and marketing functions.</field>
+			<field name="group_id" ref="pcf_group_10" />
+		</record>
+
+		<record id="pcf_process_45" model="pcf.process">
+			<field name="name">Develop and manage pricing</field>
+			<field name="reference">030303</field>
+			<field name="description">Determining and maintaining a pricing mechanism based on forecasted sales and that enables a pricing equilibrium for the lifecycles of products/services. Create a pricing mechanism, factoring in attributes relating to the market, customers, sales, and the cost of production. Implement this pricing mechanism over all products/services. Analyze its performance, and adjust accordingly.</field>
+			<field name="group_id" ref="pcf_group_10" />
+		</record>
+
+		<record id="pcf_process_46" model="pcf.process">
+			<field name="name">Develop and manage promotional activities</field>
+			<field name="reference">030304</field>
+			<field name="description">Conceptualizing, testing, and executing product/service/brand promotions. Once a promotion has launched, this process continues as the organization tweaks parts of the promotion or chooses to use ideas or lessons learned during the promotion in future activities. The promotion's performance according to organizational measures is also evaluated in this process. Determine early on whether you need third party help with promotion. Purchase lists, consult with social media experts, hire seasonal staff, or pay for additional research.</field>
+			<field name="group_id" ref="pcf_group_10" />
+		</record>
+
+		<record id="pcf_process_47" model="pcf.process">
+			<field name="name">Track customer management measures</field>
+			<field name="reference">030305</field>
+			<field name="description">Collating all customer-centered metrics. The objective is to create a big-picture view of the customers' mindset and their behavior pertaining to the organization's offerings.</field>
+			<field name="group_id" ref="pcf_group_10" />
+		</record>
+
+		<record id="pcf_process_48" model="pcf.process">
+			<field name="name">Analyze and respond to customer insight</field>
+			<field name="reference">030306</field>
+			<field name="description">Reviewing and responding to customer feedback. Create tickets to initiate bug fixes or to propose feature updates. Monitor and track progress.</field>
+			<field name="group_id" ref="pcf_group_10" />
+		</record>
+
+		<record id="pcf_process_49" model="pcf.process">
+			<field name="name">Develop and manage packaging strategy</field>
+			<field name="reference">030307</field>
+			<field name="description">Creating, executing, and administering a strategic road map for packaging products/services. Determine how to package products/services into finished offerings that can be directly marketed to prospective customers. Consider physicality, perishability, and shelf-life. Develop a strategy for packaging products/services. Test alternatives. Collect feedback. Refine the option chosen for execution. Have marketing, product development, and supply chain functions work together to develop sound packaging.</field>
+			<field name="group_id" ref="pcf_group_10" />
+		</record>
+
+		<record id="pcf_process_50" model="pcf.process">
+			<field name="name">Develop go-to-market strategy</field>
+			<field name="reference">030308</field>
+			<field name="description">Creation of a plan detailing how a company plans to execute a successful product release and promotion, and ultimately its sale to customers.</field>
+			<field name="group_id" ref="pcf_group_10" />
+		</record>
+
+		<record id="pcf_process_51" model="pcf.process">
+			<field name="name">Manage product marketing material</field>
+			<field name="reference">030309</field>
+			<field name="description">Creating descriptions of products that are promotional and informative in content in order to initiate and increase sales. Marketing content consists of text, and optionally, images.</field>
+			<field name="group_id" ref="pcf_group_10" />
+		</record>
+
+		<record id="pcf_process_52" model="pcf.process">
+			<field name="name">Develop sales forecast</field>
+			<field name="reference">030401</field>
+			<field name="description">Developing a sales forecast for the organization's portfolio of offerings, bearing in mind the effect of promotional events, and fine-tuning these in the context of the new forecast. Estimate the future demand for the organization's products/services by analyzing historical information and any promotional activity.</field>
+			<field name="group_id" ref="pcf_group_11" />
+		</record>
+
+		<record id="pcf_process_53" model="pcf.process">
+			<field name="name">Develop sales partner/alliance relationships</field>
+			<field name="reference">030402</field>
+			<field name="description">Cultivating an alliance of partners by identifying, analyzing, negotiating, and managing partnerships with other economic agents.</field>
+			<field name="group_id" ref="pcf_group_11" />
+		</record>
+
+		<record id="pcf_process_54" model="pcf.process">
+			<field name="name">Establish overall sales budgets</field>
+			<field name="reference">030403</field>
+			<field name="description">Setting up a financial plan for the sales function. Calculate the estimated sales revenue and costs, which helps in calculating the overall net profit. Create a sound plan for resource outlay by comparing the forecast with historical data.</field>
+			<field name="group_id" ref="pcf_group_11" />
+		</record>
+
+		<record id="pcf_process_55" model="pcf.process">
+			<field name="name">Establish sales goals and measures</field>
+			<field name="reference">030404</field>
+			<field name="description">Establishing specific quantitative and qualitative measures of realizing sales targets. Create sales targets by analyzing historical sales data and comparing the forecasts to results, in light of customer and market intelligence. Examine the performance of sales personnel in light of market opportunities. Based on this review, establish sales targets along with metrics to quantify these goals, corresponding with the overall business strategy.</field>
+			<field name="group_id" ref="pcf_group_11" />
+		</record>
+
+		<record id="pcf_process_56" model="pcf.process">
+			<field name="name">Establish customer management measures</field>
+			<field name="reference">030405</field>
+			<field name="description">Identifying the appropriate measures that can represent key attributes of the customer management function. Select measures to track customer activity, feedback, satisfaction, organizational responsiveness to customer needs, and general data on how the organization is managing customer accounts, leads, and contacts. Build on customer and market intelligence to identify metrics gauging aspects related to customer management. Select measures based on the nature of the business, the type and size of customer base, strategic goals, and the model used to structure sales and customer relationships.</field>
+			<field name="group_id" ref="pcf_group_11" />
+		</record>
+
+		<record id="pcf_process_57" model="pcf.process">
+			<field name="name">Manage leads/opportunities</field>
+			<field name="reference">030501</field>
+			<field name="description">Generating leads of prospective customers to grow the organization's business. Identify viable customers based on customer and market research. Discover leads through IT applications, cold calling, reference/network development, or other sales and business development techniques. Employ a scoring model qualify the prospective customers into leads, and prioritize them.</field>
+			<field name="group_id" ref="pcf_group_12" />
+		</record>
+
+		<record id="pcf_process_58" model="pcf.process">
+			<field name="name">Manage customers and accounts</field>
+			<field name="reference">030502</field>
+			<field name="description">Managing the customer's expectations, with the intent of responsibly increasing the sale of the organization's products/services. Create a systematic method for governing sales, using sales forecasts and customer management measures. Develop a blueprint to manage relationships with customers and the data it holds on them, as well as the sale of its products/services to these customers. Devise a recipe for handling the organization's key customers in order to manage their expectations with tact and responsibility while maximizing revenue.</field>
+			<field name="group_id" ref="pcf_group_12" />
+		</record>
+
+		<record id="pcf_process_59" model="pcf.process">
+			<field name="name">Develop and manage sales proposals, bids, and quotes</field>
+			<field name="reference">030503</field>
+			<field name="description">Understanding and refining the customer requirements as provided in a RFP (Request for Proposal) or RFI (Request for Information).  When compiling the response, they must take into consideration whether the requirements are a match with the strategic or tactical plans of the organization and whether they are able to submit a bid/proposal that is competitive based on an understanding of the offerings of other competing organizations. The next step will be to define the pricing and scheduling of the proposed solution and determine whether the proposal will be profitable for the company if accepted. The bid is then submitted and a notification of whether or not it was successful is received.</field>
+			<field name="group_id" ref="pcf_group_12" />
+		</record>
+
+		<record id="pcf_process_60" model="pcf.process">
+			<field name="name">Manage sales orders</field>
+			<field name="reference">030504</field>
+			<field name="description">Taking, receiving, processing, and acknowledging new customer orders or amendments to outstanding customer orders. Monitoring status from order receipt to customer delivery/customer invoicing.</field>
+			<field name="group_id" ref="pcf_group_12" />
+		</record>
+
+		<record id="pcf_process_61" model="pcf.process">
+			<field name="name">Manage sales partners and alliances</field>
+			<field name="reference">030505</field>
+			<field name="description">Managing the organization's partners and alliances, with the objective of maximizing revenue. Train partners regarding the organization's portfolio of products/services. Craft sales forecasts. Examine their performance. Manage all data held by the organization on these partners.</field>
+			<field name="group_id" ref="pcf_group_12" />
+		</record>
+
+		<record id="pcf_process_62" model="pcf.process">
+			<field name="name">Perform sales at physical outlets</field>
+			<field name="reference">030506</field>
+			<field name="description">Execution of sales at physical / brick and mortar locations.</field>
+			<field name="group_id" ref="pcf_group_12" />
+		</record>
+
+		<record id="pcf_process_63" model="pcf.process">
+			<field name="name">Perform field sales</field>
+			<field name="reference">030507</field>
+			<field name="description">Execution of sales within field/remote locations.  This could be any location that is not part of a headquarters location.</field>
+			<field name="group_id" ref="pcf_group_12" />
+		</record>
+
+		<record id="pcf_process_64" model="pcf.process">
+			<field name="name">Perform digital sales</field>
+			<field name="reference">030508</field>
+			<field name="description">Execution of sales in an online environment.</field>
+			<field name="group_id" ref="pcf_group_12" />
+		</record>
+
+		<record id="pcf_process_65" model="pcf.process">
+			<field name="name">Develop production and materials strategies</field>
+			<field name="reference">040101</field>
+			<field name="description">Creating strategies for production processes, as well as the process of managing materials. Define production and supply constraints. Design a blueprint of the workplace. Establish rules and regulations regarding the employees, outsourcing of services, and the expenditure to be incurred on the manufacturing capital.</field>
+			<field name="group_id" ref="pcf_group_13" />
+		</record>
+
+		<record id="pcf_process_66" model="pcf.process">
+			<field name="name">Manage demand for products</field>
+			<field name="reference">040102</field>
+			<field name="description">Forecasting demand for products using secondary research and customer feedback. Refine these forecasts. Inspect the approach used in creating forecasts, and determine its accuracy.</field>
+			<field name="group_id" ref="pcf_group_13" />
+		</record>
+
+		<record id="pcf_process_67" model="pcf.process">
+			<field name="name">Create materials plan</field>
+			<field name="reference">040103</field>
+			<field name="description">Developing a scheme that allows for advance planning for the availability of raw materials and spares. Start with an unconstrained plan, and refine based on supply chain realities by identifying critical materials required for production, checking material specifications, and collaborating with all vendors over the supply.</field>
+			<field name="group_id" ref="pcf_group_13" />
+		</record>
+
+		<record id="pcf_process_68" model="pcf.process">
+			<field name="name">Create and manage master production schedule</field>
+			<field name="reference">040104</field>
+			<field name="description">Taking care of the master production plan. The master production includes creation and implementation of the site-level production plan, as well as management of the inventory that is currently in the production process.</field>
+			<field name="group_id" ref="pcf_group_13" />
+		</record>
+
+		<record id="pcf_process_69" model="pcf.process">
+			<field name="name">Plan distribution requirements</field>
+			<field name="reference">040105</field>
+			<field name="description">Maintaining master data of finished products and inventory. Identify the requirements of finished products at the destination, as well as partner requirements. Calculate the consolidation at source. Manage replenishment planning. Create and administer a dispatch plan. Calculate load plans for destinations and partners. Manage the cost of supplying these products. Ensure effective utilization of capacity.</field>
+			<field name="group_id" ref="pcf_group_13" />
+		</record>
+
+		<record id="pcf_process_70" model="pcf.process">
+			<field name="name">Establish distribution planning constraints</field>
+			<field name="reference">040106</field>
+			<field name="description">Instituting the constraints for planning of distribution process. Create a plan that specifies every element in the distribution process from the blueprint of the distribution centers to how and when the inventory would reach the distribution centers.</field>
+			<field name="group_id" ref="pcf_group_13" />
+		</record>
+
+		<record id="pcf_process_71" model="pcf.process">
+			<field name="name">Review distribution planning policies</field>
+			<field name="reference">040107</field>
+			<field name="description">Revisiting and refurbishing the policies for planning the distribution process. Asses the distribution strategies, including how the products are to be made available and sent to different distributors. Set guidelines regarding relationships between the sources and the distribution centers.</field>
+			<field name="group_id" ref="pcf_group_13" />
+		</record>
+
+		<record id="pcf_process_72" model="pcf.process">
+			<field name="name">Develop quality standards and procedures</field>
+			<field name="reference">040108</field>
+			<field name="description">Developing standards and procedures for maintaining the quality of products/services. Establish desired quality targets. Create standardized procedures for the quality. Ensure quality specifications are effectively communicated.</field>
+			<field name="group_id" ref="pcf_group_13" />
+		</record>
+
+		<record id="pcf_process_73" model="pcf.process">
+			<field name="name">Provide sourcing governance and perform category management</field>
+			<field name="reference">040201</field>
+			<field name="description">Creating strategies for procuring materials and services from various sources, and for managing and evaluating categories. Establish a procurement process that describes the approach for obtaining products and purchasing activities. Evaluate the sources. Create sourcing relationships in order to continuously improve. Re-evaluate purchasing activities.</field>
+			<field name="group_id" ref="pcf_group_14" />
+		</record>
+
+		<record id="pcf_process_74" model="pcf.process">
+			<field name="name">Select suppliers and develop/maintain contracts</field>
+			<field name="reference">040202</field>
+			<field name="description">Evaluating supplier options to select the most effective and efficient suppliers. Validate selected suppliers. Establish and manage supplier contracts.</field>
+			<field name="group_id" ref="pcf_group_14" />
+		</record>
+
+		<record id="pcf_process_75" model="pcf.process">
+			<field name="name">Order materials and services</field>
+			<field name="reference">040203</field>
+			<field name="description">Creating and approving requisitions and distributing purchase orders accordingly. Hasten the procurement process to satisfy internal needs.</field>
+			<field name="group_id" ref="pcf_group_14" />
+		</record>
+
+		<record id="pcf_process_76" model="pcf.process">
+			<field name="name">Manage suppliers</field>
+			<field name="reference">040204</field>
+			<field name="description">Collecting and analyzing new information in order to track and rate suppliers through a supplier information management system.</field>
+			<field name="group_id" ref="pcf_group_14" />
+		</record>
+
+		<record id="pcf_process_77" model="pcf.process">
+			<field name="name">Schedule production</field>
+			<field name="reference">040301</field>
+			<field name="description">Scheduling the production of final products. Generate a detailed schedule plan. Create and release production orders and lots. Schedule the planned and unplanned maintenance orders.</field>
+			<field name="group_id" ref="pcf_group_15" />
+		</record>
+
+		<record id="pcf_process_78" model="pcf.process">
+			<field name="name">Produce/Assemble product</field>
+			<field name="reference">040302</field>
+			<field name="description">Manufacturing the product. Convert the raw materials to develop consumer-ready products. Manage the raw materials to implement the detailed production schedule. Reproduce defectives to establish and remediate cause. Ensure production optimization and benchmark performance.</field>
+			<field name="group_id" ref="pcf_group_15" />
+		</record>
+
+		<record id="pcf_process_79" model="pcf.process">
+			<field name="name">Perform quality testing</field>
+			<field name="reference">040303</field>
+			<field name="description">Executing tests to evaluate the quality of the products manufactured. Calibrate the test equipment. Conduct the actual tests. Record the results and outcomes of the quality test conducted.</field>
+			<field name="group_id" ref="pcf_group_15" />
+		</record>
+
+		<record id="pcf_process_80" model="pcf.process">
+			<field name="name">Maintain production records and manage lot traceability</field>
+			<field name="reference">040304</field>
+			<field name="description">Perpetuating the production records by systematically documenting and using it to ensure the effective management of lots. Determine the lot numbering system and its use. (The lot number enables tracking of the constituent parts, as well as labor and equipment records involved in the manufacturing of a product. It enables manufacturers and to perform quality control checks, calculate expiration dates, and issue corrections of their production output.)</field>
+			<field name="group_id" ref="pcf_group_15" />
+		</record>
+
+		<record id="pcf_process_81" model="pcf.process">
+			<field name="name">Provide logistics governance</field>
+			<field name="reference">040401</field>
+			<field name="description">Outlining the strategy for managing logistics. Translate customer requirements logistic requirements. Create an efficient logistic network and outsourcing portions of logistics activities. Design a logistics strategy that optimizes transportation costs and schedule. Define key performance indicators.</field>
+			<field name="group_id" ref="pcf_group_16" />
+		</record>
+
+		<record id="pcf_process_82" model="pcf.process">
+			<field name="name">Plan and manage inbound material flow</field>
+			<field name="reference">040402</field>
+			<field name="description">Creating and executing a strategy for all the internal activities related to the flow/transfer of inbound materials. This process includes planning inbound material receipts, managing inbound material flow, monitoring inbound delivery performance, managing the flow of returned products, controlling the quality of returned parts, and salvaging or repairing returned products.</field>
+			<field name="group_id" ref="pcf_group_16" />
+		</record>
+
+		<record id="pcf_process_83" model="pcf.process">
+			<field name="name">Operate warehousing</field>
+			<field name="reference">040403</field>
+			<field name="description">Tracking the inventory deployment. Accept and store products. Ship the products. Measure the accuracy of the inventory. Assess the performance of the outsourced logistics activities.</field>
+			<field name="group_id" ref="pcf_group_16" />
+		</record>
+
+		<record id="pcf_process_84" model="pcf.process">
+			<field name="name">Operate outbound transportation</field>
+			<field name="reference">040404</field>
+			<field name="description">Creating a plan that specifies the schedule and system for transportation and delivery of the outbound products, as well as tracking the performance of the carrier delivery system. Conduct vehicle management and processing of all carrier-related documents.</field>
+			<field name="group_id" ref="pcf_group_16" />
+		</record>
+
+		<record id="pcf_process_85" model="pcf.process">
+			<field name="name">Establish service delivery governance</field>
+			<field name="reference">050101</field>
+			<field name="description">Establishing service delivery governance through a system that manages performance, development, and direction. Allow for customer feedback on delivery satisfaction.</field>
+			<field name="group_id" ref="pcf_group_17" />
+		</record>
+
+		<record id="pcf_process_86" model="pcf.process">
+			<field name="name">Develop service delivery strategies</field>
+			<field name="reference">050102</field>
+			<field name="description">Constructing strategies that identify goals, policies, processes, and procedures in relation to service delivery. Review and validate strategies. Define the workplace layout and infrastructure.</field>
+			<field name="group_id" ref="pcf_group_17" />
+		</record>
+
+		<record id="pcf_process_87" model="pcf.process">
+			<field name="name">Manage service delivery resource demand</field>
+			<field name="reference">050201</field>
+			<field name="description">Ensuring necessary resources are maintained through monitoring pipeline, developing forecasts, and collaborating with customers. Determine skills needed for service deliver and forecast customer orders. Monitor forecasted orders and modify if where needed. Measure forecast accuracy.</field>
+			<field name="group_id" ref="pcf_group_18" />
+		</record>
+
+		<record id="pcf_process_88" model="pcf.process">
+			<field name="name">Create and manage resource plan</field>
+			<field name="reference">050202</field>
+			<field name="description">Identifying the need for and creating a resource plan. Understand resource demand and align with capacity, skills, and capabilities. Enlist suppliers and partners to supplement needed skills and capabilities. Monitor and manage capabilities and skills with an eye on critical resources and supplier capacity.</field>
+			<field name="group_id" ref="pcf_group_18" />
+		</record>
+
+		<record id="pcf_process_89" model="pcf.process">
+			<field name="name">Enable service delivery resources</field>
+			<field name="reference">050203</field>
+			<field name="description">Instituting training to enable resources to provide service delivery to the customer. Develop a training plan. Create materials that provide for operation and technical training. Schedule, perform, and evaluate training.</field>
+			<field name="group_id" ref="pcf_group_18" />
+		</record>
+
+		<record id="pcf_process_90" model="pcf.process">
+			<field name="name">Initiate service delivery</field>
+			<field name="reference">050301</field>
+			<field name="description">Collaborating with the customer to understand service needs. Review, understand, and modify the delivery scope with the organization needs of the customer in mind. Confirm readiness and identify, select, and assign resources. Plan for service delivery.</field>
+			<field name="group_id" ref="pcf_group_19" />
+		</record>
+
+		<record id="pcf_process_91" model="pcf.process">
+			<field name="name">Execute service delivery</field>
+			<field name="reference">050302</field>
+			<field name="description">Carrying out service delivery to the customer by creating and deploying the necessary solution. Analyze need and create a solution. Validate the solution and make changes if needed. Obtain approval to build/buy solution and then deploy solution to customer.</field>
+			<field name="group_id" ref="pcf_group_19" />
+		</record>
+
+		<record id="pcf_process_92" model="pcf.process">
+			<field name="name">Complete service delivery</field>
+			<field name="reference">050303</field>
+			<field name="description">Implementing final steps to complete service delivery to the customer. Evaluate success through project review, complete finance activities, and confirm delivery. Release resources and manage completion by harvesting knowledge and systems by archiving records.</field>
+			<field name="group_id" ref="pcf_group_19" />
+		</record>
+
+		<record id="pcf_process_93" model="pcf.process">
+			<field name="name">Define customer service requirements across the enterprise</field>
+			<field name="reference">060101</field>
+			<field name="description">Defining a set of behaviors, skills, and policies needed to provide customer service effectively across the enterprise.</field>
+			<field name="group_id" ref="pcf_group_20" />
+		</record>
+
+		<record id="pcf_process_94" model="pcf.process">
+			<field name="name">Define customer service experience</field>
+			<field name="reference">060102</field>
+			<field name="description">Communicating to the customer service resources what is expected when engaging the customer. Relate service level expectations to the workforce. Ensure positive customer experience.</field>
+			<field name="group_id" ref="pcf_group_20" />
+		</record>
+
+		<record id="pcf_process_95" model="pcf.process">
+			<field name="name">Define and manage customer service channel strategy</field>
+			<field name="reference">060103</field>
+			<field name="description">Establishing and refining procedures for customer service and technical support.</field>
+			<field name="group_id" ref="pcf_group_20" />
+		</record>
+
+		<record id="pcf_process_96" model="pcf.process">
+			<field name="name">Define customer service policies and procedures</field>
+			<field name="reference">060104</field>
+			<field name="description">Outlining the framework of policies and methods for developing customer service strategy. Establish the rules and regulations that serve as a guideline for the customer service strategy. Take into account customer needs and behavior.</field>
+			<field name="group_id" ref="pcf_group_20" />
+		</record>
+
+		<record id="pcf_process_97" model="pcf.process">
+			<field name="name">Establish target service level for each customer segment</field>
+			<field name="reference">060105</field>
+			<field name="description">Determining and implementing levels for customer services. Benchmark certain customer service practices, and base customer level services on those benchmarks. Create a service level agreement, which is a negotiated agreement designed to create a common understanding about services, priorities, and responsibilities.</field>
+			<field name="group_id" ref="pcf_group_20" />
+		</record>
+
+		<record id="pcf_process_98" model="pcf.process">
+			<field name="name">Define warranty claims</field>
+			<field name="reference">060106</field>
+			<field name="description">Determining the exact terms and conditions under which specific warranties apply to certain goods or services.</field>
+			<field name="group_id" ref="pcf_group_20" />
+		</record>
+
+		<record id="pcf_process_99" model="pcf.process">
+			<field name="name">Develop recall strategy</field>
+			<field name="reference">060107</field>
+			<field name="description">Establishing procedures to handle recalls of defective products.</field>
+			<field name="group_id" ref="pcf_group_20" />
+		</record>
+
+		<record id="pcf_process_100" model="pcf.process">
+			<field name="name">Plan and manage customer service work force</field>
+			<field name="reference">060201</field>
+			<field name="description">Creating and administering the work force deployed for the customer service process. Forecast the customer work force needs to correctly schedule the work force. Track the utility of the work force deployed. Examine the interactions between the customer and customer service representatives to achieve high quality.</field>
+			<field name="group_id" ref="pcf_group_21" />
+		</record>
+
+		<record id="pcf_process_101" model="pcf.process">
+			<field name="name">Manage customer service problems, requests, and inquiries</field>
+			<field name="reference">060202</field>
+			<field name="description">Handling the requests and inquiries from customers that seek information regarding the organization's products/services. Obtain the customer requests online and by phone. Direct these requests to higher-level representatives. Approve requests, and respond to customers.</field>
+			<field name="group_id" ref="pcf_group_21" />
+		</record>
+
+		<record id="pcf_process_102" model="pcf.process">
+			<field name="name">Manage customer complaints</field>
+			<field name="reference">060203</field>
+			<field name="description">Obtaining customer complaints online or by phone. Direct these complaints to higher-level representatives as appropriate. Resolve them. Respond to customers.</field>
+			<field name="group_id" ref="pcf_group_21" />
+		</record>
+
+		<record id="pcf_process_103" model="pcf.process">
+			<field name="name">Process returns</field>
+			<field name="reference">060204</field>
+			<field name="description">Acquiring returns and identify if the returns are scraped or salvaged.</field>
+			<field name="group_id" ref="pcf_group_21" />
+		</record>
+
+		<record id="pcf_process_104" model="pcf.process">
+			<field name="name">Report incidents and risks to regulatory bodies</field>
+			<field name="reference">060205</field>
+			<field name="description">Notifying all stakeholders, legal, and industry regulatory bodies of the incidents and risks related to a return or recall, if needed.</field>
+			<field name="group_id" ref="pcf_group_21" />
+		</record>
+
+		<record id="pcf_process_105" model="pcf.process">
+			<field name="name">Register products</field>
+			<field name="reference">060301</field>
+			<field name="description">Filing product registrations.</field>
+			<field name="group_id" ref="pcf_group_22" />
+		</record>
+
+		<record id="pcf_process_106" model="pcf.process">
+			<field name="name">Process warranty claims</field>
+			<field name="reference">060302</field>
+			<field name="description">Identifying, investigating, and processes warranty claims. This process includes: receipt and validation of a warranty claim; definition and diagnosis /root cause analysis of an issue and recommendation for corrective action; the determination of responsibility for settlement of the claim; the transaction being approved or denied; and the originator being notified and payment authorized. In the case of a recurring event, further investigation (definition and diagnosis or root cause analysis) is performed, and a recommendation for corrective action is made and implemented in production/design. It ends when the claim is closed.</field>
+			<field name="group_id" ref="pcf_group_22" />
+		</record>
+
+		<record id="pcf_process_107" model="pcf.process">
+			<field name="name">Manage supplier recovery</field>
+			<field name="reference">060303</field>
+			<field name="description">Managing the recovery of costs from suppliers for individual claims.</field>
+			<field name="group_id" ref="pcf_group_22" />
+		</record>
+
+		<record id="pcf_process_108" model="pcf.process">
+			<field name="name">Service products</field>
+			<field name="reference">060304</field>
+			<field name="description">Validating specific service requirements for individual customers. Determine and schedule resource to fulfill these requirements. Provide service to specific individual customers. Ensure the quality of service delivery.</field>
+			<field name="group_id" ref="pcf_group_22" />
+		</record>
+
+		<record id="pcf_process_109" model="pcf.process">
+			<field name="name">Initiate recall</field>
+			<field name="reference">060401</field>
+			<field name="description">Commencing the removal process of defective products.</field>
+			<field name="group_id" ref="pcf_group_23" />
+		</record>
+
+		<record id="pcf_process_110" model="pcf.process">
+			<field name="name">Assess the likelihood and consequences of occurrence of any hazards</field>
+			<field name="reference">060402</field>
+			<field name="description">Performing risk analysis. Identify all dangers, evaluate how probable they are, and what kinds of negative results or or adverse side effect they carry.</field>
+			<field name="group_id" ref="pcf_group_23" />
+		</record>
+
+		<record id="pcf_process_111" model="pcf.process">
+			<field name="name">Manage recall related communications</field>
+			<field name="reference">060403</field>
+			<field name="description">Handling communications that are related to product recalls.</field>
+			<field name="group_id" ref="pcf_group_23" />
+		</record>
+
+		<record id="pcf_process_112" model="pcf.process">
+			<field name="name">Submit regulatory reports</field>
+			<field name="reference">060404</field>
+			<field name="description">Creating and delivering reports to regulatory agencies to provide details about handling product recalls.</field>
+			<field name="group_id" ref="pcf_group_23" />
+		</record>
+
+		<record id="pcf_process_113" model="pcf.process">
+			<field name="name">Monitor and audit recall effectiveness</field>
+			<field name="reference">060405</field>
+			<field name="description">Analyzing the effectiveness of product recalls.</field>
+			<field name="group_id" ref="pcf_group_23" />
+		</record>
+
+		<record id="pcf_process_114" model="pcf.process">
+			<field name="name">Manage recall termination</field>
+			<field name="reference">060406</field>
+			<field name="description">Ending product recalls, communicating to the public and filing reports.</field>
+			<field name="group_id" ref="pcf_group_23" />
+		</record>
+
+		<record id="pcf_process_115" model="pcf.process">
+			<field name="name">Measure customer satisfaction with customer problems, requests, and inquiries handling</field>
+			<field name="reference">060501</field>
+			<field name="description">Calculating satisfaction levels of customers by effectively evaluating the process of handling requests/inquiries of customers. Effectively calculate the performance of customer-requests/inquiries handling and resolution. Obtain information regarding requests/inquiries handling and resolution through customer feedback. Use it to explore new ideas and opportunities for enhanced customer requests/inquiries handling and resolution process.</field>
+			<field name="group_id" ref="pcf_group_24" />
+		</record>
+
+		<record id="pcf_process_116" model="pcf.process">
+			<field name="name">Measure customer satisfaction with customer- complaint handling and resolution</field>
+			<field name="reference">060502</field>
+			<field name="description">Measuring the satisfaction level of customers as pertains to how their complaints are handled and resolved. This process element requires the organization to estimate the customers level of fulfillment with the process reconciling their complaints and towards the objective of ensuring customer retention. The feedback received can be used to develop concepts for new opportunities to boost the level of customer satisfaction.</field>
+			<field name="group_id" ref="pcf_group_24" />
+		</record>
+
+		<record id="pcf_process_117" model="pcf.process">
+			<field name="name">Measure customer satisfaction with products and services</field>
+			<field name="reference">060503</field>
+			<field name="description">Calculating satisfaction levels of customers with products/services. Obtain customer feedback on products/services, as well as the effectiveness of the advertising campaigns. Examine this information to reach meaningful conclusions, which could then be used to enhance the customer service operations.</field>
+			<field name="group_id" ref="pcf_group_24" />
+		</record>
+
+		<record id="pcf_process_118" model="pcf.process">
+			<field name="name">Evaluate and manage warranty performance</field>
+			<field name="reference">060504</field>
+			<field name="description">Assessing the cost and effectiveness of warranties.</field>
+			<field name="group_id" ref="pcf_group_24" />
+		</record>
+
+		<record id="pcf_process_119" model="pcf.process">
+			<field name="name">Evaluate recall performance</field>
+			<field name="reference">060505</field>
+			<field name="description">Reviewing customer service feedback to identify areas in which improvements can be made. Engage with management to discuss issues.</field>
+			<field name="group_id" ref="pcf_group_24" />
+		</record>
+
+		<record id="pcf_process_120" model="pcf.process">
+			<field name="name">Develop human resources strategy</field>
+			<field name="reference">070101</field>
+			<field name="description">Creating a long-term plan to associate human resource requirements with the strategic goals of the company to ensure that there is enough qualified staffing to achieve those goals, to maintain competitive advantage and to reduce employee turnover.</field>
+			<field name="group_id" ref="pcf_group_25"/>
+		</record>
+
+		<record id="pcf_process_121" model="pcf.process">
+			<field name="name">Develop and implement workforce strategy and policies</field>
+			<field name="reference">070102</field>
+			<field name="description">Creating and executing strategies and policies for smooth administration of work force. Determine and gather skill requirements. Plan the requirements for employee resourcing per unit. Create compensation, succession, HR program, and employee diversity plans. Develop and administer policies for HR. Develop benefits for employees. Create models for work force strategies.</field>
+			<field name="group_id" ref="pcf_group_25"/>
+		</record>
+
+		<record id="pcf_process_122" model="pcf.process">
+			<field name="name">Monitor and update strategy, plans, and policies</field>
+			<field name="reference">070103</field>
+			<field name="description">Supervising the HR strategy, plans, and policies in order to refurbish them whenever needed. Determine the performance of HR plans and policies by measuring the objective achievement rate and its contribution to the overall business strategy. Ensure that information about these plans and strategies is effectively communicated to various stakeholders. Incorporate any suggestions by these stakeholders when revising HR plans and policies.</field>
+			<field name="group_id" ref="pcf_group_25"/>
+		</record>
+
+		<record id="pcf_process_123" model="pcf.process">
+			<field name="name">Develop competency management models</field>
+			<field name="reference">070104</field>
+			<field name="description">Creating and implementing the tools for managing the competency levels of HR. Design a model for integrating HR planning with business planning. Assess current HR capacity based on the competencies against the capacity needed to achieve the vision, mission, and business goals of the organization. Consider factors such as employee development, career path, compensation policies, and performance management.</field>
+			<field name="group_id" ref="pcf_group_25"/>
+		</record>
+
+		<record id="pcf_process_124" model="pcf.process">
+			<field name="name">Manage employee requisitions</field>
+			<field name="reference">070201</field>
+			<field name="description">Handling the requirements for new employees. Create and open job requisitions by clearly defining the job descriptions. Post these requirements internally and externally, and modify them as appropriate. Manage the dates of the whole requisition process.</field>
+			<field name="group_id" ref="pcf_group_26"/>
+		</record>
+
+		<record id="pcf_process_125" model="pcf.process">
+			<field name="name">Recruit/Source candidates</field>
+			<field name="reference">070202</field>
+			<field name="description">Recruiting new candidates for deployment across various functional areas inside the organization. Select methods for sourcing new employees. Manage relationships with third-party agencies. Stage recruitment fairs and drives. Manage employee referral programs.</field>
+			<field name="group_id" ref="pcf_group_26"/>
+		</record>
+
+		<record id="pcf_process_126" model="pcf.process">
+			<field name="name">Screen and select candidates</field>
+			<field name="reference">070203</field>
+			<field name="description">Evaluating and selecting potential employees through interviews, tests, etc.</field>
+			<field name="group_id" ref="pcf_group_26"/>
+		</record>
+
+		<record id="pcf_process_127" model="pcf.process">
+			<field name="name">Manage new hire/re-hire</field>
+			<field name="reference">070204</field>
+			<field name="description">Creating and making job offers to the selected candidates. Fairly negotiate the job offers. Agree on terms with the candidate to complete the hiring process.</field>
+			<field name="group_id" ref="pcf_group_26"/>
+		</record>
+
+		<record id="pcf_process_128" model="pcf.process">
+			<field name="name">Manage applicant information</field>
+			<field name="reference">070205</field>
+			<field name="description">Creating and maintaining a system for managing the information of applicants. Create records for all candidates who apply. Maintain and track information through the use applicant-tracking systems.</field>
+			<field name="group_id" ref="pcf_group_26"/>
+		</record>
+
+		<record id="pcf_process_129" model="pcf.process">
+			<field name="name">Manage employee orientation and deployment</field>
+			<field name="reference">070301</field>
+			<field name="description">Creating and maintaining various employee on-boarding programs typically known as induction programs in order to ensure that the new employees are effectively introduced to the organization and its existing employees. Examine and evaluate the performance of these induction programs. Execute these programs on the ground level.</field>
+			<field name="group_id" ref="pcf_group_27" />
+		</record>
+
+		<record id="pcf_process_130" model="pcf.process">
+			<field name="name">Manage employee performance</field>
+			<field name="reference">070302</field>
+			<field name="description">Defining individual performance objectives. Review performance in order to provide appraisals. Evaluate the efficiency and effectiveness of the current performance program. Update it regularly.</field>
+			<field name="group_id" ref="pcf_group_27" />
+		</record>
+
+		<record id="pcf_process_131" model="pcf.process">
+			<field name="name">Manage employee career development</field>
+			<field name="reference">070303</field>
+			<field name="description">Establishing employee development guidelines. Lay out career paths and plans for them. Manage the development of their skills to enhance their skills, ability, and knowledge.</field>
+			<field name="group_id" ref="pcf_group_27" />
+		</record>
+
+		<record id="pcf_process_132" model="pcf.process">
+			<field name="name">Develop and train employees</field>
+			<field name="reference">070304</field>
+			<field name="description">Creating a link between employee and organizational development needs. Conduct and manage employee training programs by considering the need and availability of these programs.</field>
+			<field name="group_id" ref="pcf_group_27" />
+		</record>
+
+		<record id="pcf_process_133" model="pcf.process">
+			<field name="name">Manage labor relations</field>
+			<field name="reference">070401</field>
+			<field name="description">Managing labor relations, the collective bargaining process, and the relationships between the labor and management. Take care of employee grievances.</field>
+			<field name="group_id" ref="pcf_group_28" />
+		</record>
+
+		<record id="pcf_process_134" model="pcf.process">
+			<field name="name">Manage collective bargaining process</field>
+			<field name="reference">070402</field>
+			<field name="description">Managing any negotiations between an employer and a group of employees that determine the conditions of employment. Engage employees to reach agreements in regulating working conditions.</field>
+			<field name="group_id" ref="pcf_group_28" />
+		</record>
+
+		<record id="pcf_process_135" model="pcf.process">
+			<field name="name">Manage labor management partnerships</field>
+			<field name="reference">070403</field>
+			<field name="description">Handling partnerships between labor and management. Develop a lasting two-way relationship that is beneficial for the labor, management, and the organization.</field>
+			<field name="group_id" ref="pcf_group_28" />
+		</record>
+
+		<record id="pcf_process_136" model="pcf.process">
+			<field name="name">Manage employee grievances</field>
+			<field name="reference">070404</field>
+			<field name="description">Taking care or resolving any complaint raised by an employee by procedures provided for in a collective agreement, an employment contract, or by other mechanisms established by an employer.</field>
+			<field name="group_id" ref="pcf_group_28" />
+		</record>
+
+		<record id="pcf_process_137" model="pcf.process">
+			<field name="name">Monitor legal and regulatory environment</field>
+			<field name="reference">070405</field>
+			<field name="description">Awareness of the employee legislature that is in place for the organization. The regulatory environment could include areas, regions, or countries.</field>
+			<field name="group_id" ref="pcf_group_28" />
+		</record>
+
+		<record id="pcf_process_138" model="pcf.process">
+			<field name="name">Develop and manage reward, recognition, and motivation programs</field>
+			<field name="reference">070501</field>
+			<field name="description">Developing a salary/compensation structure and plan; developing a benefits and reward plan; develop commission plan; performing competitive analyses of benefits and rewards; identifying compensation requirements based on compensation, benefits, and HR policies; administering compensation, commission, and rewards to employees; and rewarding and motivating employees.</field>
+			<field name="group_id" ref="pcf_group_29" />
+		</record>
+
+		<record id="pcf_process_139" model="pcf.process">
+			<field name="name">Manage and administer benefits</field>
+			<field name="reference">070502</field>
+			<field name="description">Managing and ensuring benefits enrollment by the employees. Process any benefit claims made by the employees. Balance the estimated amount and entitled amount of benefits.</field>
+			<field name="group_id" ref="pcf_group_29" />
+		</record>
+
+		<record id="pcf_process_140" model="pcf.process">
+			<field name="name">Manage employee assistance and retention</field>
+			<field name="reference">070503</field>
+			<field name="description">Managing activities centered around delivering programs to support work/life balance for employees; developing family support systems; reviewing retention and motivation indicators; and reviewing compensation plans.</field>
+			<field name="group_id" ref="pcf_group_29" />
+		</record>
+
+		<record id="pcf_process_141" model="pcf.process">
+			<field name="name">Administer payroll</field>
+			<field name="reference">070504</field>
+			<field name="description">Managing the sum of all financial records of salaries for an employee, including wages, bonuses, and deductions. Use a payroll management system to deal with the financial aspects of employees' salaries, allowances, deductions, gross pay, net pay, etc. Generate pay slips for a specific period.</field>
+			<field name="group_id" ref="pcf_group_29" />
+		</record>
+
+		<record id="pcf_process_142" model="pcf.process">
+			<field name="name">Manage promotion and demotion process</field>
+			<field name="reference">070601</field>
+			<field name="description">Administering the process of promoting and demoting employees. Design a system for advancing or demoting an employee's rank or position. Leverage techniques such as horizontal promotion, vertical promotion, dry promotion, and involuntary/voluntary demotion.</field>
+			<field name="group_id" ref="pcf_group_30"/>
+		</record>
+
+		<record id="pcf_process_143" model="pcf.process">
+			<field name="name">Manage separation</field>
+			<field name="reference">070602</field>
+			<field name="description">Managing the process of employee separation, including resignations, discharges, and layoffs. Inform the employee of the termination. Complete paperwork for continuation of benefits.</field>
+			<field name="group_id" ref="pcf_group_30"/>
+		</record>
+
+		<record id="pcf_process_144" model="pcf.process">
+			<field name="name">Manage retirement</field>
+			<field name="reference">070603</field>
+			<field name="description">Managing and administering instances where a person stops employment completely.</field>
+			<field name="group_id" ref="pcf_group_30"/>
+		</record>
+
+		<record id="pcf_process_145" model="pcf.process">
+			<field name="name">Manage leave of absence</field>
+			<field name="reference">070604</field>
+			<field name="description">Managing the period of time that an employee must be away from their primary job, while maintaining the status of employee (i.e., paid and unpaid leave of absence but not vacations, holidays, hiatuses, sabbaticals, and work-from-home programs).</field>
+			<field name="group_id" ref="pcf_group_30"/>
+		</record>
+
+		<record id="pcf_process_146" model="pcf.process">
+			<field name="name">Develop and implement employee outplacement</field>
+			<field name="reference">070605</field>
+			<field name="description">Helping former employees transition to new jobs or to re-orient themselves in the job market. Deliver help through one-on-one sessions or in a group format. Provide guidance in career evaluation, resume writing, interview preparation, developing networks, and job searching.</field>
+			<field name="group_id" ref="pcf_group_30"/>
+		</record>
+
+		<record id="pcf_process_147" model="pcf.process">
+			<field name="name">Manage workforce scheduling</field>
+			<field name="reference">070606</field>
+			<field name="description">Organizing the workforce so that all positions are covered for all shifts with the necessary skilled resources in place. Have a system in place to backfill positions while an employee is on leave.</field>
+			<field name="group_id" ref="pcf_group_30"/>
+		</record>
+
+		<record id="pcf_process_148" model="pcf.process">
+			<field name="name">Relocate employees and manage assignments</field>
+			<field name="reference">070607</field>
+			<field name="description">Managing the relocation of employees in order to carry out assignments. Manage internal business processes to transfer employees, their families, and/or entire departments of a business to a new location.</field>
+			<field name="group_id" ref="pcf_group_30"/>
+		</record>
+
+		<record id="pcf_process_149" model="pcf.process">
+			<field name="name">Manage reporting processes</field>
+			<field name="reference">070701</field>
+			<field name="description">Providing information and reports regarding employees to management.</field>
+			<field name="group_id" ref="pcf_group_31"/>
+		</record>
+
+		<record id="pcf_process_150" model="pcf.process">
+			<field name="name">Manage employee inquiry process</field>
+			<field name="reference">070702</field>
+			<field name="description">Handling instances where an employee believes that he/she has been inappropriately treated or he/she desires clarification. Encourage employees to inquire when needed. Record and clarify the issues for which the enquiry has been made.</field>
+			<field name="group_id" ref="pcf_group_31"/>
+		</record>
+
+		<record id="pcf_process_151" model="pcf.process">
+			<field name="name">Manage and maintain employee data</field>
+			<field name="reference">070703</field>
+			<field name="description">Capturing and updating employee information and data and information on the employees.</field>
+			<field name="group_id" ref="pcf_group_31"/>
+		</record>
+
+		<record id="pcf_process_152" model="pcf.process">
+			<field name="name">Manage human resource information systems HRIS</field>
+			<field name="reference">070704</field>
+			<field name="description">Administering and maintaining HR information systems that take care of activities related to HR, accounting, management, and payroll.</field>
+			<field name="group_id" ref="pcf_group_31"/>
+		</record>
+
+		<record id="pcf_process_153" model="pcf.process">
+			<field name="name">Develop and manage employee measures</field>
+			<field name="reference">070705</field>
+			<field name="description">Creating and maintaining performance metrics for employees. Create and manage a strategic system of data and statistics to accurately gauge each employee's information. Consider productivity metrics, efficiency metrics, training metrics, etc.</field>
+			<field name="group_id" ref="pcf_group_31"/>
+		</record>
+
+		<record id="pcf_process_154" model="pcf.process">
+			<field name="name">Develop and manage time and attendance systems</field>
+			<field name="reference">070706</field>
+			<field name="description">Developing and maintaining systems for managing the time and attendance of employees. Routinely upgrade the process and systems that track when employees start and stop work, the department where the work is performed, attendance in addition to tracking meals and breaks, the type of work performed, and the number of items produced.</field>
+			<field name="group_id" ref="pcf_group_31"/>
+		</record>
+
+		<record id="pcf_process_155" model="pcf.process">
+			<field name="name">Develop workforce analytics</field>
+			<field name="reference">070707</field>
+			<field name="description">Understand, develop, and gather workforce data in support of stakeholder requirements.</field>
+			<field name="group_id" ref="pcf_group_31"/>
+		</record>
+
+		<record id="pcf_process_156" model="pcf.process">
+			<field name="name">Implement workforce analytics</field>
+			<field name="reference">070708</field>
+			<field name="description">Transform, develop, and communicate workforce data into analytics in support of organizational requirements.</field>
+			<field name="group_id" ref="pcf_group_31"/>
+		</record>
+
+		<record id="pcf_process_157" model="pcf.process">
+			<field name="name">Manage/Collect employee suggestions and perform employee research</field>
+			<field name="reference">070709</field>
+			<field name="description">Procuring and handling suggestions from employees, and performing research on employees. Manage and analyze the programs that help the organization to tap into employee ideas for improving the organization's processes and/or products. Use surveys, focus groups, and other data-gathering methods to find out the attitudes, opinions, and feelings of members of an organization.</field>
+			<field name="group_id" ref="pcf_group_31"/>
+		</record>
+
+		<record id="pcf_process_158" model="pcf.process">
+			<field name="name">Develop employee communication plan</field>
+			<field name="reference">070801</field>
+			<field name="description">Creating a plan for managing communication among employees. Inform employees of direction. Counter resistance with change management approaches. Seek specific areas of input to the decision-making process. Seek varying degrees of involvement and co-creation.</field>
+			<field name="group_id" ref="pcf_group_32" />
+		</record>
+
+		<record id="pcf_process_159" model="pcf.process">
+			<field name="name">Conduct employee engagement surveys</field>
+			<field name="reference">070802</field>
+			<field name="description">Questioning employees to ascertain overall workplace satisfaction.</field>
+			<field name="group_id" ref="pcf_group_32" />
+		</record>
+
+		<record id="pcf_process_160" model="pcf.process">
+			<field name="name">Deliver employee communications</field>
+			<field name="reference">070803</field>
+			<field name="description">Implementing the communication plan for employees. Initiate dialogues and engagement by monitoring the exchange of ideas and opinions, the development of personal relationships, etc.</field>
+			<field name="group_id" ref="pcf_group_32" />
+		</record>
+
+		<record id="pcf_process_161" model="pcf.process">
+			<field name="name">Understand IT customer needs</field>
+			<field name="reference">080101</field>
+			<field name="description">Assessing the customer communities along with current IT operational capabilities and usage.</field>
+			<field name="group_id" ref="pcf_group_33" />
+		</record>
+
+		<record id="pcf_process_162" model="pcf.process">
+			<field name="name">Identify IT customer transformation needs</field>
+			<field name="reference">080102</field>
+			<field name="description">Identifying changing needs of staff dependent on information technology based on continuous improvement to deliver results according to organizational goals.</field>
+			<field name="group_id" ref="pcf_group_33" />
+		</record>
+
+		<record id="pcf_process_163" model="pcf.process">
+			<field name="name">Plan and communicate IT services</field>
+			<field name="reference">080103</field>
+			<field name="description">Create and design an organized and curated collection of all IT-related services that can be performed by, for, or within the organization. Maintain and convey information about deliverables, prices, contact points, and processes for requesting an information technology service.</field>
+			<field name="group_id" ref="pcf_group_33" />
+		</record>
+
+		<record id="pcf_process_164" model="pcf.process">
+			<field name="name">Provide IT transformation guidance</field>
+			<field name="reference">080104</field>
+			<field name="description">Understanding the necessity of IT transformation for the business. Collect and analyze customer requirements. Identify opportunities and prioritize outcomes. Develop and support business case for transformation. Develop transformation plan and roadmap.</field>
+			<field name="group_id" ref="pcf_group_33" />
+		</record>
+
+		<record id="pcf_process_165" model="pcf.process">
+			<field name="name">Develop and manage IT service levels</field>
+			<field name="reference">080105</field>
+			<field name="description">Establishing and maintaining service levels for the provision of IT services and solutions. Design and maintain the IT services and solution catalogue, as well as service level agreements. Evaluate the performance of IT service level agreements. Communicate the results to the management.</field>
+			<field name="group_id" ref="pcf_group_33" />
+		</record>
+
+		<record id="pcf_process_166" model="pcf.process">
+			<field name="name">Manage IT customer relationships</field>
+			<field name="reference">080106</field>
+			<field name="description">Managing the IT relationship with its customers by systematically coordinating interactions over multiple touch points on a regular basis. Coordinate the IT's efforts to reach out to its customers, which include emails, social-media interactions, newsletters, and direct conversations.</field>
+			<field name="group_id" ref="pcf_group_33" />
+		</record>
+
+		<record id="pcf_process_167" model="pcf.process">
+			<field name="name">Analyze service performance</field>
+			<field name="reference">080107</field>
+			<field name="description">Proactively manage IT service levels against IT customer requirements.</field>
+			<field name="group_id" ref="pcf_group_33" />
+		</record>
+
+		<record id="pcf_process_168" model="pcf.process">
+			<field name="name">Define business technology and governance strategy</field>
+			<field name="reference">080201</field>
+			<field name="description">Defining the need of technology in business and systematic implementation of IT investments. It comprises of assessing competitive technology components to ensure structural analysis, development, usage and security of technology for efficient business operations.</field>
+			<field name="group_id" ref="pcf_group_34" />
+		</record>
+
+		<record id="pcf_process_169" model="pcf.process">
+			<field name="name">Manage IT portfolio strategy</field>
+			<field name="reference">080202</field>
+			<field name="description">Strategy for systematic management of IT investments, projects, and activities. Analyze and examine the value of the IT portfolio and allocate resources based on business objectives.</field>
+			<field name="group_id" ref="pcf_group_34" />
+		</record>
+
+		<record id="pcf_process_170" model="pcf.process">
+			<field name="name">Define and maintain enterprise architecture</field>
+			<field name="reference">080203</field>
+			<field name="description">Outlining and maintaining the organization's IT architecture. Establish the IT architecture definition and framework. Ensure the relevance of IT. Create and confirm the approach for IT maintenance. Create rules and regulations to guide IT architecture. Authenticate and finalize all IT related research and innovation that takes place within the organization.</field>
+			<field name="group_id" ref="pcf_group_34" />
+		</record>
+
+		<record id="pcf_process_171" model="pcf.process">
+			<field name="name">Define IT service management strategy</field>
+			<field name="reference">080204</field>
+			<field name="description">Defining perspective, position, plans, and patterns needed to execute designing, delivering, managing, and improving the way information technology is used within an organization.</field>
+			<field name="group_id" ref="pcf_group_34" />
+		</record>
+
+		<record id="pcf_process_172" model="pcf.process">
+			<field name="name">Control IT management system</field>
+			<field name="reference">080205</field>
+			<field name="description">Regulating the IT management system through performance measures, governance, analysis, and monitoring through a variety of analytic tools. Evaluate IT finances, resource, services, projects, and value for report out.</field>
+			<field name="group_id" ref="pcf_group_34" />
+		</record>
+
+		<record id="pcf_process_173" model="pcf.process">
+			<field name="name">Manage IT value portfolio</field>
+			<field name="reference">080206</field>
+			<field name="description">Creating and establishing the value portfolio. Defining, analyzing, and examining the value of projects, investments, and activities of the IT function.</field>
+			<field name="group_id" ref="pcf_group_34" />
+		</record>
+
+		<record id="pcf_process_174" model="pcf.process">
+			<field name="name">Define and manage technology innovation</field>
+			<field name="reference">080207</field>
+			<field name="description">Outline and manage the innovation of technology within the organization. Research and understand emerging future technological concepts and capabilities. Plan for IT innovation investments. Plan and execute viable innovation projects.</field>
+			<field name="group_id" ref="pcf_group_34" />
+		</record>
+
+		<record id="pcf_process_175" model="pcf.process">
+			<field name="name">Develop IT compliance, risk, and security strategy</field>
+			<field name="reference">080301</field>
+			<field name="description">Ensuring that the organization effectively manages risk. Develop rules and standards for robust IT operations, manage risk, and adopt measures to protect integrity, confidentiality, and security of IT assets.</field>
+			<field name="group_id" ref="pcf_group_35" />
+		</record>
+
+		<record id="pcf_process_176" model="pcf.process">
+			<field name="name">Develop IT resilience strategy</field>
+			<field name="reference">080302</field>
+			<field name="description">Developing resilience strategies of IT across the organization so that prospective risks can be avoided.</field>
+			<field name="group_id" ref="pcf_group_35" />
+		</record>
+
+		<record id="pcf_process_177" model="pcf.process">
+			<field name="name">Control IT risk, compliance, and security</field>
+			<field name="reference">080303</field>
+			<field name="description">Ensure effective control in overall IT risk management, formulate and execute guidelines in-line with regulatory bodies, and manage organizational security throughout the business operations.</field>
+			<field name="group_id" ref="pcf_group_35" />
+		</record>
+
+		<record id="pcf_process_178" model="pcf.process">
+			<field name="name">Plan and manage IT continuity</field>
+			<field name="reference">080304</field>
+			<field name="description">Planning and managing IT's ability to recover from exposure to internal and external threats.</field>
+			<field name="group_id" ref="pcf_group_35" />
+		</record>
+
+		<record id="pcf_process_179" model="pcf.process">
+			<field name="name">Develop and manage IT security, privacy, and data protection</field>
+			<field name="reference">080305</field>
+			<field name="description">Creating and deploying an architecture for securing and ensuring the privacy of data flows throughout the organization. Create and develop protocols that ensure proper and efficient use of IT services and solutions</field>
+			<field name="group_id" ref="pcf_group_35" />
+		</record>
+
+		<record id="pcf_process_180" model="pcf.process">
+			<field name="name">Conduct and analyze IT compliance assessments</field>
+			<field name="reference">080306</field>
+			<field name="description">Evaluate and analyze the IT environment for the compliance of industry regulations and government legislation. Ensure that IT capability and resources meet the set standards.</field>
+			<field name="group_id" ref="pcf_group_35" />
+		</record>
+
+		<record id="pcf_process_181" model="pcf.process">
+			<field name="name">Develop and execute IT resilience and continuity operations</field>
+			<field name="reference">080307</field>
+			<field name="description">Create and execute a process to rapidly adapt and respond to any internal or external opportunity, demand, disruption, or threat in IT. Maintain continuous IT operations to protect employees, assets, and overall brand equity.</field>
+			<field name="group_id" ref="pcf_group_35" />
+		</record>
+
+		<record id="pcf_process_182" model="pcf.process">
+			<field name="name">Manage IT user identity and authorization</field>
+			<field name="reference">080308</field>
+			<field name="description">The process of identifying, authenticating, and authorizing IT users to have access to applications, systems, IT components, or networks by associating user rights and restrictions with established identities.</field>
+			<field name="group_id" ref="pcf_group_35" />
+		</record>
+
+		<record id="pcf_process_183" model="pcf.process">
+			<field name="name">Define business information and analytics strategy</field>
+			<field name="reference">080401</field>
+			<field name="description">Create an organization-wide strategy for the IT function by combining skills, technologies, applications, and processes in order to attain organizations objectives.</field>
+			<field name="group_id" ref="pcf_group_36"/>
+		</record>
+
+		<record id="pcf_process_184" model="pcf.process">
+			<field name="name">Define and maintain business information architecture</field>
+			<field name="reference">080402</field>
+			<field name="description">Creating strategies to manage the organization's information and content. Outline the architecture for information collection and communication. Administer information resources, data management and content.</field>
+			<field name="group_id" ref="pcf_group_36"/>
+		</record>
+
+		<record id="pcf_process_185" model="pcf.process">
+			<field name="name">Define and execute business information lifecycle planning and control</field>
+			<field name="reference">080403</field>
+			<field name="description">Develop and implement strategies to plan and manage the flow of an information system's data from creation and initial storage to the time when it becomes obsolete and deleted.</field>
+			<field name="group_id" ref="pcf_group_36"/>
+		</record>
+
+		<record id="pcf_process_186" model="pcf.process">
+			<field name="name">Manage business information</field>
+			<field name="reference">080404</field>
+			<field name="description">Creating strategies to administer information and content. Understand the needs of the organization for information and content management. Realize the role of IT services for implementing the overall business strategy. Assess the implications of new technologies for managing information and content. Identify and prioritize the most effective and efficient actions for managing information and content.</field>
+			<field name="group_id" ref="pcf_group_36"/>
+		</record>
+
+		<record id="pcf_process_187" model="pcf.process">
+			<field name="name">Develop service/solution and integration strategy</field>
+			<field name="reference">080501</field>
+			<field name="description">Developing service/solution along with creating a strategy that provides a base for delivering service/solution aligned with overall business needs. Conduct research within the services/solutions field for development and integration.</field>
+			<field name="group_id" ref="pcf_group_37"/>
+		</record>
+
+		<record id="pcf_process_188" model="pcf.process">
+			<field name="name">Manage service/solution lifecycle planning</field>
+			<field name="reference">080502</field>
+			<field name="description">Executing life-cycle planning for IT services and solutions. Develop new requirements and feature-function enhancements. Create and design a life cycle plan that addresses the current and future state of IT services and solutions.</field>
+			<field name="group_id" ref="pcf_group_37"/>
+		</record>
+
+		<record id="pcf_process_189" model="pcf.process">
+			<field name="name">Develop and manage service/solution architecture</field>
+			<field name="reference">080503</field>
+			<field name="description">Creating the architecture for the IT services and solutions. Assess architecture and business constraints in order to understand integration requirements. Promote existing architecture. Manage exceptions.</field>
+			<field name="group_id" ref="pcf_group_37"/>
+		</record>
+
+		<record id="pcf_process_190" model="pcf.process">
+			<field name="name">Execute IT service/solution creation and testing</field>
+			<field name="reference">080504</field>
+			<field name="description">Understanding customer requirements. Design the IT services and solutions based on the requirements. Develop components for providing the requirements. Train resources to provide support. Test the IT services and solutions in advance. Confirm the customer experience post-sale.</field>
+			<field name="group_id" ref="pcf_group_37"/>
+		</record>
+
+		<record id="pcf_process_191" model="pcf.process">
+			<field name="name">Perform service/solution maintenance and testing</field>
+			<field name="reference">080505</field>
+			<field name="description">Engaging in all aspects of service/solution maintenance and testing includes all preventative, routine, and corrective activates. Ensure that IT service/solution are functioning properly and regulations where applicable.</field>
+			<field name="group_id" ref="pcf_group_37"/>
+		</record>
+
+		<record id="pcf_process_192" model="pcf.process">
+			<field name="name">Develop and manage service/solution deployment strategy</field>
+			<field name="reference">080601</field>
+			<field name="description">Creating and implementing a strategy for the deployment of IT service/solution. Define all of the activities that make the IT function available for use. Establish the change policies for IT services and solutions. Define the deployment process, procedures, and tools. Select the most feasible and practical methodologies for the deployment process.</field>
+			<field name="group_id" ref="pcf_group_38"/>
+		</record>
+
+		<record id="pcf_process_193" model="pcf.process">
+			<field name="name">Plan service and solution implementation</field>
+			<field name="reference">080602</field>
+			<field name="description">Strategizing and executing changes in IT solutions and services. Create a plan for deploying the changes. Communicate with stakeholders about the changes. Administer and implement the changes. Train the resources who will be affected by these changes. Install changes and verify their effect.</field>
+			<field name="group_id" ref="pcf_group_38"/>
+		</record>
+
+		<record id="pcf_process_194" model="pcf.process">
+			<field name="name">Manage change deployment control</field>
+			<field name="reference">080603</field>
+			<field name="description">Creating and deploying an architecture for securing the changes deployed in the organization. Create and develop protocols that ensure proper and efficient use of deployed IT services and solutions. Test, evaluate, and implement the policies and protocols.</field>
+			<field name="group_id" ref="pcf_group_38"/>
+		</record>
+
+		<record id="pcf_process_195" model="pcf.process">
+			<field name="name">Implement technology solutions</field>
+			<field name="reference">080604</field>
+			<field name="description">Deploy the identified solutions for information technology important for healthy business operations. Confirm status and operational availability of IT resources. Perform testing and distribution of change. Execute roll-back protocol if necessary.</field>
+			<field name="group_id" ref="pcf_group_38"/>
+		</record>
+
+		<record id="pcf_process_196" model="pcf.process">
+			<field name="name">Perform service and solution rollout</field>
+			<field name="reference">080605</field>
+			<field name="description">Strategizing and executing changes in IT solutions and services. Create a plan for deploying the changes. Communicate with stakeholders about the changes. Administer and implement the changes. Train the resources who will be affected by these changes. Install changes and verify their effect.</field>
+			<field name="group_id" ref="pcf_group_38"/>
+		</record>
+
+		<record id="pcf_process_197" model="pcf.process">
+			<field name="name">Define and establish service delivery strategy</field>
+			<field name="reference">080701</field>
+			<field name="description">Defining and establishing strategy for delivering IT services and solutions to the users. Design an IT service delivery model that defines the processes and procedures needed to deliver the IT services and solutions.</field>
+			<field name="group_id" ref="pcf_group_39"/>
+		</record>
+
+		<record id="pcf_process_198" model="pcf.process">
+			<field name="name">Define and develop service support strategy</field>
+			<field name="reference">080702</field>
+			<field name="description">Defining and creating a strategy for provision of support to users of IT services and solutions.</field>
+			<field name="group_id" ref="pcf_group_39"/>
+		</record>
+
+		<record id="pcf_process_199" model="pcf.process">
+			<field name="name">Plan and manage service delivery control</field>
+			<field name="reference">080703</field>
+			<field name="description">Determine and manage service delivery flow across different business functions. Understand the level of services needed by different stakeholders. Identify major service delivery touch points and criticality associated. Ensure timely communication with users.</field>
+			<field name="group_id" ref="pcf_group_39"/>
+		</record>
+
+		<record id="pcf_process_200" model="pcf.process">
+			<field name="name">Develop and manage infrastructure resource planning</field>
+			<field name="reference">080704</field>
+			<field name="description">Developing and managing the resources required for administration of infrastructure. Manage the IT inventory and assets to meet organization's IT resource capacity.</field>
+			<field name="group_id" ref="pcf_group_39"/>
+		</record>
+
+		<record id="pcf_process_201" model="pcf.process">
+			<field name="name">Define service support planning</field>
+			<field name="reference">080705</field>
+			<field name="description">Develop strategies and methodologies to provide service support. Examine service levels, support complexity, stakeholder requirements to offer service support.</field>
+			<field name="group_id" ref="pcf_group_39"/>
+		</record>
+
+		<record id="pcf_process_202" model="pcf.process">
+			<field name="name">Develop and manage service delivery operations</field>
+			<field name="reference">080706</field>
+			<field name="description">Developing and managing different delivery services using service delivery systems for operational activities within the IT function in order to achieve organizations goal.</field>
+			<field name="group_id" ref="pcf_group_39"/>
+		</record>
+
+		<record id="pcf_process_203" model="pcf.process">
+			<field name="name">Manage infrastructure resource administration</field>
+			<field name="reference">080707</field>
+			<field name="description">Managing the resources required for administration of IT infrastructure. Manage the IT inventory and assets. Take care of the organization's IT resource capacity.</field>
+			<field name="group_id" ref="pcf_group_39"/>
+		</record>
+
+		<record id="pcf_process_204" model="pcf.process">
+			<field name="name">Operate IT user support</field>
+			<field name="reference">080708</field>
+			<field name="description">Managing systematic user support functionality and capability through defined procedures. Determine, record, and monitor user requests. Execute issue/request resolution. Utilize escalation path when needed. Resolve issue/request.</field>
+			<field name="group_id" ref="pcf_group_39"/>
+		</record>
+
+		<record id="pcf_process_205" model="pcf.process">
+			<field name="name">Perform planning/budgeting/forecasting</field>
+			<field name="reference">090101</field>
+			<field name="description">Allocating funds to meet future and current financial goals. Led by the chief financial officer, have the finance function plan, budget, and forecast in order to determine and describe long and short-term financial goals.</field>
+			<field name="group_id" ref="pcf_group_40" />
+		</record>
+
+		<record id="pcf_process_206" model="pcf.process">
+			<field name="name">Perform cost accounting and control</field>
+			<field name="reference">090102</field>
+			<field name="description">Defining costs to be incurred and methods for optimum utilization. Determine the costs of products, processes, projects, etc. to compile in the financial statements, as well as to assist management in making decisions regarding planning and control. Control costs by managing and reducing business expenses.</field>
+			<field name="group_id" ref="pcf_group_40" />
+		</record>
+
+		<record id="pcf_process_207" model="pcf.process">
+			<field name="name">Perform cost management</field>
+			<field name="reference">090103</field>
+			<field name="description">Deciding which expenses can be avoided to reduce some costs and increase revenues. Plan and control the organization's budget to forecast future expenditures.</field>
+			<field name="group_id" ref="pcf_group_40" />
+		</record>
+
+		<record id="pcf_process_208" model="pcf.process">
+			<field name="name">Evaluate and manage financial performance</field>
+			<field name="reference">090104</field>
+			<field name="description">Checking and achieving predetermined financial targets and timelines. Assess and manage the profitability, feasibility, and consistency of a business or project. Study the revenues generated.</field>
+			<field name="group_id" ref="pcf_group_40" />
+		</record>
+
+		<record id="pcf_process_209" model="pcf.process">
+			<field name="name">Process customer credit</field>
+			<field name="reference">090201</field>
+			<field name="description">Evaluating and processing requests for advances. Evaluate credit requests by customers requiring loans to buy products/services.</field>
+			<field name="group_id" ref="pcf_group_41" />
+		</record>
+
+		<record id="pcf_process_210" model="pcf.process">
+			<field name="name">Invoice customer</field>
+			<field name="reference">090202</field>
+			<field name="description">Preparing detailed reports of customer purchases. Prepare a commercial document between the seller and customer with details about transaction. Detail the quantity purchased, price of products/services, date, parties involved, unique invoice number, and tax information.</field>
+			<field name="group_id" ref="pcf_group_41" />
+		</record>
+
+		<record id="pcf_process_211" model="pcf.process">
+			<field name="name">Process accounts receivable (AR)</field>
+			<field name="reference">090203</field>
+			<field name="description">Processing payments due from customers. This includes all processing of funds received, whether by check or electronically. This does not include the generation of invoices.</field>
+			<field name="group_id" ref="pcf_group_41" />
+		</record>
+
+		<record id="pcf_process_212" model="pcf.process">
+			<field name="name">Manage and process collections</field>
+			<field name="reference">090204</field>
+			<field name="description">Posting entries to respective accounts, and preparing accounts for receivables. Manage the cash collected by the business from its debtors. Record it in the books of accounts to provide clear information about the availability of the cash.</field>
+			<field name="group_id" ref="pcf_group_41" />
+		</record>
+
+		<record id="pcf_process_213" model="pcf.process">
+			<field name="name">Manage and process adjustments/deductions</field>
+			<field name="reference">090205</field>
+			<field name="description">Creating and providing funds for necessary adjustments and deductions, including all expenses that were required for the business at certain point in time.</field>
+			<field name="group_id" ref="pcf_group_41" />
+		</record>
+
+		<record id="pcf_process_214" model="pcf.process">
+			<field name="name">Manage financial policies and procedures</field>
+			<field name="reference">090301</field>
+			<field name="description">Creating procedures to perform general accounting and reporting. Follow the rules and regulations made for a particular process in the business. Publish accounting policies.</field>
+			<field name="group_id" ref="pcf_group_42" />
+		</record>
+
+		<record id="pcf_process_215" model="pcf.process">
+			<field name="name">Perform general accounting</field>
+			<field name="reference">090302</field>
+			<field name="description">Applying basic principles, concepts, and accounting practices in recording and preparing final accounts, and using accounting information in management.</field>
+			<field name="group_id" ref="pcf_group_42" />
+		</record>
+
+		<record id="pcf_process_216" model="pcf.process">
+			<field name="name">Perform fixed-asset accounting</field>
+			<field name="reference">090303</field>
+			<field name="description">Accounting for long-term and fixed assets. Record purchased, fixed assets that are not easily convertible into cash. Account for costs, useful life, resale value, depreciation, and amortization.</field>
+			<field name="group_id" ref="pcf_group_42" />
+		</record>
+
+		<record id="pcf_process_217" model="pcf.process">
+			<field name="name">Perform financial reporting</field>
+			<field name="reference">090304</field>
+			<field name="description">Reporting on the organization's financial status to stakeholders. Include balance sheets, income statements, cash flow statements, and statements of shareholders' equity.</field>
+			<field name="group_id" ref="pcf_group_42" />
+		</record>
+
+		<record id="pcf_process_218" model="pcf.process">
+			<field name="name">Perform capital planning and project approval</field>
+			<field name="reference">090401</field>
+			<field name="description">Preparing a project finance report to solicit approvals in capital projects. Prepare budgets for projects that require heavy investments. Report on project finances to solicit approvals from management.</field>
+			<field name="group_id" ref="pcf_group_43" />
+		</record>
+
+		<record id="pcf_process_219" model="pcf.process">
+			<field name="name">Perform capital project accounting</field>
+			<field name="reference">090402</field>
+			<field name="description">Accounting for large-scale and large-cost investments. Manage and account for ongoing activities related to capital projects, including setting up new projects, recording project transactions, monitoring and tracking spending, closing and capitalizing projects, and measuring the financial returns on completed projects.</field>
+			<field name="group_id" ref="pcf_group_43" />
+		</record>
+
+		<record id="pcf_process_220" model="pcf.process">
+			<field name="name">Report time</field>
+			<field name="reference">090501</field>
+			<field name="description">Recording the reporting time of employees on-site. Track working days, salary calculations, holidays taken, number of hours spend in the office, billing hours, etc.</field>
+			<field name="group_id" ref="pcf_group_44" />
+		</record>
+
+		<record id="pcf_process_221" model="pcf.process">
+			<field name="name">Manage pay</field>
+			<field name="reference">090502</field>
+			<field name="description">Managing the total payments made in employees payroll, including bonuses and compensation.</field>
+			<field name="group_id" ref="pcf_group_44" />
+		</record>
+
+		<record id="pcf_process_222" model="pcf.process">
+			<field name="name">Manage and process payroll taxes</field>
+			<field name="reference">090503</field>
+			<field name="description">Deducting and paying taxes from employees' salaries.</field>
+			<field name="group_id" ref="pcf_group_44" />
+		</record>
+
+		<record id="pcf_process_223" model="pcf.process">
+			<field name="name">Process accounts payable (AP)</field>
+			<field name="reference">090601</field>
+			<field name="description">Processing payments of operating expenses and other supplier charges. This includes the development of policies and procedures around processing of accounts payable and all operations. This process is often supported by key technology enablers.</field>
+			<field name="group_id" ref="pcf_group_45" />
+		</record>
+
+		<record id="pcf_process_224" model="pcf.process">
+			<field name="name">Process expense reimbursements</field>
+			<field name="reference">090602</field>
+			<field name="description">Processing reimbursements to employees for the expenses incurred during the course of business. Approve and process advancements and reimbursements for employee expenses on the organization's behalf. Capture and report relevant tax data and manage personal accounts.</field>
+			<field name="group_id" ref="pcf_group_45" />
+		</record>
+
+		<record id="pcf_process_225" model="pcf.process">
+			<field name="name">Manage corporate credit cards</field>
+			<field name="reference">090603</field>
+			<field name="description">Handling and authoring credit cards to business entities or for corporate purchases.</field>
+			<field name="group_id" ref="pcf_group_45" />
+		</record>
+
+		<record id="pcf_process_226" model="pcf.process">
+			<field name="name">Manage treasury policies and procedures</field>
+			<field name="reference">090701</field>
+			<field name="description">Managing rules and regulations for investments in trading in bonds, currencies, financial derivatives, etc. Establish policies and procedures for investments made. Optimize liquidity in treasury operations.</field>
+			<field name="group_id" ref="pcf_group_46" />
+		</record>
+
+		<record id="pcf_process_227" model="pcf.process">
+			<field name="name">Manage cash</field>
+			<field name="reference">090702</field>
+			<field name="description">Taking care of all cash-related activities in the business. Manage and reconcile cash positions. Manage cash equivalents. Process and oversee electronic fund transfers. Develop cash flow forecasts. Manage cash flows. Produce cash management accounting transactions and reports. Manage and oversee banking relationships. Analyze, negotiate, resolve, and confirm bank fees.</field>
+			<field name="group_id" ref="pcf_group_46" />
+		</record>
+
+		<record id="pcf_process_228" model="pcf.process">
+			<field name="name">Manage in-house bank accounts</field>
+			<field name="reference">090703</field>
+			<field name="description">Managing financial services provided by an in-house bank structure in the corporation that is operating like a commercial bank.</field>
+			<field name="group_id" ref="pcf_group_46" />
+		</record>
+
+		<record id="pcf_process_229" model="pcf.process">
+			<field name="name">Manage debt and investment</field>
+			<field name="reference">090704</field>
+			<field name="description">Taking care of the organization's financial position. Manage its loans or debts from different sources and investments. Leverage the most profitable options to balance the financial position in the market.</field>
+			<field name="group_id" ref="pcf_group_46" />
+		</record>
+
+		<record id="pcf_process_230" model="pcf.process">
+			<field name="name">Monitor and execute risk and hedging transactions</field>
+			<field name="reference">090705</field>
+			<field name="description">Performing transactions that limit investment risk with the help of derivatives, such as options and futures contracts. Manage interest rates, foreign exchange, and exposure risks. Develop and execute hedging transactions. Evaluate and refine hedging positions. Produce hedge accounting transactions and reports. Monitor credit.</field>
+			<field name="group_id" ref="pcf_group_46" />
+		</record>
+
+		<record id="pcf_process_231" model="pcf.process">
+			<field name="name">Manage financial fraud/dispute cases</field>
+			<field name="reference">090706</field>
+			<field name="description">Handling cases that involve financial fraud. Resolve disputes.</field>
+			<field name="group_id" ref="pcf_group_46" />
+		</record>
+
+		<record id="pcf_process_232" model="pcf.process">
+			<field name="name">Establish internal controls, policies, and procedures</field>
+			<field name="reference">090801</field>
+			<field name="description">Forming rules and regulations to ensure the achievement of effectiveness, proficiency of operations, and reliability of financial reporting.</field>
+			<field name="group_id" ref="pcf_group_47" />
+		</record>
+
+		<record id="pcf_process_233" model="pcf.process">
+			<field name="name">Operate controls and monitor compliance with internal controls policies and procedures</field>
+			<field name="reference">090802</field>
+			<field name="description">Performing planning, management, operations, and monitoring of internal control mechanism policies and procedures in order to manage internal controls.</field>
+			<field name="group_id" ref="pcf_group_47" />
+		</record>
+
+		<record id="pcf_process_234" model="pcf.process">
+			<field name="name">Report on internal controls compliance</field>
+			<field name="reference">090803</field>
+			<field name="description">Reporting on internal controls compliance to the appropriate authority, including IT regulations and pertinent data.</field>
+			<field name="group_id" ref="pcf_group_47" />
+		</record>
+
+		<record id="pcf_process_235" model="pcf.process">
+			<field name="name">Develop tax strategy and plan</field>
+			<field name="reference">090901</field>
+			<field name="description">Setting targets for periodic tax liabilities. Assess the tax impact of various activities such as the acquisition or disposal of fixed assets or a deliberate change in number of employee.</field>
+			<field name="group_id" ref="pcf_group_48" />
+		</record>
+
+		<record id="pcf_process_236" model="pcf.process">
+			<field name="name">Process taxes</field>
+			<field name="reference">090902</field>
+			<field name="description">Processing the taxes of the organization in line with the regional taxation structure, including corporate, property, excise, and service taxes.</field>
+			<field name="group_id" ref="pcf_group_48" />
+		</record>
+
+		<record id="pcf_process_237" model="pcf.process">
+			<field name="name">Monitor international rates</field>
+			<field name="reference">091001</field>
+			<field name="description">Forecasting and monitoring changes in foreign currency value or interest rates around the world that play an important role in the organization.</field>
+			<field name="group_id" ref="pcf_group_49" />
+		</record>
+
+		<record id="pcf_process_238" model="pcf.process">
+			<field name="name">Manage transactions</field>
+			<field name="reference">091002</field>
+			<field name="description">Managing any transfer of funds in the course of conducting cross-border trades or investments, including conversion across currencies. Find the most suitable alternative for making payments, while saving taxes and avoiding any unwarranted regulation, with the objective of protecting capital.</field>
+			<field name="group_id" ref="pcf_group_49" />
+		</record>
+
+		<record id="pcf_process_239" model="pcf.process">
+			<field name="name">Monitor currency exposure/hedge currency</field>
+			<field name="reference">091003</field>
+			<field name="description">Assessing exposure to potential financial losses as a result of changes in the value of currencies. Forecast the impact of movements in foreign currency values. Enter into financial transactions designed to offset or limit potential exposure to loss.</field>
+			<field name="group_id" ref="pcf_group_49" />
+		</record>
+
+		<record id="pcf_process_240" model="pcf.process">
+			<field name="name">Report results</field>
+			<field name="reference">091004</field>
+			<field name="description">Documenting and reporting accounting entries to formally report financial gains or losses experienced as a result of foreign exchange activity.</field>
+			<field name="group_id" ref="pcf_group_49" />
+		</record>
+
+		<record id="pcf_process_241" model="pcf.process">
+			<field name="name">Screen sanctioned party list</field>
+			<field name="reference">091101</field>
+			<field name="description">Evaluating the approved list of parties for engaging in international trade in order to ensure the safety of the organization's business transactions. Examine agents that have been granted legal rights to engage in global trade and their credentials.</field>
+			<field name="group_id" ref="pcf_group_50" />
+		</record>
+
+		<record id="pcf_process_242" model="pcf.process">
+			<field name="name">Control exports and imports</field>
+			<field name="reference">091102</field>
+			<field name="description">Overseeing and directing the flow of trade to/from the organization in order to ensure financial gains.</field>
+			<field name="group_id" ref="pcf_group_50" />
+		</record>
+
+		<record id="pcf_process_243" model="pcf.process">
+			<field name="name">Classify products</field>
+			<field name="reference">091103</field>
+			<field name="description">Systematically categorizing products/services for their suitability to international trade. Create classes and categories for demarcating the types of products suitable for international trade. Study requisite national and international standards and the adherence of the organization's portfolio of offerings to these.</field>
+			<field name="group_id" ref="pcf_group_50" />
+		</record>
+
+		<record id="pcf_process_244" model="pcf.process">
+			<field name="name">Perform currency conversion</field>
+			<field name="reference">091104</field>
+			<field name="description">Identifying current exchange rates between two currencies and converting the foreign currency to that of the local monetary unit. I.E., yen to US dollar.</field>
+			<field name="group_id" ref="pcf_group_50" />
+		</record>
+
+		<record id="pcf_process_245" model="pcf.process">
+			<field name="name">Calculate duty</field>
+			<field name="reference">091105</field>
+			<field name="description">Computing the excise duty to be paid during international trade.</field>
+			<field name="group_id" ref="pcf_group_50" />
+		</record>
+
+		<record id="pcf_process_246" model="pcf.process">
+			<field name="name">Communicate with customs</field>
+			<field name="reference">091106</field>
+			<field name="description">Communicating with the customs department to ensure fluid compliance. Share pertinent information mandated by law with the government agency that controls and collects the duties levied for the international exchange of products/services.</field>
+			<field name="group_id" ref="pcf_group_50" />
+		</record>
+
+		<record id="pcf_process_247" model="pcf.process">
+			<field name="name">Document trade</field>
+			<field name="reference">091107</field>
+			<field name="description">Documenting and recording the trade processes while making transactions, noting the description, quality, number, transportation medium, indemnity, and inspection.</field>
+			<field name="group_id" ref="pcf_group_50" />
+		</record>
+
+		<record id="pcf_process_248" model="pcf.process">
+			<field name="name">Process trade preferences</field>
+			<field name="reference">091108</field>
+			<field name="description">Preparing global trade under preference, which allows the organization to import/export products at a lower or nil rate of customs duty and/or levy charge.</field>
+			<field name="group_id" ref="pcf_group_50" />
+		</record>
+
+		<record id="pcf_process_249" model="pcf.process">
+			<field name="name">Handle restitution</field>
+			<field name="reference">091109</field>
+			<field name="description">Administering and overseeing all restitution activities the organization may be subjected to. Manage compliance with apposite legal frameworks. Make any restitution that may be required by law; comply with authorities over any fines or non-financial measures imposed.</field>
+			<field name="group_id" ref="pcf_group_50" />
+		</record>
+
+		<record id="pcf_process_250" model="pcf.process">
+			<field name="name">Prepare letter of credit</field>
+			<field name="reference">091110</field>
+			<field name="description">Creating a document assuring that a seller will receive payment when certain delivery conditions are met. (If the buyer is unable to make payment on the purchase, a bank covers the outstanding amount.)</field>
+			<field name="group_id" ref="pcf_group_50" />
+		</record>
+
+		<record id="pcf_process_251" model="pcf.process">
+			<field name="name">Develop property strategy and long term vision</field>
+			<field name="reference">100101</field>
+			<field name="description">Strategizing a long-term vision for managing properties. Prepare strategies and a long-term vision for managing purchased/retained properties.</field>
+			<field name="group_id" ref="pcf_group_51" />
+		</record>
+
+		<record id="pcf_process_252" model="pcf.process">
+			<field name="name">Plan facility</field>
+			<field name="reference">100102</field>
+			<field name="description">Recognizing the needs of facility users in order to construct a project proposal that meets those needs.</field>
+			<field name="group_id" ref="pcf_group_51" />
+		</record>
+
+		<record id="pcf_process_253" model="pcf.process">
+			<field name="name">Provide workspace and facilities</field>
+			<field name="reference">100103</field>
+			<field name="description">Managing the provision of the workspace and its assets. Arrange an office space with all assets (tables, chairs, computers, admin staff, etc.) according to requirements.</field>
+			<field name="group_id" ref="pcf_group_51" />
+		</record>
+
+		<record id="pcf_process_254" model="pcf.process">
+			<field name="name">Manage facilities operations</field>
+			<field name="reference">100104</field>
+			<field name="description">Managing all operational activities of the facility. Manage how each function/business unit works. Support the manufacturing facility to attain organizational goals.</field>
+			<field name="group_id" ref="pcf_group_51" />
+		</record>
+
+		<record id="pcf_process_255" model="pcf.process">
+			<field name="name">Manage capital program for assets</field>
+			<field name="reference">100201</field>
+			<field name="description">Producing and maintaining a planning schedule and a financial plan to purchase or manufacture productive assets. Determine the investment plan, monitor capital, and secure the necessary financing in order to realize completion of the program.</field>
+			<field name="group_id" ref="pcf_group_52" />
+		</record>
+
+		<record id="pcf_process_256" model="pcf.process">
+			<field name="name">Design and plan asset construction</field>
+			<field name="reference">100202</field>
+			<field name="description">Outlining the steps and strategies needed to construct assets. Verify that all regulations are adhered to and that all permissions have been granted. Organize and plan for resources to complete construction.</field>
+			<field name="group_id" ref="pcf_group_52" />
+		</record>
+
+		<record id="pcf_process_257" model="pcf.process">
+			<field name="name">Schedule and perform construction work</field>
+			<field name="reference">100203</field>
+			<field name="description">Arranging a timetable for which to perform construction work. Schedule resources to contract assets for new or replacement assets. Reschedule or redesign assets if needed.</field>
+			<field name="group_id" ref="pcf_group_52" />
+		</record>
+
+		<record id="pcf_process_258" model="pcf.process">
+			<field name="name">Manage asset construction</field>
+			<field name="reference">100204</field>
+			<field name="description">Overseeing the performance and quality of work. Assure that records are maintained throughout the construction process. Adhere to all safety, security, and access regulations set forth by the organization and all government standards.</field>
+			<field name="group_id" ref="pcf_group_52" />
+		</record>
+
+		<record id="pcf_process_259" model="pcf.process">
+			<field name="name">Plan asset maintenance</field>
+			<field name="reference">100301</field>
+			<field name="description">Ensuring that necessary resources are available and tasks are prioritized accordingly through planning. Provide strategies and policies that identify tasks that need to be completed, and the resources necessary to fulfill those tasks.</field>
+			<field name="group_id" ref="pcf_group_53" />
+		</record>
+
+		<record id="pcf_process_260" model="pcf.process">
+			<field name="name">Manage asset maintenance</field>
+			<field name="reference">100302</field>
+			<field name="description">Ensuring that asset maintenance is conducted in a timely manner and successfully. Schedule work with the required resources with an eye on quality control and safety. Verify that contracted maintenance meets performance targets.</field>
+			<field name="group_id" ref="pcf_group_53" />
+		</record>
+
+		<record id="pcf_process_261" model="pcf.process">
+			<field name="name">Perform asset maintenance</field>
+			<field name="reference">100303</field>
+			<field name="description">Engaging in all aspects of asset maintenance. Ensure that all assets are functioning properly and to all specified codes and regulations where applicable. Maintenance includes all preventative, routine, and corrective activates.</field>
+			<field name="group_id" ref="pcf_group_53" />
+		</record>
+
+		<record id="pcf_process_262" model="pcf.process">
+			<field name="name">Develop exit strategy</field>
+			<field name="reference">100401</field>
+			<field name="description">Creating a strategy for managing asset exits.</field>
+			<field name="group_id" ref="pcf_group_54" />
+		</record>
+
+		<record id="pcf_process_263" model="pcf.process">
+			<field name="name">Decommission productive assets</field>
+			<field name="reference">100402</field>
+			<field name="description">Retiring assets that are no longer viable to the business. Decommission assets that are no longer in working order, are out of date, or whose maintenance exceeds the cost of replacement.</field>
+			<field name="group_id" ref="pcf_group_54" />
+		</record>
+
+		<record id="pcf_process_264" model="pcf.process">
+			<field name="name">Perform sale or trade</field>
+			<field name="reference">100403</field>
+			<field name="description">Performing the sale of assets. Achieve and complete the sale process. Deliver the end product to the customers.</field>
+			<field name="group_id" ref="pcf_group_54" />
+		</record>
+
+		<record id="pcf_process_265" model="pcf.process">
+			<field name="name">Manage take-back centers</field>
+			<field name="reference">100404</field>
+			<field name="description">Managing locations where end-of-life assets are evaluated for decommissioning, disassembly, recycling, etc.</field>
+			<field name="group_id" ref="pcf_group_54" />
+		</record>
+
+		<record id="pcf_process_266" model="pcf.process">
+			<field name="name">Dismantle assets</field>
+			<field name="reference">100405</field>
+			<field name="description">Dismantling an asset into manageable parts. The parts may follow different dispositions, such as resale, reuse, recycle, etc.</field>
+			<field name="group_id" ref="pcf_group_54" />
+		</record>
+
+		<record id="pcf_process_267" model="pcf.process">
+			<field name="name">Track parts</field>
+			<field name="reference">100406</field>
+			<field name="description">Tracking the disposition of all parts from end-of-life assets. Tracking should provide an audit trail to include source, rational for disposition, and destination.</field>
+			<field name="group_id" ref="pcf_group_54" />
+		</record>
+
+		<record id="pcf_process_268" model="pcf.process">
+			<field name="name">Recycle parts</field>
+			<field name="reference">100407</field>
+			<field name="description">Recycling parts in accordance with legal, regulatory, and social/environmental responsibilities.</field>
+			<field name="group_id" ref="pcf_group_54" />
+		</record>
+
+		<record id="pcf_process_269" model="pcf.process">
+			<field name="name">Ship hazardous material</field>
+			<field name="reference">100408</field>
+			<field name="description">Planning, conducting, and tracking shipment of hazardous materials.</field>
+			<field name="group_id" ref="pcf_group_54" />
+		</record>
+
+		<record id="pcf_process_270" model="pcf.process">
+			<field name="name">Provide government reporting</field>
+			<field name="reference">100409</field>
+			<field name="description">Preparing and distributing government reports.</field>
+			<field name="group_id" ref="pcf_group_54" />
+		</record>
+
+		<record id="pcf_process_271" model="pcf.process">
+			<field name="name">Perform abandonment</field>
+			<field name="reference">100410</field>
+			<field name="description">Planning and performing abandonment activities. Whether facilities or equipment, ensure assets to be abandoned are safe, secure, and meet all legal, regulatory, and social/environmental responsibilities.</field>
+			<field name="group_id" ref="pcf_group_54" />
+		</record>
+
+		<record id="pcf_process_272" model="pcf.process">
+			<field name="name">Perform waste and hazardous goods management</field>
+			<field name="reference">100411</field>
+			<field name="description">Planning and performing waste and hazardous goods management. In compliance with all legal, regulatory, and social/environmental requirements, plan, document, and conduct hazardous material handling, disposal, and reporting.</field>
+			<field name="group_id" ref="pcf_group_54" />
+		</record>
+
+		<record id="pcf_process_273" model="pcf.process">
+			<field name="name">Establish the enterprise risk framework and policies</field>
+			<field name="reference">110101</field>
+			<field name="description">Creating an agenda for the rules and regulations of enterprise risk that deal with hazardous, financial, operational, and strategic risks.</field>
+			<field name="group_id" ref="pcf_group_55" />
+		</record>
+
+		<record id="pcf_process_274" model="pcf.process">
+			<field name="name">Oversee and coordinate enterprise risk management activities</field>
+			<field name="reference">110102</field>
+			<field name="description">Coordinating to plan, organize, lead, and control the activities of an organization in order to minimize the special effects of risk on capital and earnings.</field>
+			<field name="group_id" ref="pcf_group_55" />
+		</record>
+
+		<record id="pcf_process_275" model="pcf.process">
+			<field name="name">Manage business unit and function risk</field>
+			<field name="reference">110103</field>
+			<field name="description">Analyzing the threats a business unit/function faces to prioritize the controls it implements.</field>
+			<field name="group_id" ref="pcf_group_55" />
+		</record>
+
+		<record id="pcf_process_276" model="pcf.process">
+			<field name="name">Establish compliance framework and policies</field>
+			<field name="reference">110201</field>
+			<field name="description">Developing a set of procedures detailing an organization's progress in complying with established guidelines, provisions, and legislation.</field>
+			<field name="group_id" ref="pcf_group_56" />
+		</record>
+
+		<record id="pcf_process_277" model="pcf.process">
+			<field name="name">Manage regulatory compliance</field>
+			<field name="reference">110202</field>
+			<field name="description">Obeying laws, guidelines, strategies, and stipulations related to the business.</field>
+			<field name="group_id" ref="pcf_group_56" />
+		</record>
+
+		<record id="pcf_process_278" model="pcf.process">
+			<field name="name">Create remediation plans</field>
+			<field name="reference">110301</field>
+			<field name="description">Creating plans for remediation efforts. Make a plan to address a case of environmental adulteration. Identify and treat the adulteration so that the area will become operational again.</field>
+			<field name="group_id" ref="pcf_group_57" />
+		</record>
+
+		<record id="pcf_process_279" model="pcf.process">
+			<field name="name">Contact and confer with experts</field>
+			<field name="reference">110302</field>
+			<field name="description">Discussing and soliciting advice from experts for in order to incorporate their suggestion (regarding Create remediation plans [11201]).</field>
+			<field name="group_id" ref="pcf_group_57" />
+		</record>
+
+		<record id="pcf_process_280" model="pcf.process">
+			<field name="name">Identify/dedicate resources</field>
+			<field name="reference">110303</field>
+			<field name="description">Identifying and dedicating the resources for managing remediation efforts. Discern the resources needed for remediation efforts. Dispense with resources in a sound and well-reasoned manner.</field>
+			<field name="group_id" ref="pcf_group_57" />
+		</record>
+
+		<record id="pcf_process_281" model="pcf.process">
+			<field name="name">Investigate legal aspects</field>
+			<field name="reference">110304</field>
+			<field name="description">Examining regulatory and legislative frameworks. Obligate the organization to remediate any damages through compensations, fines, and any other remedial efforts necessitated to correct the situations. Analyze local environmental laws, binding international covenants, etc. in order to examine legal accuracy about the rules and procedures.</field>
+			<field name="group_id" ref="pcf_group_57" />
+		</record>
+
+		<record id="pcf_process_282" model="pcf.process">
+			<field name="name">Investigate damage cause</field>
+			<field name="reference">110305</field>
+			<field name="description">Studying the causes of damage, which could be environmental, physical, social, etc. at country level in order to institute better policies and regulations.</field>
+			<field name="group_id" ref="pcf_group_57" />
+		</record>
+
+		<record id="pcf_process_283" model="pcf.process">
+			<field name="name">Amend or create policy</field>
+			<field name="reference">110306</field>
+			<field name="description">Crafting a new framework of policies and procedures for deploying remediation efforts, or change existing policies and procedures. Adapt the policy structure to the context of the apposite national and international regulatory frameworks.</field>
+			<field name="group_id" ref="pcf_group_57" />
+		</record>
+
+		<record id="pcf_process_284" model="pcf.process">
+			<field name="name">Develop the business resilience strategy</field>
+			<field name="reference">110401</field>
+			<field name="description">Creating a strategy for rapidly adapting to disturbances. Maintain continuous business processes and protecting employees, assets, and overall brand equity.</field>
+			<field name="group_id" ref="pcf_group_58" />
+		</record>
+
+		<record id="pcf_process_285" model="pcf.process">
+			<field name="name">Perform continuous business operations planning</field>
+			<field name="reference">110402</field>
+			<field name="description">Developing plans to ensure continuous business operations.</field>
+			<field name="group_id" ref="pcf_group_58" />
+		</record>
+
+		<record id="pcf_process_286" model="pcf.process">
+			<field name="name">Test continuous business operations</field>
+			<field name="reference">110403</field>
+			<field name="description">Assessing ongoing activities within the organization that are not intended to stop except for in an emergency.</field>
+			<field name="group_id" ref="pcf_group_58" />
+		</record>
+
+		<record id="pcf_process_287" model="pcf.process">
+			<field name="name">Maintain continuous business operations</field>
+			<field name="reference">110404</field>
+			<field name="description">Evaluating business operations. Determine which activities generate revenues, perform best, and provide good returns.</field>
+			<field name="group_id" ref="pcf_group_58" />
+		</record>
+
+		<record id="pcf_process_288" model="pcf.process">
+			<field name="name">Share knowledge of specific risks across other parts of the organization</field>
+			<field name="reference">110405</field>
+			<field name="description">Sharing information about risks and resilience strategies of business operations across the organization so that prospective risks can be avoided.</field>
+			<field name="group_id" ref="pcf_group_58" />
+		</record>
+
+		<record id="pcf_process_289" model="pcf.process">
+			<field name="name">Plan, build, and manage lender relations</field>
+			<field name="reference">120101</field>
+			<field name="description">Building and managing relations with bankers or lenders through strong products/services strategies that bankers would want to invest in. Foster a receptive environment for low rates of interest, easy access to loans, etc.</field>
+			<field name="group_id" ref="pcf_group_59" />
+		</record>
+
+		<record id="pcf_process_290" model="pcf.process">
+			<field name="name">Plan, build, and manage analyst relations</field>
+			<field name="reference">120102</field>
+			<field name="description">Creating and maintaining long-term relations with analysts. Involve analysts in strategy and product decisions in order to elicit valuable information.</field>
+			<field name="group_id" ref="pcf_group_59" />
+		</record>
+
+		<record id="pcf_process_291" model="pcf.process">
+			<field name="name">Communicate with shareholders</field>
+			<field name="reference">120103</field>
+			<field name="description">Practicing regular, transparent communication with shareholders through annual shareholders' meetings, quarterly earnings calls, shareholders letters, one-on-one emails or calls, etc.</field>
+			<field name="group_id" ref="pcf_group_59" />
+		</record>
+
+		<record id="pcf_process_292" model="pcf.process">
+			<field name="name">Manage government relations</field>
+			<field name="reference">120201</field>
+			<field name="description">Persuading public and government policy at the local, regional, national, and global level (subject to government regulations).</field>
+			<field name="group_id" ref="pcf_group_60" />
+		</record>
+
+		<record id="pcf_process_293" model="pcf.process">
+			<field name="name">Manage relations with quasi-government bodies</field>
+			<field name="reference">120202</field>
+			<field name="description">Managing relations with quasi-governmental organizations, corporations, businesses, or any other agency that is treated by national laws and principles to be under the supervision of the government but also distinct and self-directed from the government.</field>
+			<field name="group_id" ref="pcf_group_60" />
+		</record>
+
+		<record id="pcf_process_294" model="pcf.process">
+			<field name="name">Manage relations with trade or industry groups</field>
+			<field name="reference">120203</field>
+			<field name="description">Managing relations with organizations established and financed by businesses that operate in a specific industry. Participate in public relations actions such as lobbying and publishing, advertising, education, and political donations.</field>
+			<field name="group_id" ref="pcf_group_60" />
+		</record>
+
+		<record id="pcf_process_295" model="pcf.process">
+			<field name="name">Manage lobby activities</field>
+			<field name="reference">120204</field>
+			<field name="description">Managing lobbying activities to affect government policies.</field>
+			<field name="group_id" ref="pcf_group_60" />
+		</record>
+
+		<record id="pcf_process_296" model="pcf.process">
+			<field name="name">Report financial results</field>
+			<field name="reference">120301</field>
+			<field name="description">Reporting financial results to management, and releasing results to the public. Report financial statements, including the income statement, balance sheet, and statement of cash flows.</field>
+			<field name="group_id" ref="pcf_group_61" />
+		</record>
+
+		<record id="pcf_process_297" model="pcf.process">
+			<field name="name">Report audit findings</field>
+			<field name="reference">120302</field>
+			<field name="description">Reporting audit findings to management. Practice an internal audit with criteria for confirming a problem, a description of the situation, and the root cause of the problem. Make recommendations that resolve the issue.</field>
+			<field name="group_id" ref="pcf_group_61" />
+		</record>
+
+		<record id="pcf_process_298" model="pcf.process">
+			<field name="name">Create ethics policies</field>
+			<field name="reference">120401</field>
+			<field name="description">Creating a code of ethics that communicate the organization's philosophy to employees, vendors, customers, clients, and the public.</field>
+			<field name="group_id" ref="pcf_group_62" />
+		</record>
+
+		<record id="pcf_process_299" model="pcf.process">
+			<field name="name">Manage corporate governance policies</field>
+			<field name="reference">120402</field>
+			<field name="description">Administering the system of rules, practices, and processes through which a company is directed and controlled. Balance stakeholder interests including shareholders, management, customers, suppliers, financiers, government, and the community. Outline a strategy for achieving organizational goals, from action plans and internal controls to performance measurement and corporate disclosure.</field>
+			<field name="group_id" ref="pcf_group_62" />
+		</record>
+
+		<record id="pcf_process_300" model="pcf.process">
+			<field name="name">Develop and perform preventive law programs</field>
+			<field name="reference">120403</field>
+			<field name="description">Creating and applying programs and activities. Encourage the adherence preventive laws, such as environmental law, sex discrimination, computer law, estate planning, corporate compliance, business planning, and property transactions.</field>
+			<field name="group_id" ref="pcf_group_62" />
+		</record>
+
+		<record id="pcf_process_301" model="pcf.process">
+			<field name="name">Ensure compliance</field>
+			<field name="reference">120404</field>
+			<field name="description">Ensuring the organization's compliance position. Validate compliance with different statutes, regulatory directions, and legal principles (using Establish compliance framework and policies [17468]). Coordinate with compliance and risk management personnel.</field>
+			<field name="group_id" ref="pcf_group_62" />
+		</record>
+
+		<record id="pcf_process_302" model="pcf.process">
+			<field name="name">Manage outside counsel</field>
+			<field name="reference">120405</field>
+			<field name="description">Managing professionals, sought externally for assistance over legal and ethical concerns. Administer and oversee assistance from subject matter experts and professionals for sourcing expert opinion and counseling over legal and ethical matters.</field>
+			<field name="group_id" ref="pcf_group_62" />
+		</record>
+
+		<record id="pcf_process_303" model="pcf.process">
+			<field name="name">Protect intellectual property</field>
+			<field name="reference">120406</field>
+			<field name="description">Safeguarding the intellectual property of the organization. This process requires the organization to protect a wide variety of intellectual property created by it. It involves creating and managing non-disclosure agreements (NDAs), following up on current developments in the areas where the organization holds patents, tracking the use of the organization's copyrighted material, creating and upholding licensing terms, and administering policies for safeguarding intellectual property.</field>
+			<field name="group_id" ref="pcf_group_62" />
+		</record>
+
+		<record id="pcf_process_304" model="pcf.process">
+			<field name="name">Resolve disputes and litigations</field>
+			<field name="reference">120407</field>
+			<field name="description">Resolving disputes or civil lawsuits internally or externally.</field>
+			<field name="group_id" ref="pcf_group_62" />
+		</record>
+
+		<record id="pcf_process_305" model="pcf.process">
+			<field name="name">Provide legal advice/counseling</field>
+			<field name="reference">120408</field>
+			<field name="description">Providing legal advice concerning the substance or procedure of a law in relation to a particular situation.</field>
+			<field name="group_id" ref="pcf_group_62" />
+		</record>
+
+		<record id="pcf_process_306" model="pcf.process">
+			<field name="name">Negotiate and document agreements/contracts</field>
+			<field name="reference">120409</field>
+			<field name="description">Negotiating terms to reach a final draft of a contract that is acceptable to all parties.</field>
+			<field name="group_id" ref="pcf_group_62" />
+		</record>
+
+		<record id="pcf_process_307" model="pcf.process">
+			<field name="name">Manage community relations</field>
+			<field name="reference">120501</field>
+			<field name="description">Developing and administering community relations. Establish business connections with the people constituting the environment the organization operates in and draws resources from in order to foster mutual understanding, trust, and support. Create programs that promote the organization's image in a positive and community-oriented way.</field>
+			<field name="group_id" ref="pcf_group_63" />
+		</record>
+
+		<record id="pcf_process_308" model="pcf.process">
+			<field name="name">Manage media relations</field>
+			<field name="reference">120502</field>
+			<field name="description">Developing and managing relations with media. Develop connections with journalists to solicit critical, third-party endorsements for a product, issue, service, or organization.</field>
+			<field name="group_id" ref="pcf_group_63" />
+		</record>
+
+		<record id="pcf_process_309" model="pcf.process">
+			<field name="name">Promote political stability</field>
+			<field name="reference">120503</field>
+			<field name="description">Promoting political security and stability in the regions where the organization conducts business. Encourage political stability in the regions where the organization operates. Support civic programs, citizen engagement, connection platforms, etc.</field>
+			<field name="group_id" ref="pcf_group_63" />
+		</record>
+
+		<record id="pcf_process_310" model="pcf.process">
+			<field name="name">Create press releases</field>
+			<field name="reference">120504</field>
+			<field name="description">Developing press releases to communicate developments and generate interest in the organization.</field>
+			<field name="group_id" ref="pcf_group_63" />
+		</record>
+
+		<record id="pcf_process_311" model="pcf.process">
+			<field name="name">Issue press releases</field>
+			<field name="reference">120505</field>
+			<field name="description">Issuing press releases to carefully selected media in distribution channels such as the web, newspapers, and social media.</field>
+			<field name="group_id" ref="pcf_group_63" />
+		</record>
+
+		<record id="pcf_process_312" model="pcf.process">
+			<field name="name">Establish and maintain process management governance</field>
+			<field name="reference">130101</field>
+			<field name="description">Defining and managing the organization's approach to governing business process management. Establish and manage tools to support the governance process. Assign ownership for all business processes. Perform activities to administer the governing process.</field>
+			<field name="group_id" ref="pcf_group_64" />
+		</record>
+
+		<record id="pcf_process_313" model="pcf.process">
+			<field name="name">Define and manage process frameworks</field>
+			<field name="reference">130102</field>
+			<field name="description">Determining and organizing the structural composition of business processes. Design, establish, and administer the framework. Identify any cross-functional processes that are mandatory for achieving business excellence.</field>
+			<field name="group_id" ref="pcf_group_64" />
+		</record>
+
+		<record id="pcf_process_314" model="pcf.process">
+			<field name="name">Define processes</field>
+			<field name="reference">130103</field>
+			<field name="description">Outlining and establishing the business processes of the organization. Scope, analyze, map, and publish processes for the employees who may require it.</field>
+			<field name="group_id" ref="pcf_group_64" />
+		</record>
+
+		<record id="pcf_process_315" model="pcf.process">
+			<field name="name">Manage process performance</field>
+			<field name="reference">130104</field>
+			<field name="description">Evaluating and handling the performance of business processes. Provide training to process owners. Support the execution of business processes. Measure and report the performance of the business processes.</field>
+			<field name="group_id" ref="pcf_group_64" />
+		</record>
+
+		<record id="pcf_process_316" model="pcf.process">
+			<field name="name">Improve processes</field>
+			<field name="reference">130105</field>
+			<field name="description">Identifying, selecting, and managing improvements. Based on the type and scope of the improvement, determination of the appropriate improvement methodology (e.g., Lean, Six Sigma, etc.) should guide the effort. This includes continuous improvement, process redesign, process reengineering, and application of the organizations approaches for Manage projects.</field>
+			<field name="group_id" ref="pcf_group_64" />
+		</record>
+
+		<record id="pcf_process_317" model="pcf.process">
+			<field name="name">Manage portfolio</field>
+			<field name="reference">130201</field>
+			<field name="description">Managing the business portfolio of the organization, including investments, holdings, products, businesses, and brands. Establish a portfolio strategy. Define portfolio governance. Monitor and control the portfolio.</field>
+			<field name="group_id" ref="pcf_group_65" />
+		</record>
+
+		<record id="pcf_process_318" model="pcf.process">
+			<field name="name">Manage programs</field>
+			<field name="reference">130202</field>
+			<field name="description">Establishing, implementing, and managing business programs. Successfully handle related projects that together constitute a program. Establish the program structure and approach. Coordinate with stakeholders and partners. Execute the program. Assess and report the performance of the program. Coordinate and prioritize resources across projects. Manage links between the projects and the overall costs and risks of the program.</field>
+			<field name="group_id" ref="pcf_group_65" />
+		</record>
+
+		<record id="pcf_process_319" model="pcf.process">
+			<field name="name">Manage projects</field>
+			<field name="reference">130203</field>
+			<field name="description">Establishing the scope of the projects. Create plans for implementing the projects. Initiate projects. Review and report project performance to management. Close projects.</field>
+			<field name="group_id" ref="pcf_group_65" />
+		</record>
+
+		<record id="pcf_process_320" model="pcf.process">
+			<field name="name">Establish quality requirements</field>
+			<field name="reference">130301</field>
+			<field name="description">Determining essential activities, processes, and attributes for securing enterprise quality. Outline critical characteristics for quality. Outline activities encouraging the preservation of quality. Create quality controls. Confirm capabilities in accordance with quality requirements. Finalize the plan for quality maintenance.</field>
+			<field name="group_id" ref="pcf_group_66" />
+		</record>
+
+		<record id="pcf_process_321" model="pcf.process">
+			<field name="name">Evaluate performance to requirements</field>
+			<field name="reference">130302</field>
+			<field name="description">Analyzing if the performance of the quality plan has achieved the estimated and desired requirements. Conduct tests against the quality plan. Assess the results of these tests.</field>
+			<field name="group_id" ref="pcf_group_66" />
+		</record>
+
+		<record id="pcf_process_322" model="pcf.process">
+			<field name="name">Manage non-conformance</field>
+			<field name="reference">130303</field>
+			<field name="description">Handling any nonconformance activities or events. Assess the potential impact of the nonconformity. Decide the immediate actions to take. Identify the root causes. Take corrective or preventive action. Ensure future conformance.</field>
+			<field name="group_id" ref="pcf_group_66" />
+		</record>
+
+		<record id="pcf_process_323" model="pcf.process">
+			<field name="name">Implement and maintain the enterprise quality management system (EQMS)</field>
+			<field name="reference">130304</field>
+			<field name="description">Establishing and administering the software that manages content and business processes for quality and compliance across the value chain. Define the quality strategy. Plan and deploy the EQMS scope, targets, and goals. Identify core process controls and metric. Develop EQMS governance. Assess the performance of EQMS. Encourage improvements in EQMS.</field>
+			<field name="group_id" ref="pcf_group_66" />
+		</record>
+
+		<record id="pcf_process_324" model="pcf.process">
+			<field name="name">Plan for change</field>
+			<field name="reference">130401</field>
+			<field name="description">Evaluating impact and planning change activities. Spanning the lifecycle of change from initial concept, to designing, implementing, and sustaining the change, change planning identifies the activities to engage and enable the stakeholders and all impacted by the change. Change plans should address the interplay between people, process, technology, and knowledge to guide the transition, or transformation, from current state to the future state.</field>
+			<field name="group_id" ref="pcf_group_67" />
+		</record>
+
+		<record id="pcf_process_325" model="pcf.process">
+			<field name="name">Design the change</field>
+			<field name="reference">130402</field>
+			<field name="description">Developing plans for change management, training, communication, and rewards/incentives. Establish metrics for measuring the change adoption. Clarify new roles for employees. Identify budgets.</field>
+			<field name="group_id" ref="pcf_group_67" />
+		</record>
+
+		<record id="pcf_process_326" model="pcf.process">
+			<field name="name">Implement change</field>
+			<field name="reference">130403</field>
+			<field name="description">Effectuating the change within the desired impact areas of the organization. Ensure adequate commitment from all corners of the organization for the desired change. Create support structures. Refashion all processes deemed necessary. Observe the progress.</field>
+			<field name="group_id" ref="pcf_group_67" />
+		</record>
+
+		<record id="pcf_process_327" model="pcf.process">
+			<field name="name">Sustain improvement</field>
+			<field name="reference">130404</field>
+			<field name="description">Sustaining the impact of the change process in order to enact continual process improvement. Monitor the performance of re-engineered business processes. Identify best practices and potential issues. Effectuate remedial steps.</field>
+			<field name="group_id" ref="pcf_group_67" />
+		</record>
+
+		<record id="pcf_process_328" model="pcf.process">
+			<field name="name">Develop KM strategy</field>
+			<field name="reference">130501</field>
+			<field name="description">Creating a plan for managing the organization's knowledge base. Determine what kind of specialized knowledge the organization possesses, which elements of this collective knowledge can prove beneficial, how to capture and maintain this knowledge, how to grant access to this library of information, and how the organization should proceed.</field>
+			<field name="group_id" ref="pcf_group_68" />
+		</record>
+
+		<record id="pcf_process_329" model="pcf.process">
+			<field name="name">Assess KM capabilities</field>
+			<field name="reference">130502</field>
+			<field name="description">Assessing the maturity of the existing initiatives in knowledge management, and evaluating existing KM approaches. Identify the gaps and needs in order to enhance the existing KM approaches. Develop and implement new KM approaches.</field>
+			<field name="group_id" ref="pcf_group_68" />
+		</record>
+
+		<record id="pcf_process_330" model="pcf.process">
+			<field name="name">Design and implement KM capabilities</field>
+			<field name="reference">130503</field>
+			<field name="description">Creating knowledge bases and other repositories to preserve and develop company expertise, and to train new employees.</field>
+			<field name="group_id" ref="pcf_group_68" />
+		</record>
+
+		<record id="pcf_process_331" model="pcf.process">
+			<field name="name">Evolve and sustain KM capabilities</field>
+			<field name="reference">130504</field>
+			<field name="description">Developing resources for improved knowledge management and knowledge engineering.</field>
+			<field name="group_id" ref="pcf_group_68" />
+		</record>
+
+		<record id="pcf_process_332" model="pcf.process">
+			<field name="name">Define and manage organizational performance strategy</field>
+			<field name="reference">130601</field>
+			<field name="description">Creating and implementing a strategy for managing organizational performance. The strategy should include approaches for measuring, tracking, streamlining, and improving internal performance. It encompasses a blueprint for the tactical measurement of internal processes and work force improvement, in alignment with Employee Metrics Developed and Managed [10526].</field>
+			<field name="group_id" ref="pcf_group_69" />
+		</record>
+
+		<record id="pcf_process_333" model="pcf.process">
+			<field name="name">Benchmark performance</field>
+			<field name="reference">130602</field>
+			<field name="description">Comparing organizational performance internally or externally with other organizations.</field>
+			<field name="group_id" ref="pcf_group_69" />
+		</record>
+
+		<record id="pcf_process_334" model="pcf.process">
+			<field name="name">Evaluate performance</field>
+			<field name="reference">130603</field>
+			<field name="description">Assessing process data, measures, and trends in an effort to evaluate process performance and identify possible improvements.</field>
+			<field name="group_id" ref="pcf_group_69" />
+		</record>
+
+		<record id="pcf_process_335" model="pcf.process">
+			<field name="name">Identify needs from stakeholders</field>
+			<field name="reference">130701</field>
+			<field name="description">Gathering information from stakeholders prior to conducting analytics.</field>
+			<field name="group_id" ref="pcf_group_70" />
+		</record>
+
+		<record id="pcf_process_336" model="pcf.process">
+			<field name="name">Scope analytics project</field>
+			<field name="reference">130702</field>
+			<field name="description">Determining the size and scale of the project based upon the collected information and analytics.</field>
+			<field name="group_id" ref="pcf_group_70" />
+		</record>
+
+		<record id="pcf_process_337" model="pcf.process">
+			<field name="name">Develop and manage hypotheses</field>
+			<field name="reference">130703</field>
+			<field name="description">Creating theories that explain empirical data. Use the hypotheses to guide feature selection in the process of data collection.</field>
+			<field name="group_id" ref="pcf_group_70" />
+		</record>
+
+		<record id="pcf_process_338" model="pcf.process">
+			<field name="name">Collect data</field>
+			<field name="reference">130704</field>
+			<field name="description">Gathering and harvesting structured and unstructured data from disparate sources. Clean and pre-process data. Remove duplicates. Convert to a uniform format to make records comparable.</field>
+			<field name="group_id" ref="pcf_group_70" />
+		</record>
+
+		<record id="pcf_process_339" model="pcf.process">
+			<field name="name">Prepare data</field>
+			<field name="reference">130705</field>
+			<field name="description">Creation and validation of data in order to initiate the process of analysis.</field>
+			<field name="group_id" ref="pcf_group_70" />
+		</record>
+
+		<record id="pcf_process_340" model="pcf.process">
+			<field name="name">Analyze data</field>
+			<field name="reference">130706</field>
+			<field name="description">Conducting data analysis. Choose statistical algorithms that best reveal patterns and trends in the data. Compare with hypotheses and time series forecasts. Determine error rates and significant outliers.</field>
+			<field name="group_id" ref="pcf_group_70" />
+		</record>
+
+		<record id="pcf_process_341" model="pcf.process">
+			<field name="name">Create data models</field>
+			<field name="reference">130707</field>
+			<field name="description">Creation of conceptual and physical data models as an outline for data structure and storage.</field>
+			<field name="group_id" ref="pcf_group_70" />
+		</record>
+
+		<record id="pcf_process_342" model="pcf.process">
+			<field name="name">Review data models with stakeholders</field>
+			<field name="reference">130708</field>
+			<field name="description">Confirm data models represent the hypothesis supporting the original research question.</field>
+			<field name="group_id" ref="pcf_group_70" />
+		</record>
+
+		<record id="pcf_process_343" model="pcf.process">
+			<field name="name">Refine data models</field>
+			<field name="reference">130709</field>
+			<field name="description">Make required changes to data model based upon review with stakeholders.</field>
+			<field name="group_id" ref="pcf_group_70" />
+		</record>
+
+		<record id="pcf_process_344" model="pcf.process">
+			<field name="name">Report on analysis</field>
+			<field name="reference">130710</field>
+			<field name="description">Summarizing and documenting the results of data analysis. Create graphs and visualizations to illustrate numerical findings to make them more accessible to readers.</field>
+			<field name="group_id" ref="pcf_group_70" />
+		</record>
+
+		<record id="pcf_process_345" model="pcf.process">
+			<field name="name">Identify remedial actions</field>
+			<field name="reference">130711</field>
+			<field name="description">Determining the steps that need to be taken to correct the shortcomings.</field>
+			<field name="group_id" ref="pcf_group_70" />
+		</record>
+
+		<record id="pcf_process_346" model="pcf.process">
+			<field name="name">Determine environmental health and safety impacts</field>
+			<field name="reference">130801</field>
+			<field name="description">Determining the impact of EHS offering--and the procedures it employs to process them--on the environment at large, as well as the health and safety of employees. Evaluate the environmental impact of the organization's products, services, and operations. Conduct health, safety, and environmental audits.</field>
+			<field name="group_id" ref="pcf_group_71" />
+		</record>
+
+		<record id="pcf_process_347" model="pcf.process">
+			<field name="name">Develop EHS program</field>
+			<field name="reference">130802</field>
+			<field name="description">Identify the requirements for regulation and shareholders. Assess future risks and opportunities. Develop a policy for the EHS program. Record and manage EHS program events.</field>
+			<field name="group_id" ref="pcf_group_71" />
+		</record>
+
+		<record id="pcf_process_348" model="pcf.process">
+			<field name="name">Monitor and manage EHS program</field>
+			<field name="reference">130803</field>
+			<field name="description">Managing the performance, costs and benefits of EHS. Measure and report the performance of EHS. Implement plans for emergency response and pollution prevention. Train and educate employees. Provide EHS support.</field>
+			<field name="group_id" ref="pcf_group_71" />
+		</record>
+
+		<record id="pcf_process_349" model="pcf.process">
+			<field name="name">Develop sustainability capability</field>
+			<field name="reference">130901</field>
+			<field name="description">Developing sustainability (ESG) capabilities for the organization. Understand and communicate legal, regulatory, and social/environmental requirements. Establish policies, objectives, guidelines and approaches for ESG efforts and reporting.</field>
+			<field name="group_id" ref="pcf_group_72" />
+		</record>
+
+		<record id="pcf_process_350" model="pcf.process">
+			<field name="name">Manage sustainability capability</field>
+			<field name="reference">130902</field>
+			<field name="description">Managing sustainability across the organization. Provide training, support, reporting, and oversight to the distributed sustainability efforts across functional units and support services.</field>
+			<field name="group_id" ref="pcf_group_72" />
+		</record>
+	</data>
+</odoo>

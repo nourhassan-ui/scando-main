@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Valor Clients Section - Auto-scrolling Client Logos Showcase -->
+    <template id="s_valor_clients_section" name="Valor Our Clients">
+        <section class="ve-clients-wrapper s_allow_columns" data-snippet="s_valor_clients_section" data-name="Valor Our Clients">
+            <div class="container">
+                <!-- Section Header -->
+                <div class="ve-clients-header">
+                    <h2 class="ve-clients-title">Our Valued Clients</h2>
+                    <p class="ve-clients-subtitle">
+                        Proud to partner with leading pharmaceutical and healthcare organizations across the Middle East and beyond, delivering excellence in professional development and organizational growth.
+                    </p>
+                </div>
+                
+                <!-- Auto-scrolling Logo Bar -->
+                <div class="ve-clients-scroll-container">
+                    <div class="ve-clients-scroll-track">
+                        <!-- First set of logos -->
+                        <div class="ve-client-logo">
+                            <img src="/scando_theme/static/src/img/clients/utopia.png" alt="Utopia - The Life You Deserve" loading="lazy"/>
+                        </div>
+                        <div class="ve-client-logo">
+                            <img src="/scando_theme/static/src/img/clients/nerhadou.png" alt="Nerhadou International - For Pharmaceuticals &amp; Nutraceuticals" loading="lazy"/>
+                        </div>
+                        <div class="ve-client-logo">
+                            <img src="/scando_theme/static/src/img/clients/vacsera.png" alt="Vacsera" loading="lazy"/>
+                        </div>
+                        <div class="ve-client-logo">
+                            <img src="/scando_theme/static/src/img/clients/zeta-pharma.png" alt="Zeta Pharma" loading="lazy"/>
+                        </div>
+                        <div class="ve-client-logo">
+                            <img src="/scando_theme/static/src/img/clients/hi-pharm.png" alt="Hi Pharm - For Manufacturing Pharmaceuticals &amp; Chemicals" loading="lazy"/>
+                        </div>
+                        <div class="ve-client-logo">
+                            <img src="/scando_theme/static/src/img/clients/eva-pharma.png" alt="Eva Pharma" loading="lazy"/>
+                        </div>
+                        <div class="ve-client-logo">
+                            <img src="/scando_theme/static/src/img/clients/dh.png" alt="DH" loading="lazy"/>
+                        </div>
+                        <div class="ve-client-logo">
+                            <img src="/scando_theme/static/src/img/clients/pharaonia.png" alt="Pharaonia Pharmaceuticals" loading="lazy"/>
+                        </div>
+                        <div class="ve-client-logo">
+                            <img src="/scando_theme/static/src/img/clients/mash-premiere.png" alt="Mash Premiere - For Pharmaceutical Industry - We Build Trust" loading="lazy"/>
+                        </div>
+                        
+                        <!-- Duplicate set for seamless scrolling -->
+                        <div class="ve-client-logo">
+                            <img src="/scando_theme/static/src/img/clients/utopia.png" alt="Utopia - The Life You Deserve" loading="lazy"/>
+                        </div>
+                        <div class="ve-client-logo">
+                            <img src="/scando_theme/static/src/img/clients/nerhadou.png" alt="Nerhadou International - For Pharmaceuticals &amp; Nutraceuticals" loading="lazy"/>
+                        </div>
+                        <div class="ve-client-logo">
+                            <img src="/scando_theme/static/src/img/clients/vacsera.png" alt="Vacsera" loading="lazy"/>
+                        </div>
+                        <div class="ve-client-logo">
+                            <img src="/scando_theme/static/src/img/clients/zeta-pharma.png" alt="Zeta Pharma" loading="lazy"/>
+                        </div>
+                        <div class="ve-client-logo">
+                            <img src="/scando_theme/static/src/img/clients/hi-pharm.png" alt="Hi Pharm - For Manufacturing Pharmaceuticals &amp; Chemicals" loading="lazy"/>
+                        </div>
+                        <div class="ve-client-logo">
+                            <img src="/scando_theme/static/src/img/clients/eva-pharma.png" alt="Eva Pharma" loading="lazy"/>
+                        </div>
+                        <div class="ve-client-logo">
+                            <img src="/scando_theme/static/src/img/clients/dh.png" alt="DH" loading="lazy"/>
+                        </div>
+                        <div class="ve-client-logo">
+                            <img src="/scando_theme/static/src/img/clients/pharaonia.png" alt="Pharaonia Pharmaceuticals" loading="lazy"/>
+                        </div>
+                        <div class="ve-client-logo">
+                            <img src="/scando_theme/static/src/img/clients/mash-premiere.png" alt="Mash Premiere - For Pharmaceutical Industry - We Build Trust" loading="lazy"/>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Industries Served -->
+                <div class="ve-industries-section">
+                    <h3 class="ve-industries-title">Industries We Serve</h3>
+                    <div class="ve-industries-grid">
+                        <div class="ve-industry-item">
+                            <div class="ve-industry-icon">💊</div>
+                            <span class="ve-industry-name">Pharmaceuticals</span>
+                        </div>
+                        <div class="ve-industry-item">
+                            <div class="ve-industry-icon">🏥</div>
+                            <span class="ve-industry-name">Healthcare</span>
+                        </div>
+                        <div class="ve-industry-item">
+                            <div class="ve-industry-icon">🔬</div>
+                            <span class="ve-industry-name">Biotechnology</span>
+                        </div>
+                        <div class="ve-industry-item">
+                            <div class="ve-industry-icon">🧪</div>
+                            <span class="ve-industry-name">Clinical Research</span>
+                        </div>
+                        <div class="ve-industry-item">
+                            <div class="ve-industry-icon">📋</div>
+                            <span class="ve-industry-name">Regulatory Affairs</span>
+                        </div>
+                        <div class="ve-industry-item">
+                            <div class="ve-industry-icon">⚕️</div>
+                            <span class="ve-industry-name">Medical Devices</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </template>
+</odoo>

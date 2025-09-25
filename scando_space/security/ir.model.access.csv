@@ -1,0 +1,8 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_space_type,access_space_type,model_space_type,base.group_user,1,1,1,1
+access_space_space,access_space_space,model_space_space,base.group_user,1,1,1,1
+access_space_plan,access_space_plan,model_space_plan,base.group_user,1,1,1,1
+access_space_plan_type,access_space_plan_type,model_space_plan_type,base.group_user,1,1,1,1
+access_space_stakeholder,access_space_stakeholder,model_space_stakeholder,base.group_user,1,1,1,1
+access_space_member_role,access_space_member_role,model_space_member_role,base.group_user,1,1,1,1
+access_space_member,access_space_member,model_space_member,base.group_user,1,1,1,1

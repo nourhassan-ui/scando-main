@@ -1,0 +1,2616 @@
+/* ===== VALOR THEME - MODULAR CSS STRUCTURE ===== */
+/* Main Theme File - Import all components */
+
+/* Base styles */
+@import url('base/variables.css');
+@import url('base/global.css');
+@import url('base/animations.css');
+@import url('base/utilities.css');
+
+/* Layout system */
+@import url('layout/containers.css');
+@import url('layout/responsive.css');
+
+/* Components */
+@import url('components/hero.css');
+@import url('components/pathways.css');
+@import url('components/services.css');
+@import url('components/why-us.css');
+@import url('components/mission-vision.css');
+@import url('components/process.css');
+@import url('components/clients.css');
+
+/* Legacy compatibility */
+@import url('base/legacy.css');
+
+
+/* ===== VALOR SERVICES SECTION - PROFESSIONAL SERVICES GRID ===== */
+
+.ve-services-wrapper {
+    position: relative;
+    padding: 4rem 0;
+    background: linear-gradient(135deg, #ffffff 0%, #f8faff 50%, #ffffff 100%);
+    overflow: hidden;
+    color: #1e293b;
+}
+
+/* Respect Odoo's container system */
+.ve-services-wrapper.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.ve-services-wrapper.container-fluid {
+    width: 100%;
+    max-width: none;
+}
+
+/* Background Elements */
+.ve-services-bg-elements {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+}
+
+/* Content positioning */
+.ve-services-wrapper {
+    position: relative;
+    z-index: 2;
+}
+
+/* Section Header */
+.ve-services-header {
+    text-align: center;
+    margin-bottom: 3rem;
+    animation: servicesHeaderSlideIn 0.8s ease-out;
+}
+
+.ve-services-header .ve-section-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: linear-gradient(135deg, rgba(139, 92, 246, 0.1), rgba(192, 132, 252, 0.1));
+    border: 1px solid rgba(139, 92, 246, 0.2);
+    padding: 0.75rem 1.5rem;
+    border-radius: 25px;
+    margin-bottom: 1.5rem;
+    backdrop-filter: blur(10px);
+}
+
+.ve-services-header .ve-badge-icon {
+    font-size: 1rem;
+}
+
+.ve-services-header .ve-badge-text {
+    font-weight: 600;
+    color: #8b5cf6;
+    font-size: 0.9rem;
+}
+
+.ve-services-title {
+    font-size: clamp(2rem, 5vw, 3rem);
+    font-weight: 800;
+    color: #1e293b;
+    margin-bottom: 1rem;
+    background: linear-gradient(135deg, #1e293b 0%, #8b5cf6 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.ve-services-subtitle {
+    font-size: clamp(1rem, 2.5vw, 1.25rem);
+    color: #64748b;
+    line-height: 1.6;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Services Grid */
+.ve-services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 2rem;
+    margin-bottom: 4rem;
+    animation: servicesGridSlideIn 0.8s ease-out 0.3s both;
+}
+
+/* Service Card */
+.ve-service-card {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(20px);
+    border-radius: 20px;
+    padding: 2rem;
+    border: 1px solid rgba(139, 92, 246, 0.1);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.ve-service-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(139, 92, 246, 0.02), rgba(192, 132, 252, 0.02));
+    transition: all 0.4s ease;
+    z-index: -1;
+}
+
+.ve-service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(139, 92, 246, 0.15);
+    border-color: rgba(139, 92, 246, 0.2);
+}
+
+.ve-service-card:hover::before {
+    background: linear-gradient(135deg, rgba(139, 92, 246, 0.05), rgba(192, 132, 252, 0.05));
+}
+
+/* Service Icon */
+.ve-service-icon-wrapper {
+    position: relative;
+    margin-bottom: 1.5rem;
+    width: 70px;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ve-service-icon-bg {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, #8b5cf6, #c084fc);
+    border-radius: 18px;
+    opacity: 0.1;
+    transition: all 0.4s ease;
+    z-index: 1;
+}
+
+.ve-service-card:hover .ve-service-icon-bg {
+    opacity: 0.15;
+    transform: scale(1.1) rotate(5deg);
+}
+
+.ve-service-icon {
+    font-size: 2rem;
+    z-index: 2;
+    transition: all 0.4s ease;
+    filter: drop-shadow(0 2px 4px rgba(0,0,0,0.1));
+}
+
+.ve-service-card:hover .ve-service-icon {
+    transform: scale(1.1);
+    filter: drop-shadow(0 4px 8px rgba(0,0,0,0.15));
+}
+
+/* Service Content */
+.ve-service-title {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #1e293b;
+    margin-bottom: 1rem;
+    line-height: 1.3;
+}
+
+.ve-service-description {
+    font-size: 1rem;
+    color: #64748b;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+    flex-grow: 1;
+}
+
+/* Service Features */
+.ve-service-features {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.ve-feature-item {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.4rem 0.8rem;
+    background: rgba(139, 92, 246, 0.1);
+    color: #8b5cf6;
+    font-size: 0.8rem;
+    font-weight: 500;
+    border-radius: 12px;
+    border: 1px solid rgba(139, 92, 246, 0.2);
+    transition: all 0.3s ease;
+}
+
+.ve-service-card:hover .ve-feature-item {
+    background: rgba(139, 92, 246, 0.15);
+    border-color: rgba(139, 92, 246, 0.3);
+}
+
+/* Service Link */
+.ve-service-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: #8b5cf6;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    padding: 0.75rem 0;
+    border-top: 1px solid rgba(139, 92, 246, 0.1);
+    margin-top: auto;
+    transition: all 0.3s ease;
+}
+
+.ve-service-link:hover {
+    color: #7c3aed;
+    text-decoration: none;
+}
+
+.ve-link-arrow {
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(139, 92, 246, 0.1);
+    border-radius: 50%;
+    transition: all 0.3s ease;
+    font-size: 0.8rem;
+}
+
+.ve-service-link:hover .ve-link-arrow {
+    background: #8b5cf6;
+    color: white;
+    transform: translateX(3px);
+}
+
+/* Services CTA Section */
+.ve-services-cta {
+    text-align: center;
+    padding: 3rem 2rem;
+    background: linear-gradient(135deg, rgba(139, 92, 246, 0.05), rgba(192, 132, 252, 0.05));
+    border-radius: 24px;
+    border: 1px solid rgba(139, 92, 246, 0.1);
+    backdrop-filter: blur(10px);
+    animation: servicesCtaSlideIn 0.8s ease-out 0.6s both;
+}
+
+.ve-cta-content {
+    margin-bottom: 2.5rem;
+}
+
+.ve-cta-title {
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    font-weight: 700;
+    color: #1e293b;
+    margin-bottom: 1rem;
+}
+
+.ve-cta-description {
+    font-size: 1.1rem;
+    color: #64748b;
+    line-height: 1.6;
+    margin-bottom: 2rem;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* CTA Actions */
+.ve-cta-actions {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 2rem;
+}
+
+.ve-cta-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 1.2rem 2.5rem;
+    background: linear-gradient(135deg, #8b5cf6, #c084fc);
+    color: white;
+    text-decoration: none;
+    border-radius: 16px;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 25px rgba(139, 92, 246, 0.25);
+    position: relative;
+    overflow: hidden;
+}
+
+.ve-cta-primary::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+    transition: left 0.5s;
+}
+
+.ve-cta-primary:hover::before {
+    left: 100%;
+}
+
+.ve-cta-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 35px rgba(139, 92, 246, 0.35);
+    text-decoration: none;
+    color: white;
+}
+
+.ve-cta-secondary {
+    display: inline-flex;
+    align-items: center;
+    padding: 1.2rem 2.5rem;
+    background: transparent;
+    color: #8b5cf6;
+    text-decoration: none;
+    border-radius: 16px;
+    font-weight: 600;
+    font-size: 1rem;
+    border: 2px solid #8b5cf6;
+    transition: all 0.3s ease;
+}
+
+.ve-cta-secondary:hover {
+    background: #8b5cf6;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(139, 92, 246, 0.25);
+    text-decoration: none;
+}
+
+/* Trust Metrics */
+.ve-trust-metrics {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    padding-top: 2rem;
+    border-top: 1px solid rgba(139, 92, 246, 0.1);
+}
+
+.ve-metric {
+    text-align: center;
+}
+
+.ve-metric-number {
+    font-size: 2rem;
+    font-weight: 800;
+    color: #8b5cf6;
+    line-height: 1;
+    margin-bottom: 0.5rem;
+}
+
+.ve-metric-label {
+    font-size: 0.9rem;
+    color: #64748b;
+    font-weight: 500;
+    line-height: 1.4;
+}
+
+/* Animations */
+@keyframes servicesHeaderSlideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes servicesGridSlideIn {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes servicesCtaSlideIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+    .ve-services-wrapper {
+        padding: 3rem 0;
+    }
+    
+    .ve-services-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        margin-bottom: 3rem;
+    }
+    
+    .ve-service-card {
+        padding: 1.5rem;
+    }
+    
+    .ve-services-cta {
+        padding: 2rem 1.5rem;
+        margin: 0 1rem;
+    }
+    
+    .ve-cta-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .ve-trust-metrics {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .ve-services-wrapper {
+        padding: 2rem 0;
+    }
+    
+    .ve-services-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    
+    .ve-service-card {
+        padding: 1.25rem;
+        border-radius: 16px;
+    }
+    
+    .ve-services-header {
+        margin-bottom: 2rem;
+    }
+    
+    .ve-services-cta {
+        padding: 1.5rem 1rem;
+        margin: 0 0.5rem;
+        border-radius: 16px;
+    }
+    
+    .ve-cta-actions {
+        gap: 1rem;
+    }
+    
+    .ve-cta-primary,
+    .ve-cta-secondary {
+        padding: 1rem 2rem;
+        text-align: center;
+        justify-content: center;
+    }
+}
+
+/* ===== VALOR WHY US SECTION - PROFESSIONAL BENEFITS SHOWCASE ===== */
+
+.ve-why-us-wrapper {
+    position: relative;
+    padding: 5rem 0;
+    background: linear-gradient(135deg, #1e293b 0%, #334155 50%, #1e293b 100%);
+    overflow: hidden;
+    color: white;
+}
+
+/* Respect Odoo's container system */
+.ve-why-us-wrapper.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.ve-why-us-wrapper.container-fluid {
+    width: 100%;
+    max-width: none;
+}
+
+/* Background Elements */
+.ve-why-us-bg-elements {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.ve-why-us-bg-elements .ve-gradient-orb {
+    background: radial-gradient(circle, rgba(139, 92, 246, 0.1) 0%, rgba(139, 92, 246, 0.05) 50%, transparent 100%);
+}
+
+.ve-why-us-bg-elements .ve-floating-element {
+    background: linear-gradient(135deg, #8b5cf6, #c084fc);
+    opacity: 0.05;
+}
+
+/* Container */
+/* Content positioning handled by wrapper */
+
+/* Section Header */
+.ve-why-us-header {
+    text-align: center;
+    margin-bottom: 4rem;
+    animation: whyUsHeaderSlideIn 0.8s ease-out;
+}
+
+.ve-why-us-header .ve-section-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: linear-gradient(135deg, rgba(139, 92, 246, 0.2), rgba(192, 132, 252, 0.2));
+    border: 1px solid rgba(139, 92, 246, 0.3);
+    padding: 0.75rem 1.5rem;
+    border-radius: 25px;
+    margin-bottom: 1.5rem;
+    backdrop-filter: blur(10px);
+}
+
+.ve-why-us-header .ve-badge-icon {
+    font-size: 1rem;
+}
+
+.ve-why-us-header .ve-badge-text {
+    font-weight: 600;
+    color: #c084fc;
+    font-size: 0.9rem;
+}
+
+.ve-why-us-title {
+    font-size: clamp(2.5rem, 6vw, 4rem);
+    font-weight: 800;
+    color: white;
+    margin-bottom: 1.5rem;
+    background: linear-gradient(135deg, #ffffff 0%, #c084fc 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.ve-why-us-subtitle {
+    font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+    color: #cbd5e1;
+    line-height: 1.6;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* Benefits Grid */
+.ve-benefits-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    margin-bottom: 4rem;
+    animation: whyUsBenefitsSlideIn 0.8s ease-out 0.3s both;
+}
+
+.ve-benefits-column {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+/* Benefit Item */
+.ve-benefit-item {
+    display: flex;
+    gap: 1.5rem;
+    padding: 2rem;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(20px);
+    border-radius: 20px;
+    border: 1px solid rgba(139, 92, 246, 0.1);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+}
+
+.ve-benefit-item::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(139, 92, 246, 0.02), rgba(192, 132, 252, 0.02));
+    transition: all 0.4s ease;
+    z-index: -1;
+}
+
+.ve-benefit-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(139, 92, 246, 0.2);
+    border-color: rgba(139, 92, 246, 0.3);
+}
+
+.ve-benefit-item:hover::before {
+    background: linear-gradient(135deg, rgba(139, 92, 246, 0.08), rgba(192, 132, 252, 0.08));
+}
+
+/* Benefit Icon */
+.ve-benefit-icon-wrapper {
+    position: relative;
+    width: 60px;
+    height: 60px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ve-benefit-icon-bg {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, #8b5cf6, #c084fc);
+    border-radius: 16px;
+    opacity: 0.15;
+    transition: all 0.4s ease;
+    z-index: 1;
+}
+
+.ve-benefit-item:hover .ve-benefit-icon-bg {
+    opacity: 0.25;
+    transform: scale(1.1) rotate(5deg);
+}
+
+.ve-benefit-icon {
+    font-size: 1.8rem;
+    z-index: 2;
+    transition: all 0.4s ease;
+    filter: drop-shadow(0 2px 4px rgba(0,0,0,0.2));
+}
+
+.ve-benefit-item:hover .ve-benefit-icon {
+    transform: scale(1.1);
+}
+
+/* Benefit Content */
+.ve-benefit-content {
+    flex-grow: 1;
+}
+
+.ve-benefit-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #c084fc;
+    margin-bottom: 0.75rem;
+    line-height: 1.3;
+}
+
+.ve-benefit-description {
+    font-size: 0.95rem;
+    color: #cbd5e1;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Statistics Showcase */
+.ve-stats-showcase {
+    margin-bottom: 4rem;
+    animation: whyUsStatsSlideIn 0.8s ease-out 0.6s both;
+}
+
+.ve-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+    padding: 2.5rem;
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: 24px;
+    border: 1px solid rgba(139, 92, 246, 0.1);
+    backdrop-filter: blur(20px);
+}
+
+.ve-stat-item {
+    text-align: center;
+    padding: 1rem;
+    transition: all 0.3s ease;
+}
+
+.ve-stat-item:hover {
+    transform: translateY(-3px);
+}
+
+.ve-stat-number {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: #c084fc;
+    line-height: 1;
+    margin-bottom: 0.5rem;
+    background: linear-gradient(135deg, #c084fc, #8b5cf6);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.ve-stat-label {
+    font-size: 1rem;
+    font-weight: 600;
+    color: white;
+    margin-bottom: 0.25rem;
+    line-height: 1.2;
+}
+
+.ve-stat-sublabel {
+    font-size: 0.8rem;
+    color: #94a3b8;
+    font-weight: 500;
+}
+
+/* Testimonial Highlight */
+.ve-testimonial-highlight {
+    margin-bottom: 4rem;
+    animation: whyUsTestimonialSlideIn 0.8s ease-out 0.9s both;
+}
+
+.ve-testimonial-content {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 3rem;
+    background: linear-gradient(135deg, rgba(139, 92, 246, 0.1), rgba(192, 132, 252, 0.05));
+    border-radius: 24px;
+    border: 1px solid rgba(139, 92, 246, 0.2);
+    backdrop-filter: blur(20px);
+    text-align: center;
+    position: relative;
+}
+
+.ve-testimonial-content::before {
+    content: '"';
+    position: absolute;
+    top: -10px;
+    left: 30px;
+    font-size: 4rem;
+    color: #8b5cf6;
+    font-family: serif;
+    line-height: 1;
+    opacity: 0.5;
+}
+
+.ve-testimonial-quote {
+    font-size: 1.2rem;
+    color: #e2e8f0;
+    line-height: 1.6;
+    margin-bottom: 2rem;
+    font-style: italic;
+}
+
+.ve-testimonial-author {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.ve-author-info {
+    text-align: left;
+}
+
+.ve-author-name {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #c084fc;
+    margin-bottom: 0.25rem;
+}
+
+.ve-author-title {
+    font-size: 0.85rem;
+    color: #94a3b8;
+    line-height: 1.3;
+}
+
+.ve-testimonial-rating {
+    display: flex;
+    gap: 0.25rem;
+}
+
+.ve-star {
+    font-size: 1.2rem;
+    color: #fbbf24;
+}
+
+/* Call to Action */
+.ve-why-us-cta {
+    text-align: center;
+    padding: 3rem 2rem;
+    background: linear-gradient(135deg, rgba(139, 92, 246, 0.08), rgba(192, 132, 252, 0.08));
+    border-radius: 24px;
+    border: 1px solid rgba(139, 92, 246, 0.2);
+    backdrop-filter: blur(10px);
+    animation: whyUsCtaSlideIn 0.8s ease-out 1.2s both;
+}
+
+.ve-why-us-cta .ve-cta-title {
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    font-weight: 700;
+    color: white;
+    margin-bottom: 1rem;
+}
+
+.ve-why-us-cta .ve-cta-description {
+    font-size: 1.1rem;
+    color: #cbd5e1;
+    line-height: 1.6;
+    margin-bottom: 2rem;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* CTA Buttons */
+.ve-cta-buttons {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.ve-why-us-cta .ve-cta-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 1.2rem 2.5rem;
+    background: linear-gradient(135deg, #8b5cf6, #c084fc);
+    color: white;
+    text-decoration: none;
+    border-radius: 16px;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 25px rgba(139, 92, 246, 0.3);
+    position: relative;
+    overflow: hidden;
+}
+
+.ve-why-us-cta .ve-cta-primary::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+    transition: left 0.5s;
+}
+
+.ve-why-us-cta .ve-cta-primary:hover::before {
+    left: 100%;
+}
+
+.ve-why-us-cta .ve-cta-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 35px rgba(139, 92, 246, 0.4);
+    text-decoration: none;
+    color: white;
+}
+
+.ve-why-us-cta .ve-cta-secondary {
+    display: inline-flex;
+    align-items: center;
+    padding: 1.2rem 2.5rem;
+    background: transparent;
+    color: #c084fc;
+    text-decoration: none;
+    border-radius: 16px;
+    font-weight: 600;
+    font-size: 1rem;
+    border: 2px solid #8b5cf6;
+    transition: all 0.3s ease;
+}
+
+.ve-why-us-cta .ve-cta-secondary:hover {
+    background: #8b5cf6;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(139, 92, 246, 0.3);
+    text-decoration: none;
+}
+
+/* Animations */
+@keyframes whyUsHeaderSlideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes whyUsBenefitsSlideIn {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes whyUsStatsSlideIn {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes whyUsTestimonialSlideIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes whyUsCtaSlideIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+    .ve-why-us-wrapper {
+        padding: 3rem 0;
+    }
+    
+    .ve-benefits-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        margin-bottom: 3rem;
+    }
+    
+    .ve-benefit-item {
+        padding: 1.5rem;
+        flex-direction: column;
+        text-align: center;
+        gap: 1rem;
+    }
+    
+    .ve-stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+        padding: 2rem;
+    }
+    
+    .ve-testimonial-content {
+        padding: 2rem;
+        margin: 0 1rem;
+    }
+    
+    .ve-testimonial-author {
+        flex-direction: column;
+        gap: 1rem;
+        text-align: center;
+    }
+    
+    .ve-author-info {
+        text-align: center;
+    }
+    
+    .ve-why-us-cta {
+        padding: 2rem 1.5rem;
+        margin: 0 1rem;
+    }
+    
+    .ve-cta-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+}
+
+@media (max-width: 576px) {
+    .ve-why-us-wrapper {
+        padding: 2rem 0;
+    }
+    
+    .ve-benefit-item {
+        padding: 1.25rem;
+    }
+    
+    .ve-stats-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+        padding: 1.5rem;
+    }
+    
+    .ve-stat-number {
+        font-size: 2rem;
+    }
+    
+    .ve-testimonial-content {
+        padding: 1.5rem;
+    }
+    
+    .ve-testimonial-quote {
+        font-size: 1rem;
+    }
+    
+    .ve-why-us-cta {
+        padding: 1.5rem 1rem;
+    }
+    
+    .ve-cta-buttons {
+        gap: 1rem;
+    }
+    
+    .ve-why-us-cta .ve-cta-primary,
+    .ve-why-us-cta .ve-cta-secondary {
+        padding: 1rem 2rem;
+        text-align: center;
+        justify-content: center;
+    }
+}
+
+/* ===== VALOR MISSION & VISION SECTION - PROFESSIONAL PURPOSE SHOWCASE ===== */
+
+.ve-mission-vision-wrapper {
+    position: relative;
+    padding: 5rem 0;
+    background: linear-gradient(135deg, #f8faff 0%, #ffffff 50%, #f1f5ff 100%);
+    overflow: hidden;
+    color: #1e293b;
+}
+
+/* Respect Odoo's container system */
+.ve-mission-vision-wrapper.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.ve-mission-vision-wrapper.container-fluid {
+    width: 100%;
+    max-width: none;
+}
+
+/* Background Elements */
+.ve-mission-vision-bg-elements {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+}
+
+/* Container */
+/* Content positioning handled by wrapper */
+
+/* Section Header */
+.ve-mission-vision-header {
+    text-align: center;
+    margin-bottom: 4rem;
+    animation: missionVisionHeaderSlideIn 0.8s ease-out;
+}
+
+.ve-mission-vision-header .ve-section-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: linear-gradient(135deg, rgba(139, 92, 246, 0.1), rgba(192, 132, 252, 0.1));
+    border: 1px solid rgba(139, 92, 246, 0.2);
+    padding: 0.75rem 1.5rem;
+    border-radius: 25px;
+    margin-bottom: 1.5rem;
+    backdrop-filter: blur(10px);
+}
+
+.ve-mission-vision-header .ve-badge-icon {
+    font-size: 1rem;
+}
+
+.ve-mission-vision-header .ve-badge-text {
+    font-weight: 600;
+    color: #8b5cf6;
+    font-size: 0.9rem;
+}
+
+.ve-mission-vision-title {
+    font-size: clamp(2.5rem, 6vw, 4rem);
+    font-weight: 800;
+    color: #1e293b;
+    margin-bottom: 1.5rem;
+    background: linear-gradient(135deg, #1e293b 0%, #8b5cf6 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.ve-mission-vision-subtitle {
+    font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+    color: #64748b;
+    line-height: 1.6;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* Mission & Vision Cards Container */
+.ve-cards-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2.5rem;
+    margin-bottom: 4rem;
+    animation: missionVisionCardsSlideIn 0.8s ease-out 0.3s both;
+}
+
+/* Mission Card */
+.ve-mission-card {
+    position: relative;
+    background: linear-gradient(135deg, #ddd6fe 0%, #e9d5ff 50%, #f3e8ff 100%);
+    border-radius: 24px;
+    padding: 3rem;
+    min-height: 300px;
+    overflow: hidden;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    border: 1px solid rgba(139, 92, 246, 0.2);
+}
+
+.ve-mission-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(139, 92, 246, 0.2);
+}
+
+/* Vision Card */
+.ve-vision-card {
+    position: relative;
+    background: linear-gradient(135deg, #1e293b 0%, #334155 50%, #1e293b 100%);
+    color: white;
+    border-radius: 24px;
+    padding: 3rem;
+    min-height: 300px;
+    overflow: hidden;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    border: 1px solid rgba(139, 92, 246, 0.3);
+}
+
+.ve-vision-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(139, 92, 246, 0.3);
+}
+
+/* Decorative Elements */
+.ve-card-decorative-element {
+    position: absolute;
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    opacity: 0.3;
+    transition: all 0.4s ease;
+}
+
+.ve-mission-decoration {
+    background: linear-gradient(135deg, #8b5cf6, #c084fc);
+    top: -30px;
+    right: -30px;
+}
+
+.ve-vision-decoration {
+    background: linear-gradient(135deg, #c084fc, #8b5cf6);
+    bottom: -30px;
+    left: -30px;
+}
+
+.ve-mission-card:hover .ve-mission-decoration,
+.ve-vision-card:hover .ve-vision-decoration {
+    transform: scale(1.2) rotate(15deg);
+    opacity: 0.4;
+}
+
+/* Card Content */
+.ve-card-content {
+    position: relative;
+    z-index: 2;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.ve-card-header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.ve-card-icon {
+    font-size: 2rem;
+    filter: drop-shadow(0 2px 4px rgba(0,0,0,0.1));
+}
+
+.ve-card-title {
+    font-size: 2rem;
+    font-weight: 700;
+    margin: 0;
+    line-height: 1.2;
+}
+
+.ve-mission-card .ve-card-title {
+    color: #7c3aed;
+}
+
+.ve-vision-card .ve-card-title {
+    color: #c084fc;
+}
+
+.ve-card-description {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 2rem;
+    flex-grow: 1;
+}
+
+.ve-mission-card .ve-card-description {
+    color: #5b21b6;
+}
+
+.ve-vision-card .ve-card-description {
+    color: #cbd5e1;
+}
+
+/* Highlights */
+.ve-mission-highlights,
+.ve-vision-highlights {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.ve-highlight-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.ve-mission-card .ve-highlight-item {
+    background: rgba(139, 92, 246, 0.2);
+    color: #6d28d9;
+    border: 1px solid rgba(139, 92, 246, 0.3);
+}
+
+.ve-vision-card .ve-highlight-item {
+    background: rgba(192, 132, 252, 0.2);
+    color: #e2e8f0;
+    border: 1px solid rgba(192, 132, 252, 0.3);
+}
+
+.ve-highlight-icon {
+    font-size: 0.8rem;
+}
+
+/* Core Values Section */
+.ve-core-values {
+    margin-bottom: 4rem;
+    animation: missionVisionValuesSlideIn 0.8s ease-out 0.6s both;
+}
+
+.ve-values-title {
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #1e293b;
+    margin-bottom: 3rem;
+    background: linear-gradient(135deg, #1e293b 0%, #8b5cf6 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.ve-values-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.ve-value-item {
+    text-align: center;
+    padding: 2rem;
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(20px);
+    border-radius: 20px;
+    border: 1px solid rgba(139, 92, 246, 0.1);
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.ve-value-item::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(139, 92, 246, 0.02), rgba(192, 132, 252, 0.02));
+    transition: all 0.4s ease;
+    z-index: -1;
+}
+
+.ve-value-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(139, 92, 246, 0.15);
+    border-color: rgba(139, 92, 246, 0.2);
+}
+
+.ve-value-item:hover::before {
+    background: linear-gradient(135deg, rgba(139, 92, 246, 0.05), rgba(192, 132, 252, 0.05));
+}
+
+.ve-value-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    display: block;
+}
+
+.ve-value-name {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #8b5cf6;
+    margin-bottom: 1rem;
+}
+
+.ve-value-description {
+    font-size: 0.95rem;
+    color: #64748b;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Impact Section */
+.ve-impact-section {
+    margin-bottom: 4rem;
+    padding: 3rem;
+    background: linear-gradient(135deg, rgba(139, 92, 246, 0.05), rgba(192, 132, 252, 0.05));
+    border-radius: 24px;
+    border: 1px solid rgba(139, 92, 246, 0.1);
+    backdrop-filter: blur(10px);
+    animation: missionVisionImpactSlideIn 0.8s ease-out 0.9s both;
+}
+
+.ve-impact-title {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #1e293b;
+    margin-bottom: 2rem;
+}
+
+.ve-impact-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+}
+
+.ve-impact-stat {
+    text-align: center;
+    padding: 1.5rem;
+    background: rgba(255, 255, 255, 0.6);
+    border-radius: 16px;
+    transition: all 0.3s ease;
+}
+
+.ve-impact-stat:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(139, 92, 246, 0.1);
+}
+
+.ve-impact-number {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: #8b5cf6;
+    line-height: 1;
+    margin-bottom: 0.5rem;
+}
+
+.ve-impact-label {
+    font-size: 0.9rem;
+    color: #64748b;
+    font-weight: 500;
+    line-height: 1.4;
+}
+
+/* Call to Action */
+.ve-mission-vision-cta {
+    text-align: center;
+    padding: 3rem 2rem;
+    background: linear-gradient(135deg, rgba(139, 92, 246, 0.08), rgba(192, 132, 252, 0.08));
+    border-radius: 24px;
+    border: 1px solid rgba(139, 92, 246, 0.1);
+    backdrop-filter: blur(10px);
+    animation: missionVisionCtaSlideIn 0.8s ease-out 1.2s both;
+}
+
+.ve-mission-vision-cta .ve-cta-title {
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    font-weight: 700;
+    color: #1e293b;
+    margin-bottom: 1rem;
+}
+
+.ve-mission-vision-cta .ve-cta-description {
+    font-size: 1.1rem;
+    color: #64748b;
+    line-height: 1.6;
+    margin-bottom: 2rem;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.ve-cta-buttons {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.ve-mission-vision-cta .ve-cta-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 1.2rem 2.5rem;
+    background: linear-gradient(135deg, #8b5cf6, #c084fc);
+    color: white;
+    text-decoration: none;
+    border-radius: 16px;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 25px rgba(139, 92, 246, 0.25);
+    position: relative;
+    overflow: hidden;
+}
+
+.ve-mission-vision-cta .ve-cta-primary::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+    transition: left 0.5s;
+}
+
+.ve-mission-vision-cta .ve-cta-primary:hover::before {
+    left: 100%;
+}
+
+.ve-mission-vision-cta .ve-cta-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 35px rgba(139, 92, 246, 0.35);
+    text-decoration: none;
+    color: white;
+}
+
+.ve-mission-vision-cta .ve-cta-secondary {
+    display: inline-flex;
+    align-items: center;
+    padding: 1.2rem 2.5rem;
+    background: transparent;
+    color: #8b5cf6;
+    text-decoration: none;
+    border-radius: 16px;
+    font-weight: 600;
+    font-size: 1rem;
+    border: 2px solid #8b5cf6;
+    transition: all 0.3s ease;
+}
+
+.ve-mission-vision-cta .ve-cta-secondary:hover {
+    background: #8b5cf6;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(139, 92, 246, 0.25);
+    text-decoration: none;
+}
+
+/* Animations */
+@keyframes missionVisionHeaderSlideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes missionVisionCardsSlideIn {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes missionVisionValuesSlideIn {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes missionVisionImpactSlideIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes missionVisionCtaSlideIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+    .ve-mission-vision-wrapper {
+        padding: 3rem 0;
+    }
+    
+    .ve-cards-container {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        margin-bottom: 3rem;
+    }
+    
+    .ve-mission-card,
+    .ve-vision-card {
+        padding: 2rem;
+        min-height: auto;
+    }
+    
+    .ve-values-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    .ve-value-item {
+        padding: 1.5rem;
+    }
+    
+    .ve-impact-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+    }
+    
+    .ve-impact-section {
+        padding: 2rem;
+        margin: 0 1rem 3rem;
+    }
+    
+    .ve-mission-vision-cta {
+        padding: 2rem 1.5rem;
+        margin: 0 1rem;
+    }
+    
+    .ve-cta-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+}
+
+@media (max-width: 576px) {
+    .ve-mission-vision-wrapper {
+        padding: 2rem 0;
+    }
+    
+    .ve-mission-card,
+    .ve-vision-card {
+        padding: 1.5rem;
+    }
+    
+    .ve-card-title {
+        font-size: 1.5rem;
+    }
+    
+    .ve-card-description {
+        font-size: 1rem;
+    }
+    
+    .ve-values-title {
+        font-size: 2rem;
+    }
+    
+    .ve-impact-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    
+    .ve-impact-stat {
+        padding: 1rem;
+    }
+    
+    .ve-impact-number {
+        font-size: 2rem;
+    }
+    
+    .ve-mission-vision-cta {
+        padding: 1.5rem 1rem;
+    }
+    
+    .ve-cta-buttons {
+        gap: 1rem;
+    }
+    
+    .ve-mission-vision-cta .ve-cta-primary,
+    .ve-mission-vision-cta .ve-cta-secondary {
+        padding: 1rem 2rem;
+        text-align: center;
+        justify-content: center;
+    }
+}
+
+/* ===== VALOR PROCESS SECTION - PROFESSIONAL WORK PROCESS SHOWCASE ===== */
+
+.ve-process-wrapper {
+    position: relative;
+    padding: 5rem 0;
+    background: linear-gradient(135deg, #ddd6fe 0%, #e9d5ff 50%, #f3e8ff 100%);
+    overflow: hidden;
+    color: #1e293b;
+}
+
+/* Respect Odoo's container system */
+.ve-process-wrapper.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.ve-process-wrapper.container-fluid {
+    width: 100%;
+    max-width: none;
+}
+
+/* Background Elements */
+.ve-process-bg-elements {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.ve-decorative-lines {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 300px;
+    height: 100%;
+    opacity: 0.3;
+}
+
+.ve-line {
+    position: absolute;
+    background: linear-gradient(45deg, transparent, rgba(139, 92, 246, 0.2), transparent);
+    border-radius: 2px;
+}
+
+.ve-line-1 {
+    width: 2px;
+    height: 80%;
+    right: 50px;
+    top: 10%;
+    transform: rotate(15deg);
+    animation: lineFloat 6s ease-in-out infinite;
+}
+
+.ve-line-2 {
+    width: 2px;
+    height: 60%;
+    right: 100px;
+    top: 20%;
+    transform: rotate(15deg);
+    animation: lineFloat 6s ease-in-out infinite 2s;
+}
+
+.ve-line-3 {
+    width: 2px;
+    height: 70%;
+    right: 150px;
+    top: 15%;
+    transform: rotate(15deg);
+    animation: lineFloat 6s ease-in-out infinite 4s;
+}
+
+/* Container */
+/* Content positioning handled by wrapper */
+
+/* Section Header */
+.ve-process-header {
+    text-align: center;
+    margin-bottom: 4rem;
+    animation: processHeaderSlideIn 0.8s ease-out;
+}
+
+.ve-process-header .ve-section-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: linear-gradient(135deg, rgba(139, 92, 246, 0.15), rgba(192, 132, 252, 0.15));
+    border: 1px solid rgba(139, 92, 246, 0.3);
+    padding: 0.75rem 1.5rem;
+    border-radius: 25px;
+    margin-bottom: 1.5rem;
+    backdrop-filter: blur(10px);
+}
+
+.ve-process-header .ve-badge-icon {
+    font-size: 1rem;
+}
+
+.ve-process-header .ve-badge-text {
+    font-weight: 600;
+    color: #7c3aed;
+    font-size: 0.9rem;
+}
+
+.ve-process-title {
+    font-size: clamp(2.5rem, 6vw, 4rem);
+    font-weight: 800;
+    color: #7c3aed;
+    margin-bottom: 1.5rem;
+    background: linear-gradient(135deg, #7c3aed 0%, #a855f7 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.ve-process-subtitle {
+    font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+    color: #6d28d9;
+    line-height: 1.6;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Process Steps */
+.ve-process-steps {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+    margin-bottom: 4rem;
+    animation: processStepsSlideIn 0.8s ease-out 0.3s both;
+}
+
+/* Process Step */
+.ve-process-step {
+    position: relative;
+    text-align: center;
+    padding: 2rem;
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(20px);
+    border-radius: 24px;
+    border: 1px solid rgba(139, 92, 246, 0.2);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    overflow: hidden;
+}
+
+.ve-process-step::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(139, 92, 246, 0.02), rgba(192, 132, 252, 0.02));
+    transition: all 0.4s ease;
+    z-index: -1;
+}
+
+.ve-process-step:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(139, 92, 246, 0.2);
+    border-color: rgba(139, 92, 246, 0.3);
+}
+
+.ve-process-step:hover::before {
+    background: linear-gradient(135deg, rgba(139, 92, 246, 0.08), rgba(192, 132, 252, 0.08));
+}
+
+/* Step Connector Lines */
+.ve-step-connector {
+    display: none;
+}
+
+/* Step Icon */
+.ve-step-icon-wrapper {
+    position: relative;
+    margin: 0 auto 2rem;
+    width: 100px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #8b5cf6, #c084fc);
+    border-radius: 50%;
+    box-shadow: 0 8px 25px rgba(139, 92, 246, 0.3);
+}
+
+.ve-step-icon {
+    font-size: 2.5rem;
+    z-index: 2;
+    filter: drop-shadow(0 2px 4px rgba(0,0,0,0.2));
+}
+
+.ve-step-number {
+    position: absolute;
+    bottom: -10px;
+    right: -10px;
+    width: 30px;
+    height: 30px;
+    background: #7c3aed;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+    font-weight: 700;
+    border: 3px solid white;
+    box-shadow: 0 4px 12px rgba(139, 92, 246, 0.3);
+}
+
+/* Step Content */
+.ve-step-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #7c3aed;
+    margin-bottom: 1rem;
+    line-height: 1.3;
+}
+
+.ve-step-description {
+    font-size: 0.95rem;
+    color: #6d28d9;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+}
+
+/* Step Features */
+.ve-step-features {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    justify-content: center;
+}
+
+.ve-feature-tag {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.4rem 0.8rem;
+    background: rgba(139, 92, 246, 0.15);
+    color: #7c3aed;
+    font-size: 0.75rem;
+    font-weight: 600;
+    border-radius: 12px;
+    border: 1px solid rgba(139, 92, 246, 0.3);
+    transition: all 0.3s ease;
+}
+
+.ve-process-step:hover .ve-feature-tag {
+    background: rgba(139, 92, 246, 0.2);
+    border-color: rgba(139, 92, 246, 0.4);
+}
+
+/* Success Metrics */
+.ve-process-success {
+    margin-bottom: 4rem;
+    padding: 3rem;
+    background: rgba(255, 255, 255, 0.4);
+    border-radius: 24px;
+    border: 1px solid rgba(139, 92, 246, 0.2);
+    backdrop-filter: blur(10px);
+    animation: processSuccessSlideIn 0.8s ease-out 0.6s both;
+}
+
+.ve-success-title {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #7c3aed;
+    margin-bottom: 2rem;
+}
+
+.ve-success-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+}
+
+.ve-success-item {
+    text-align: center;
+    padding: 1.5rem;
+    background: rgba(255, 255, 255, 0.6);
+    border-radius: 16px;
+    transition: all 0.3s ease;
+}
+
+.ve-success-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(139, 92, 246, 0.15);
+}
+
+.ve-success-icon {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    display: block;
+}
+
+.ve-success-stat {
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: #8b5cf6;
+    line-height: 1;
+    margin-bottom: 0.5rem;
+}
+
+.ve-success-label {
+    font-size: 0.9rem;
+    color: #7c3aed;
+    font-weight: 500;
+    line-height: 1.4;
+}
+
+/* Process CTA */
+.ve-process-cta {
+    text-align: center;
+    padding: 3rem 2rem;
+    background: linear-gradient(135deg, rgba(139, 92, 246, 0.1), rgba(192, 132, 252, 0.1));
+    border-radius: 24px;
+    border: 1px solid rgba(139, 92, 246, 0.2);
+    backdrop-filter: blur(10px);
+    animation: processCtaSlideIn 0.8s ease-out 0.9s both;
+}
+
+.ve-process-cta .ve-cta-title {
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    font-weight: 700;
+    color: #7c3aed;
+    margin-bottom: 1rem;
+}
+
+.ve-process-cta .ve-cta-description {
+    font-size: 1.1rem;
+    color: #6d28d9;
+    line-height: 1.6;
+    margin-bottom: 2rem;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.ve-process-cta .ve-cta-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 1.2rem 2.5rem;
+    background: linear-gradient(135deg, #8b5cf6, #c084fc);
+    color: white;
+    text-decoration: none;
+    border-radius: 16px;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 25px rgba(139, 92, 246, 0.3);
+    margin-right: 1rem;
+}
+
+.ve-process-cta .ve-cta-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 35px rgba(139, 92, 246, 0.4);
+    text-decoration: none;
+    color: white;
+}
+
+.ve-process-cta .ve-cta-secondary {
+    display: inline-flex;
+    align-items: center;
+    padding: 1.2rem 2.5rem;
+    background: transparent;
+    color: #8b5cf6;
+    text-decoration: none;
+    border-radius: 16px;
+    font-weight: 600;
+    font-size: 1rem;
+    border: 2px solid #8b5cf6;
+    transition: all 0.3s ease;
+}
+
+.ve-process-cta .ve-cta-secondary:hover {
+    background: #8b5cf6;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(139, 92, 246, 0.3);
+    text-decoration: none;
+}
+
+/* Animations */
+@keyframes processHeaderSlideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes processStepsSlideIn {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes processSuccessSlideIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes processCtaSlideIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes lineFloat {
+    0%, 100% { transform: rotate(15deg) translateY(0); opacity: 0.3; }
+    50% { transform: rotate(15deg) translateY(-20px); opacity: 0.5; }
+}
+
+/* ===== VALOR CLIENTS SECTION - AUTO-SCROLLING CLIENT LOGOS SHOWCASE ===== */
+
+.ve-clients-wrapper {
+    position: relative;
+    padding: 4rem 0;
+    background: linear-gradient(135deg, #ffffff 0%, #f8faff 50%, #ffffff 100%);
+    overflow: hidden;
+    color: #1e293b;
+}
+
+/* Respect Odoo's container system */
+.ve-clients-wrapper.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.ve-clients-wrapper.container-fluid {
+    width: 100%;
+    max-width: none;
+}
+
+/* Section Header */
+.ve-clients-header {
+    text-align: center;
+    margin-bottom: 3rem;
+    animation: clientsHeaderSlideIn 0.8s ease-out;
+}
+
+.ve-clients-header .ve-section-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: linear-gradient(135deg, rgba(139, 92, 246, 0.1), rgba(192, 132, 252, 0.1));
+    border: 1px solid rgba(139, 92, 246, 0.2);
+    padding: 0.75rem 1.5rem;
+    border-radius: 25px;
+    margin-bottom: 1.5rem;
+    backdrop-filter: blur(10px);
+}
+
+.ve-clients-header .ve-badge-icon {
+    font-size: 1rem;
+}
+
+.ve-clients-header .ve-badge-text {
+    font-weight: 600;
+    color: #8b5cf6;
+    font-size: 0.9rem;
+}
+
+.ve-clients-title {
+    font-size: clamp(2rem, 5vw, 3rem);
+    font-weight: 800;
+    color: #1e293b;
+    margin-bottom: 1rem;
+    background: linear-gradient(135deg, #1e293b 0%, #8b5cf6 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.ve-clients-subtitle {
+    font-size: clamp(1rem, 2.5vw, 1.25rem);
+    color: #64748b;
+    line-height: 1.6;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* Auto-scrolling Logo Bar */
+.ve-clients-scroll-container {
+    overflow: hidden;
+    margin: 3rem 0 4rem;
+    padding: 2rem 0;
+    background: rgba(255, 255, 255, 0.5);
+    border-radius: 16px;
+    border: 1px solid rgba(139, 92, 246, 0.1);
+    position: relative;
+}
+
+.ve-clients-scroll-container::before,
+.ve-clients-scroll-container::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    width: 100px;
+    height: 100%;
+    z-index: 2;
+    pointer-events: none;
+}
+
+.ve-clients-scroll-container::before {
+    left: 0;
+    background: linear-gradient(to right, rgba(255,255,255,0.8), transparent);
+}
+
+.ve-clients-scroll-container::after {
+    right: 0;
+    background: linear-gradient(to left, rgba(255,255,255,0.8), transparent);
+}
+
+.ve-clients-scroll-track {
+    display: flex;
+    animation: clientsScroll 30s linear infinite;
+    gap: 3rem;
+    align-items: center;
+}
+
+.ve-client-logo {
+    flex-shrink: 0;
+    width: 180px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    background: rgba(255, 255, 255, 0.8);
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(139, 92, 246, 0.05);
+}
+
+.ve-client-logo:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 25px rgba(139, 92, 246, 0.1);
+    border-color: rgba(139, 92, 246, 0.2);
+}
+
+.ve-client-logo img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    filter: grayscale(100%) opacity(0.7);
+    transition: all 0.3s ease;
+}
+
+.ve-client-logo:hover img {
+    filter: grayscale(0%) opacity(1);
+}
+
+/* Client Success Stats */
+.ve-client-success {
+    margin-bottom: 4rem;
+    animation: clientsSuccessSlideIn 0.8s ease-out 0.3s both;
+}
+
+.ve-success-section-title {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #1e293b;
+    margin-bottom: 2rem;
+}
+
+.ve-success-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+    padding: 2rem;
+    background: linear-gradient(135deg, rgba(139, 92, 246, 0.05), rgba(192, 132, 252, 0.05));
+    border-radius: 20px;
+    border: 1px solid rgba(139, 92, 246, 0.1);
+}
+
+.ve-stat-highlight {
+    text-align: center;
+    padding: 1.5rem;
+    background: rgba(255, 255, 255, 0.6);
+    border-radius: 16px;
+    transition: all 0.3s ease;
+}
+
+.ve-stat-highlight:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(139, 92, 246, 0.1);
+}
+
+.ve-stat-highlight .ve-stat-number {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: #8b5cf6;
+    line-height: 1;
+    margin-bottom: 0.5rem;
+}
+
+.ve-stat-highlight .ve-stat-description {
+    font-size: 0.9rem;
+    color: #64748b;
+    font-weight: 500;
+    line-height: 1.4;
+}
+
+/* Industries Section */
+.ve-industries-section {
+    margin-bottom: 4rem;
+    animation: clientsIndustriesSlideIn 0.8s ease-out 0.6s both;
+}
+
+.ve-industries-title {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #1e293b;
+    margin-bottom: 2rem;
+}
+
+.ve-industries-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+}
+
+.ve-industry-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1.5rem;
+    background: rgba(255, 255, 255, 0.6);
+    border-radius: 16px;
+    border: 1px solid rgba(139, 92, 246, 0.1);
+    transition: all 0.3s ease;
+}
+
+.ve-industry-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(139, 92, 246, 0.1);
+    border-color: rgba(139, 92, 246, 0.2);
+}
+
+.ve-industry-icon {
+    font-size: 1.5rem;
+    width: 40px;
+    text-align: center;
+}
+
+.ve-industry-name {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #1e293b;
+}
+
+/* Clients CTA */
+.ve-clients-cta {
+    text-align: center;
+    padding: 3rem 2rem;
+    background: linear-gradient(135deg, rgba(139, 92, 246, 0.08), rgba(192, 132, 252, 0.08));
+    border-radius: 24px;
+    border: 1px solid rgba(139, 92, 246, 0.1);
+    backdrop-filter: blur(10px);
+    animation: clientsCtaSlideIn 0.8s ease-out 0.9s both;
+}
+
+.ve-clients-cta .ve-cta-title {
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    font-weight: 700;
+    color: #1e293b;
+    margin-bottom: 1rem;
+}
+
+.ve-clients-cta .ve-cta-description {
+    font-size: 1.1rem;
+    color: #64748b;
+    line-height: 1.6;
+    margin-bottom: 2rem;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.ve-clients-cta .ve-cta-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 1.2rem 2.5rem;
+    background: linear-gradient(135deg, #8b5cf6, #c084fc);
+    color: white;
+    text-decoration: none;
+    border-radius: 16px;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 25px rgba(139, 92, 246, 0.25);
+    margin-right: 1rem;
+}
+
+.ve-clients-cta .ve-cta-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 35px rgba(139, 92, 246, 0.35);
+    text-decoration: none;
+    color: white;
+}
+
+.ve-clients-cta .ve-cta-secondary {
+    display: inline-flex;
+    align-items: center;
+    padding: 1.2rem 2.5rem;
+    background: transparent;
+    color: #8b5cf6;
+    text-decoration: none;
+    border-radius: 16px;
+    font-weight: 600;
+    font-size: 1rem;
+    border: 2px solid #8b5cf6;
+    transition: all 0.3s ease;
+}
+
+.ve-clients-cta .ve-cta-secondary:hover {
+    background: #8b5cf6;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(139, 92, 246, 0.25);
+    text-decoration: none;
+}
+
+/* Animations */
+@keyframes clientsScroll {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}
+
+@keyframes clientsHeaderSlideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes clientsSuccessSlideIn {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes clientsIndustriesSlideIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes clientsCtaSlideIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Mobile Responsiveness for Process Section */
+@media (max-width: 768px) {
+    .ve-process-wrapper {
+        padding: 3rem 0;
+    }
+    
+    .ve-process-steps {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        margin-bottom: 3rem;
+    }
+    
+    .ve-process-step {
+        padding: 2rem 1.5rem;
+    }
+    
+    .ve-success-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+    }
+    
+    .ve-process-cta {
+        padding: 2rem 1.5rem;
+        margin: 0 1rem;
+    }
+    
+    .ve-cta-buttons {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .ve-process-cta .ve-cta-primary {
+        margin-right: 0;
+        margin-bottom: 1rem;
+    }
+}
+
+/* Mobile Responsiveness for Clients Section */
+@media (max-width: 768px) {
+    .ve-clients-wrapper {
+        padding: 3rem 0;
+    }
+    
+    .ve-success-stats {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+        padding: 1.5rem;
+    }
+    
+    .ve-industries-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    
+    .ve-industry-item {
+        padding: 1rem;
+    }
+    
+    .ve-clients-cta {
+        padding: 2rem 1.5rem;
+        margin: 0 1rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .ve-process-wrapper {
+        padding: 2rem 0;
+    }
+    
+    .ve-process-step {
+        padding: 1.5rem 1rem;
+    }
+    
+    .ve-step-icon-wrapper {
+        width: 80px;
+        height: 80px;
+    }
+    
+    .ve-step-icon {
+        font-size: 2rem;
+    }
+    
+    .ve-success-grid,
+    .ve-success-stats {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    
+    .ve-clients-scroll-container::before,
+    .ve-clients-scroll-container::after {
+        width: 50px;
+    }
+    
+    .ve-client-logo {
+        width: 150px;
+        height: 70px;
+    }
+}

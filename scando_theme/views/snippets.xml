@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Snippets configuration for website builder -->
+    
+    <!-- Add our custom snippets to website builder -->
+    <template id="snippet_valor_hero_section" inherit_id="website.snippets">
+        <xpath expr="//t[@t-snippet][last()]" position="after">
+            <t t-snippet="scando_theme.s_valor_hero_section"/>
+        </xpath>
+    </template>
+
+    <!-- Add Valor Pathways Section -->
+    <template id="snippet_valor_pathways_section" inherit_id="website.snippets">
+        <xpath expr="//t[@t-snippet][last()]" position="after">
+            <t t-snippet="scando_theme.s_valor_pathways_section"/>
+        </xpath>
+    </template>
+
+    <!-- Add Valor Services Section -->
+    <template id="snippet_valor_services_section" inherit_id="website.snippets">
+        <xpath expr="//t[@t-snippet][last()]" position="after">
+            <t t-snippet="scando_theme.s_valor_services_section"/>
+        </xpath>
+    </template>
+
+
+    <!-- Add Valor Mission &amp; Vision Section -->
+    <template id="snippet_valor_mission_vision_section" inherit_id="website.snippets">
+        <xpath expr="//t[@t-snippet][last()]" position="after">
+            <t t-snippet="scando_theme.s_valor_mission_vision_section"/>
+        </xpath>
+    </template>
+
+    <!-- Add Valor Process Section -->
+    <template id="snippet_valor_process_section" inherit_id="website.snippets">
+        <xpath expr="//t[@t-snippet][last()]" position="after">
+            <t t-snippet="scando_theme.s_valor_process_section"/>
+        </xpath>
+    </template>
+
+    <!-- Add Valor Clients Section -->
+    <template id="snippet_valor_clients_section" inherit_id="website.snippets">
+        <xpath expr="//t[@t-snippet][last()]" position="after">
+            <t t-snippet="scando_theme.s_valor_clients_section"/>
+        </xpath>
+    </template>
+
+    <!-- Add Valor Footer Section -->
+    <template id="snippet_valor_footer_section" inherit_id="website.snippets">
+        <xpath expr="//t[@t-snippet][last()]" position="after">
+            <t t-snippet="scando_theme.s_valor_footer_section"/>
+        </xpath>
+    </template>
+
+     <!-- Add client journey Section -->
+    <template id="snippet_client_journey_section" inherit_id="website.snippets">
+        <xpath expr="//t[@t-snippet][last()]" position="after">
+            <t t-snippet="scando_theme.s_valor_footer_section"/>
+        </xpath>
+    </template>
+
+</odoo>

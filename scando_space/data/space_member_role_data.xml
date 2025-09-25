@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <!-- Default Member Roles -->
+        <record id="space_member_role_administrator" model="space.member.role">
+            <field name="name">Administrator</field>
+            <field name="description">Full access to manage space, plans, members, and stakeholders</field>
+            <field name="sequence">1</field>
+            <field name="color">1</field>
+            <field name="can_view_plans">True</field>
+            <field name="can_edit_plans">True</field>
+            <field name="can_delete_plans">True</field>
+            <field name="can_manage_members">True</field>
+            <field name="can_manage_space">True</field>
+            <field name="can_view_stakeholders">True</field>
+            <field name="can_edit_stakeholders">True</field>
+        </record>
+
+        <record id="space_member_role_manager" model="space.member.role">
+            <field name="name">Manager</field>
+            <field name="description">Can manage plans and view members/stakeholders</field>
+            <field name="sequence">2</field>
+            <field name="color">2</field>
+            <field name="can_view_plans">True</field>
+            <field name="can_edit_plans">True</field>
+            <field name="can_delete_plans">False</field>
+            <field name="can_manage_members">False</field>
+            <field name="can_manage_space">False</field>
+            <field name="can_view_stakeholders">True</field>
+            <field name="can_edit_stakeholders">True</field>
+        </record>
+
+        <record id="space_member_role_contributor" model="space.member.role">
+            <field name="name">Contributor</field>
+            <field name="description">Can view and edit plans but cannot delete</field>
+            <field name="sequence">3</field>
+            <field name="color">3</field>
+            <field name="can_view_plans">True</field>
+            <field name="can_edit_plans">True</field>
+            <field name="can_delete_plans">False</field>
+            <field name="can_manage_members">False</field>
+            <field name="can_manage_space">False</field>
+            <field name="can_view_stakeholders">True</field>
+            <field name="can_edit_stakeholders">False</field>
+        </record>
+
+        <record id="space_member_role_viewer" model="space.member.role">
+            <field name="name">Viewer</field>
+            <field name="description">Read-only access to plans and stakeholders</field>
+            <field name="sequence">4</field>
+            <field name="color">4</field>
+            <field name="can_view_plans">True</field>
+            <field name="can_edit_plans">False</field>
+            <field name="can_delete_plans">False</field>
+            <field name="can_manage_members">False</field>
+            <field name="can_manage_space">False</field>
+            <field name="can_view_stakeholders">True</field>
+            <field name="can_edit_stakeholders">False</field>
+        </record>
+    </data>
+</odoo>

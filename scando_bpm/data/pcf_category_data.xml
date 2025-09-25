@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Description: PCF Category master data -->
+<!-- Version: 1.0 -->
+<!-- Last Updated: 2024-03-07 -->
+<odoo>
+    <data noupdate="1">
+        <!-- PCF Categories for Cross Industry PCF -->
+        <record id="pcf_category_1" model="pcf.category">
+            <field name="reference">01</field>
+            <field name="name">Develop Vision and Strategy</field>
+            <field name="description">Establishing a direction and vision for an organization. This involves defining the business concept and long-term vision, as well as developing the business strategy and managing strategic initiatives. Processes in this category focus on creating a vision, a mission, and strategic objectives, and culminate in creating measures to ensure that the organization is moving in the desired direction.</field>
+            <field name="pcf_id" ref="demo_pcf_1"/>
+        </record>
+
+        <record id="pcf_category_2" model="pcf.category">
+            <field name="reference">02</field>
+            <field name="name">Develop and Manage Products and Services</field>
+            <field name="description">Detailing practices and procedures related to the concept of developing and managing products and services. These are reflected in the process groups Govern and manage product/service development program [19696], Generate and define new product/service ideas [19698], and Develop products and services [10062].</field>
+            <field name="pcf_id" ref="demo_pcf_1"/>
+        </record>
+
+        <record id="pcf_category_3" model="pcf.category">
+            <field name="reference">03</field>
+            <field name="name">Market and Sell Products and Services</field>
+            <field name="description">Outlining process groups related to understanding markets, customers, and capabilities; developing marketing strategies; executing marketing plans; developing sales strategies; developing and managing marketing plans; and managing sales partners and alliances.</field>
+            <field name="pcf_id" ref="demo_pcf_1"/>
+        </record>
+
+        <record id="pcf_category_4" model="pcf.category">
+            <field name="reference">04</field>
+            <field name="name">Manage Supply Chain for Physical Products</field>
+            <field name="description">Performing supply chain activities include planning supply chain, procuring materials and services, and managing logistics.</field>
+            <field name="pcf_id" ref="demo_pcf_1"/>
+        </record>
+
+        <record id="pcf_category_5" model="pcf.category">
+            <field name="reference">05</field>
+            <field name="name">Deliver Services</field>
+            <field name="description">Offering services to customers. This is the act of providing service delivery as a core business practice and covers identifying strategies for performing service delivery, managing resources, and delivering services to the customer.</field>
+            <field name="pcf_id" ref="demo_pcf_1"/>
+        </record>
+
+        <record id="pcf_category_6" model="pcf.category">
+            <field name="reference">06</field>
+            <field name="name">Manage Customer Service</field>
+            <field name="description">Managing customers before and after the delivery of services. This includes developing and planning customer service practices with an eye on steering processes relating to inquiries after sales, feedback, warranties, and recalls.</field>
+            <field name="pcf_id" ref="demo_pcf_1"/>
+        </record>
+
+        <record id="pcf_category_7" model="pcf.category">
+            <field name="reference">07</field>
+            <field name="name">Develop and Manage Human Capital</field>
+            <field name="description">Delivering processes traditionally defined as "human resources". Process groups include those related to developing and maintaining workforce strategy, recruiting employees, developing and counseling employees, managing employee relations, rewarding and retaining employees, redeploying and retiring employees, managing employee information, and managing employee communications.</field>
+            <field name="pcf_id" ref="demo_pcf_1"/>
+        </record>
+
+        <record id="pcf_category_8" model="pcf.category">
+            <field name="reference">08</field>
+            <field name="name">Manage Information Technology (IT)</field>
+            <field name="description">Managing process groups relevant to the business of information technology within an organization. The process groups include "Develop and manage IT customer relationships", "Develop and manage IT business strategy", "Develop and manage IT resilience and risk", "Manage information", "Develop and manage services/solutions", "Deploy services/solutions", and "Create and manage support services/solutions".</field>
+            <field name="pcf_id" ref="demo_pcf_1"/>
+        </record>
+
+        <record id="pcf_category_9" model="pcf.category">
+            <field name="reference">09</field>
+            <field name="name">Manage Financial Resources</field>
+            <field name="description">Overseeing key back-office processes for organizations. This category includes process groups related to planning and management accounting, revenue accounting, general accounting and reporting, fixed-asset project accounting, payroll, accounts payable and expense reimbursements, treasury operations, internal controls, tax management, international funds/consolidation, and global trade services.</field>
+            <field name="pcf_id" ref="demo_pcf_1"/>
+        </record>
+
+        <record id="pcf_category_10" model="pcf.category">
+            <field name="reference">10</field>
+            <field name="name">Acquire, Construct, and Manage Assets</field>
+            <field name="description">Relating to the design, construction, acquisition, and management of both productive and non-productive assets.</field>
+            <field name="pcf_id" ref="demo_pcf_1"/>
+        </record>
+
+        <record id="pcf_category_11" model="pcf.category">
+            <field name="reference">11</field>
+            <field name="name">Manage Enterprise Risk, Compliance, Remediation, and Resiliency</field>
+            <field name="description">Ensuring that an organization effectively manages its risk. Process groups are aligned with traditional risk management activities.</field>
+            <field name="pcf_id" ref="demo_pcf_1"/>
+        </record>
+
+        <record id="pcf_category_12" model="pcf.category">
+            <field name="reference">12</field>
+            <field name="name">Manage External Relationships</field>
+            <field name="description">Fostering external relationships with stakeholders of the entity, including investors, government and industry, the board of directors, and the general public. This is not related to customer management.</field>
+            <field name="pcf_id" ref="demo_pcf_1"/>
+        </record>
+
+        <record id="pcf_category_13" model="pcf.category">
+            <field name="reference">13</field>
+            <field name="name">Develop and Manage Business Capabilities</field>
+            <field name="description">Performing activities by an organization that are fundamental to the successful operation of the organization, even across functions in a business. Capabilities defined in the PCF include business process management; portfolio, program, and project management; quality management; change management; benchmarking; environmental health and safety management; and knowledge management.</field>
+            <field name="pcf_id" ref="demo_pcf_1"/>
+        </record>
+    </data>
+</odoo>

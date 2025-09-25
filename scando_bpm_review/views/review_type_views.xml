@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Tree View -->
+    <record id="view_review_type_tree" model="ir.ui.view">
+        <field name="name">review.type.tree</field>
+        <field name="model">review.type</field>
+        <field name="arch" type="xml">
+            <tree>
+                <field name="name"/>
+                <field name="version"/>
+                <field name="total_weight"/>
+            </tree>
+        </field>
+    </record>
+
+    <!-- Form View -->
+    <record id="view_review_type_form" model="ir.ui.view">
+        <field name="name">review.type.form</field>
+        <field name="model">review.type</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <div class="oe_title">
+                        <h1>
+                            <field name="name" placeholder="Review Type Name"/>
+                        </h1>
+                    </div>
+                    <group>
+                        <field name="version"/>
+                        <field name="total_weight"/>
+                    </group>
+                    <notebook>
+                        <page string="Metrics">
+                            <field name="line_ids">
+                                <tree editable="bottom">
+                                    <field name="name"/>
+                                    <field name="weight"/>
+                                </tree>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <!-- Action -->
+    <record id="action_review_type" model="ir.actions.act_window">
+        <field name="name">Review Types</field>
+        <field name="res_model">review.type</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <!-- Metrics Tree View -->
+    <record id="view_review_type_line_tree" model="ir.ui.view">
+        <field name="name">review.type.line.tree</field>
+        <field name="model">review.type.line</field>
+        <field name="arch" type="xml">
+            <tree>
+                <field name="review_type_id"/>
+                <field name="name"/>
+                <field name="weight"/>
+            </tree>
+        </field>
+    </record>
+
+    <!-- Metrics Form View -->
+    <record id="view_review_type_line_form" model="ir.ui.view">
+        <field name="name">review.type.line.form</field>
+        <field name="model">review.type.line</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <group>
+                        <field name="review_type_id"/>
+                        <field name="name"/>
+                        <field name="weight"/>
+                    </group>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <!-- Metrics Action -->
+    <record id="action_review_type_line" model="ir.actions.act_window">
+        <field name="name">Review Metrics</field>
+        <field name="res_model">review.type.line</field>
+        <field name="view_mode">list,form</field>
+    </record>
+</odoo>

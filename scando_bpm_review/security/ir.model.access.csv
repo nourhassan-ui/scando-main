@@ -1,0 +1,6 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_operations_review_user,bpm.operations_review.user,model_bpm_operations_review,base.group_user,1,1,1,1
+access_operations_review_line_user,bpm.operations_review.line.user,model_bpm_operations_review_line,base.group_user,1,1,1,1
+access_operations_review_line_metric_line_user,bpm.operations.review.line.metric.line.user,model_bpm_operations_review_line_metric_line,base.group_user,1,1,1,1
+access_review_type_user,review.type.user,model_review_type,base.group_user,1,1,1,1
+access_review_type_line_user,review.type.line.user,model_review_type_line,base.group_user,1,1,1,1

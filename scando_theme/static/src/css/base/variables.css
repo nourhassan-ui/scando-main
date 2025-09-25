@@ -1,0 +1,82 @@
+/* ===== CSS CUSTOM PROPERTIES (VARIABLES) ===== */
+
+:root {
+    /* Colors */
+    --ve-primary-purple: #8b5cf6;
+    --ve-secondary-purple: #c084fc;
+    --ve-tertiary-purple: #7c3aed;
+    --ve-quaternary-purple: #a855f7;
+    --ve-dark-blue: #1e293b;
+    --ve-slate-blue: #334155;
+    --ve-light-slate: #475569;
+    --ve-light-gray: #64748b;
+    --ve-lighter-gray: #94a3b8;
+    --ve-lightest-gray: #cbd5e1;
+    --ve-off-white: #f8faff;
+    --ve-light-purple: #f1f5ff;
+    --ve-very-light-purple: #f3e8ff;
+    --ve-accent-yellow: #fbbf24;
+    
+    /* Border Radius */
+    --ve-border-radius-sm: 6px;
+    --ve-border-radius-md: 8px;
+    --ve-border-radius-lg: 12px;
+    --ve-border-radius-xl: 16px;
+    --ve-border-radius-2xl: 20px;
+    --ve-border-radius-3xl: 24px;
+    --ve-border-radius-round: 50px;
+    
+    /* Shadows */
+    --ve-shadow-sm: 0 4px 12px rgba(139, 92, 246, 0.15);
+    --ve-shadow-md: 0 8px 25px rgba(139, 92, 246, 0.25);
+    --ve-shadow-lg: 0 12px 35px rgba(139, 92, 246, 0.35);
+    --ve-shadow-xl: 0 20px 40px rgba(139, 92, 246, 0.2);
+    --ve-shadow-2xl: 0 20px 40px rgba(139, 92, 246, 0.3);
+    
+    /* Transitions */
+    --ve-transition-fast: 0.3s ease;
+    --ve-transition-smooth: 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    --ve-transition-bounce: 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    
+    /* Spacing */
+    --ve-spacing-xs: 0.5rem;
+    --ve-spacing-sm: 1rem;
+    --ve-spacing-md: 1.5rem;
+    --ve-spacing-lg: 2rem;
+    --ve-spacing-xl: 3rem;
+    --ve-spacing-2xl: 4rem;
+    --ve-spacing-3xl: 5rem;
+    
+    /* Typography */
+    --ve-font-size-xs: 0.75rem;
+    --ve-font-size-sm: 0.85rem;
+    --ve-font-size-base: 1rem;
+    --ve-font-size-lg: 1.1rem;
+    --ve-font-size-xl: 1.25rem;
+    --ve-font-size-2xl: 1.5rem;
+    --ve-font-size-3xl: 2rem;
+    --ve-font-size-4xl: 2.5rem;
+    --ve-font-size-5xl: 3rem;
+    --ve-font-size-6xl: 4rem;
+    
+    /* Line Heights */
+    --ve-line-height-tight: 1.2;
+    --ve-line-height-normal: 1.4;
+    --ve-line-height-relaxed: 1.6;
+    
+    /* Font Weights */
+    --ve-font-weight-normal: 400;
+    --ve-font-weight-medium: 500;
+    --ve-font-weight-semibold: 600;
+    --ve-font-weight-bold: 700;
+    --ve-font-weight-extrabold: 800;
+    --ve-font-weight-black: 900;
+    
+    /* Z-index layers */
+    --ve-z-background: -1;
+    --ve-z-default: 1;
+    --ve-z-content: 2;
+    --ve-z-overlay: 10;
+    --ve-z-modal: 100;
+    --ve-z-tooltip: 1000;
+}

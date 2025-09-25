@@ -1,0 +1,381 @@
+/* ===== CLIENTS SECTION - AUTO-SCROLLING CLIENT LOGOS SHOWCASE ===== */
+
+.ve-clients-wrapper {
+    position: relative;
+    padding: 4rem 0;
+    background: linear-gradient(135deg, #ffffff 0%, var(--ve-off-white) 50%, #ffffff 100%);
+    overflow: hidden;
+    color: var(--ve-dark-blue);
+}
+
+/* Section Header */
+.ve-clients-header {
+    text-align: center;
+    margin-bottom: 3rem;
+    animation: clientsHeaderSlideIn 0.8s ease-out;
+}
+
+.ve-clients-header .ve-section-badge {
+    background: linear-gradient(135deg, rgba(139, 92, 246, 0.1), rgba(192, 132, 252, 0.1));
+    border: 1px solid rgba(139, 92, 246, 0.2);
+    color: var(--ve-primary-purple);
+}
+
+.ve-clients-title {
+    font-size: clamp(2rem, 5vw, 3rem);
+    font-weight: var(--ve-font-weight-extrabold);
+    color: var(--ve-dark-blue);
+    margin-bottom: 1rem;
+    background: linear-gradient(135deg, var(--ve-dark-blue) 0%, var(--ve-primary-purple) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.ve-clients-subtitle {
+    font-size: clamp(1rem, 2.5vw, 1.25rem);
+    color: var(--ve-light-gray);
+    line-height: var(--ve-line-height-relaxed);
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* Auto-scrolling Logo Bar */
+.ve-clients-scroll-container {
+    overflow: hidden;
+    margin: 3rem 0 4rem;
+    padding: 2rem 0;
+    background: rgba(255, 255, 255, 0.5);
+    border-radius: var(--ve-border-radius-xl);
+    border: 1px solid rgba(139, 92, 246, 0.1);
+    position: relative;
+}
+
+.ve-clients-scroll-container::before,
+.ve-clients-scroll-container::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    width: 100px;
+    height: 100%;
+    z-index: var(--ve-z-content);
+    pointer-events: none;
+}
+
+.ve-clients-scroll-container::before {
+    left: 0;
+    background: linear-gradient(to right, rgba(255,255,255,0.8), transparent);
+}
+
+.ve-clients-scroll-container::after {
+    right: 0;
+    background: linear-gradient(to left, rgba(255,255,255,0.8), transparent);
+}
+
+.ve-clients-scroll-track {
+    display: flex;
+    animation: clientsScroll 30s linear infinite;
+    gap: 3rem;
+    align-items: center;
+}
+
+.ve-client-logo {
+    flex-shrink: 0;
+    width: 180px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    background: rgba(255, 255, 255, 0.8);
+    border-radius: var(--ve-border-radius-lg);
+    transition: all var(--ve-transition-fast);
+    border: 1px solid rgba(139, 92, 246, 0.05);
+}
+
+.ve-client-logo:hover {
+    transform: scale(1.05);
+    box-shadow: var(--ve-shadow-sm);
+    border-color: rgba(139, 92, 246, 0.2);
+}
+
+.ve-client-logo img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    filter: grayscale(100%) opacity(0.7);
+    transition: all var(--ve-transition-fast);
+}
+
+.ve-client-logo:hover img {
+    filter: grayscale(0%) opacity(1);
+}
+
+/* Client Success Stats */
+.ve-client-success {
+    margin-bottom: 4rem;
+    animation: clientsSuccessSlideIn 0.8s ease-out 0.3s both;
+}
+
+.ve-success-section-title {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: var(--ve-font-weight-bold);
+    color: var(--ve-dark-blue);
+    margin-bottom: 2rem;
+}
+
+.ve-success-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+    padding: 2rem;
+    background: linear-gradient(135deg, rgba(139, 92, 246, 0.05), rgba(192, 132, 252, 0.05));
+    border-radius: var(--ve-border-radius-2xl);
+    border: 1px solid rgba(139, 92, 246, 0.1);
+}
+
+.ve-stat-highlight {
+    text-align: center;
+    padding: 1.5rem;
+    background: rgba(255, 255, 255, 0.6);
+    border-radius: var(--ve-border-radius-xl);
+    transition: all var(--ve-transition-fast);
+}
+
+.ve-stat-highlight:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--ve-shadow-sm);
+}
+
+.ve-stat-highlight .ve-stat-number {
+    font-size: 2.5rem;
+    font-weight: var(--ve-font-weight-extrabold);
+    color: var(--ve-primary-purple);
+    line-height: 1;
+    margin-bottom: 0.5rem;
+}
+
+.ve-stat-highlight .ve-stat-description {
+    font-size: 0.9rem;
+    color: var(--ve-light-gray);
+    font-weight: var(--ve-font-weight-medium);
+    line-height: var(--ve-line-height-normal);
+}
+
+/* Industries Section */
+.ve-industries-section {
+    margin-bottom: 4rem;
+    animation: clientsIndustriesSlideIn 0.8s ease-out 0.6s both;
+}
+
+.ve-industries-title {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: var(--ve-font-weight-bold);
+    color: var(--ve-dark-blue);
+    margin-bottom: 2rem;
+}
+
+.ve-industries-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+}
+
+.ve-industry-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1.5rem;
+    background: rgba(255, 255, 255, 0.6);
+    border-radius: var(--ve-border-radius-xl);
+    border: 1px solid rgba(139, 92, 246, 0.1);
+    transition: all var(--ve-transition-fast);
+}
+
+.ve-industry-item:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--ve-shadow-sm);
+    border-color: rgba(139, 92, 246, 0.2);
+}
+
+.ve-industry-icon {
+    font-size: 1.5rem;
+    width: 40px;
+    text-align: center;
+}
+
+.ve-industry-name {
+    font-size: var(--ve-font-size-base);
+    font-weight: var(--ve-font-weight-semibold);
+    color: var(--ve-dark-blue);
+}
+
+/* Clients CTA */
+.ve-clients-cta {
+    text-align: center;
+    padding: 3rem 2rem;
+    background: linear-gradient(135deg, rgba(139, 92, 246, 0.08), rgba(192, 132, 252, 0.08));
+    border-radius: var(--ve-border-radius-3xl);
+    border: 1px solid rgba(139, 92, 246, 0.1);
+    backdrop-filter: blur(10px);
+    animation: clientsCtaSlideIn 0.8s ease-out 0.9s both;
+}
+
+.ve-clients-cta .ve-cta-title {
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    font-weight: var(--ve-font-weight-bold);
+    color: var(--ve-dark-blue);
+    margin-bottom: 1rem;
+}
+
+.ve-clients-cta .ve-cta-description {
+    font-size: var(--ve-font-size-lg);
+    color: var(--ve-light-gray);
+    line-height: var(--ve-line-height-relaxed);
+    margin-bottom: 2rem;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.ve-clients-cta .ve-cta-primary {
+    margin-right: 1rem;
+}
+
+.ve-clients-cta .ve-cta-secondary {
+    color: var(--ve-primary-purple);
+    border-color: var(--ve-primary-purple);
+}
+
+.ve-clients-cta .ve-cta-secondary:hover {
+    background: var(--ve-primary-purple);
+}
+
+/* ===== MOBILE RESPONSIVENESS ===== */
+
+/* Tablets and Medium Screens */
+@media (max-width: 992px) {
+    .ve-clients-wrapper {
+        padding: 3rem 0;
+    }
+    
+    .ve-clients-header {
+        margin-bottom: 2rem;
+    }
+    
+    .ve-clients-scroll-track {
+        gap: 2rem;
+    }
+    
+    .ve-client-logo {
+        width: 150px;
+        height: 70px;
+    }
+    
+    .ve-success-stats {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+    }
+    
+    .ve-industries-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+}
+
+/* Mobile Landscape and Portrait */
+@media (max-width: 768px) {
+    .ve-clients-wrapper {
+        padding: 2rem 0;
+    }
+    
+    .ve-clients-header {
+        margin-bottom: 1.5rem;
+    }
+    
+    .ve-clients-scroll-container {
+        margin: 2rem 0;
+        padding: 1rem 0;
+    }
+    
+    /* Bring client logos much closer together on mobile */
+    .ve-clients-scroll-track {
+        gap: 1rem; /* Reduced from 3rem to 1rem */
+    }
+    
+    .ve-client-logo {
+        width: 120px; /* Smaller logo containers */
+        height: 60px;
+        padding: 0.5rem;
+    }
+    
+    /* Reduce fade edges on mobile */
+    .ve-clients-scroll-container::before,
+    .ve-clients-scroll-container::after {
+        width: 50px;
+    }
+    
+    .ve-success-stats {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+        padding: 1.5rem;
+    }
+    
+    .ve-stat-highlight {
+        padding: 1rem;
+    }
+    
+    .ve-stat-highlight .ve-stat-number {
+        font-size: 2rem;
+    }
+    
+    .ve-industries-grid {
+        gap: 0.75rem;
+    }
+    
+    .ve-industry-item {
+        padding: 1rem;
+    }
+    
+    .ve-clients-cta {
+        padding: 2rem 1rem;
+        margin: 2rem 0;
+    }
+}
+
+/* Small Mobile Screens */
+@media (max-width: 576px) {
+    .ve-clients-wrapper {
+        padding: 1.5rem 0;
+    }
+    
+    /* Even closer logos on small mobile */
+    .ve-clients-scroll-track {
+        gap: 0.5rem; /* Even tighter spacing */
+    }
+    
+    .ve-client-logo {
+        width: 100px; /* Even smaller containers */
+        height: 50px;
+        padding: 0.25rem;
+    }
+    
+    .ve-clients-scroll-container::before,
+    .ve-clients-scroll-container::after {
+        width: 30px;
+    }
+    
+    .ve-success-stats {
+        padding: 1rem;
+    }
+    
+    .ve-stat-highlight .ve-stat-number {
+        font-size: 1.5rem;
+    }
+    
+    .ve-clients-cta {
+        padding: 1.5rem 0.75rem;
+    }
+}

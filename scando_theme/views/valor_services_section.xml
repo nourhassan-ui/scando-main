@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Valor Services Section - Professional Services Grid -->
+    <template id="s_valor_services_section" name="Valor Professional Services">
+        <section class="ve-services-wrapper s_allow_columns" data-snippet="s_valor_services_section" data-name="Valor Professional Services">
+            <!-- Background Elements -->
+            <div class="ve-services-bg-elements">
+                <div class="ve-gradient-orb ve-orb-1"></div>
+                <div class="ve-gradient-orb ve-orb-2"></div>
+                <div class="ve-floating-element ve-element-1"></div>
+                <div class="ve-floating-element ve-element-2"></div>
+            </div>
+            <div class="container">
+                <!-- Section Header -->
+                <div class="ve-services-header">
+                    <h2 class="ve-services-title">Professional Services</h2>
+                    <p class="ve-services-subtitle">
+                        Comprehensive solutions designed to elevate your professional expertise and organizational capabilities
+                    </p>
+                </div>
+                
+                <!-- Services Grid -->
+                <div class="ve-services-grid">
+                    <!-- Service Card 1 -->
+                    <div class="ve-service-card">
+                        <h3 class="ve-service-title">Training Excellence</h3>
+                        <p class="ve-service-description">
+                            Industry-leading training programs designed by experts to advance your professional skills and career trajectory.
+                        </p>
+                        <div class="ve-service-features">
+                            <div class="ve-feature-item">Expert Instructors</div>
+                            <div class="ve-feature-item">Hands-on Learning</div>
+                            <div class="ve-feature-item">Certification Ready</div>
+                        </div>
+                        <a href="/training" class="ve-service-link">
+                            <span>Explore Training</span>
+                            <div class="ve-link-arrow">→</div>
+                        </a>
+                    </div>
+                    
+                    <!-- Service Card 2 -->
+                    <div class="ve-service-card">
+                        <h3 class="ve-service-title">Research Solutions</h3>
+                        <p class="ve-service-description">
+                            Advanced research methodologies and clinical trial expertise to drive innovation in healthcare and pharmaceuticals.
+                        </p>
+                        <div class="ve-service-features">
+                            <div class="ve-feature-item">Clinical Trials</div>
+                            <div class="ve-feature-item">Data Analysis</div>
+                            <div class="ve-feature-item">Regulatory Support</div>
+                        </div>
+                        <a href="/research" class="ve-service-link">
+                            <span>View Research</span>
+                            <div class="ve-link-arrow">→</div>
+                        </a>
+                    </div>
+                    
+                    <!-- Service Card 3 -->
+                    <div class="ve-service-card">
+                        <h3 class="ve-service-title">Consulting Services</h3>
+                        <p class="ve-service-description">
+                            Strategic consulting to optimize operations, enhance compliance, and accelerate organizational growth.
+                        </p>
+                        <div class="ve-service-features">
+                            <div class="ve-feature-item">Strategic Planning</div>
+                            <div class="ve-feature-item">Process Optimization</div>
+                            <div class="ve-feature-item">Compliance Guidance</div>
+                        </div>
+                        <a href="/consulting" class="ve-service-link">
+                            <span>Learn More</span>
+                            <div class="ve-link-arrow">→</div>
+                        </a>
+                    </div>
+                    
+                    <!-- Service Card 4 -->
+                    <div class="ve-service-card">
+                        <h3 class="ve-service-title">Certification Programs</h3>
+                        <p class="ve-service-description">
+                            Internationally recognized certification programs that validate expertise and enhance professional credibility.
+                        </p>
+                        <div class="ve-service-features">
+                            <div class="ve-feature-item">Global Recognition</div>
+                            <div class="ve-feature-item">Industry Standards</div>
+                            <div class="ve-feature-item">Career Advancement</div>
+                        </div>
+                        <a href="/certifications" class="ve-service-link">
+                            <span>Get Certified</span>
+                            <div class="ve-link-arrow">→</div>
+                        </a>
+                    </div>
+                    
+                    <!-- Service Card 5 -->
+                    <div class="ve-service-card">
+                        <h3 class="ve-service-title">Partnership Solutions</h3>
+                        <p class="ve-service-description">
+                            Collaborative partnerships with institutions and organizations to deliver comprehensive educational solutions.
+                        </p>
+                        <div class="ve-service-features">
+                            <div class="ve-feature-item">Institutional Partnerships</div>
+                            <div class="ve-feature-item">Custom Programs</div>
+                            <div class="ve-feature-item">Long-term Support</div>
+                        </div>
+                        <a href="/partnerships" class="ve-service-link">
+                            <span>Partner With Us</span>
+                            <div class="ve-link-arrow">→</div>
+                        </a>
+                    </div>
+                    
+                    <!-- Service Card 6 -->
+                    <div class="ve-service-card">
+                        <h3 class="ve-service-title">Analytics &amp; Insights</h3>
+                        <p class="ve-service-description">
+                            Data-driven insights and analytics to measure performance, optimize outcomes, and drive continuous improvement.
+                        </p>
+                        <div class="ve-service-features">
+                            <div class="ve-feature-item">Performance Metrics</div>
+                            <div class="ve-feature-item">Custom Reports</div>
+                            <div class="ve-feature-item">Actionable Insights</div>
+                        </div>
+                        <a href="/analytics" class="ve-service-link">
+                            <span>View Analytics</span>
+                            <div class="ve-link-arrow">→</div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </template>
+</odoo>

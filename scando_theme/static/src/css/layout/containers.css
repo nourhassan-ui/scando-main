@@ -1,0 +1,72 @@
+/* ===== ODOO CONTAINER SYSTEM INTEGRATION ===== */
+
+/* Make sure all Valor sections work with Odoo's container system */
+section.container {
+    max-width: 1140px;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+section.container-fluid {
+    width: 100%;
+    max-width: none;
+    margin-left: 0;
+    margin-right: 0;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+/* Responsive container widths */
+@media (min-width: 576px) {
+    section.container {
+        max-width: 540px;
+    }
+}
+
+@media (min-width: 768px) {
+    section.container {
+        max-width: 720px;
+    }
+}
+
+@media (min-width: 992px) {
+    section.container {
+        max-width: 960px;
+    }
+}
+
+@media (min-width: 1200px) {
+    section.container {
+        max-width: 1140px;
+    }
+}
+
+@media (min-width: 1400px) {
+    section.container {
+        max-width: 1320px;
+    }
+}
+
+/* Valor wrapper container overrides */
+.ve-services-wrapper.container,
+.ve-why-us-wrapper.container,
+.ve-mission-vision-wrapper.container,
+.ve-process-wrapper.container,
+.ve-clients-wrapper.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.ve-services-wrapper.container-fluid,
+.ve-why-us-wrapper.container-fluid,
+.ve-mission-vision-wrapper.container-fluid,
+.ve-process-wrapper.container-fluid,
+.ve-clients-wrapper.container-fluid {
+    width: 100%;
+    max-width: none;
+}

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+
+        <!-- Inherit Project Form View to add Space and Plan fields -->
+        <record id="project_project_view_form_inherit" model="ir.ui.view">
+            <field name="name">project.project.form.inherit</field>
+            <field name="model">project.project</field>
+            <field name="inherit_id" ref="project.edit_project"/>
+            <field name="arch" type="xml">
+                <!-- Add smart button for assigned plan -->
+                <div name="button_box" position="inside">
+                    <button class="oe_stat_button" type="object" name="action_view_plan" 
+                            icon="fa-tasks" invisible="not plan_id">
+                        <div class="o_field_widget o_stat_info">
+                            <span class="o_stat_text">Assigned Plan</span>
+                        </div>
+                    </button>
+                </div>
+                
+                <!-- Add warning message when project is assigned to a plan -->
+                <field name="partner_id" position="after">
+                    <div class="alert alert-info" role="alert" invisible="not plan_id">
+                        <strong>Note:</strong> This project is assigned to a plan and cannot be deleted. 
+                        Remove the plan assignment first if you need to delete this project.
+                    </div>
+                </field>
+                
+                <!-- Add space and plan fields in the right section -->
+                <field name="date" position="after">
+                    <field name="space_id" readonly="1"/>
+                    <field name="plan_id" readonly="1"/>
+                </field>
+            </field>
+        </record>
+
+
+        <!-- Enhanced Project Search View -->
+        <record id="project_project_view_search_inherit" model="ir.ui.view">
+            <field name="name">project.project.search.inherit</field>
+            <field name="model">project.project</field>
+            <field name="inherit_id" ref="project.view_project_project_filter"/>
+            <field name="arch" type="xml">
+                <field name="partner_id" position="after">
+                    <field name="space_id"/>
+                    <field name="plan_id"/>
+                </field>
+                
+                <filter name="inactive" position="after">
+                    <separator/>
+                    <filter string="With Plan" name="with_plan" domain="[('plan_id', '!=', False)]"/>
+                    <filter string="Without Plan" name="without_plan" domain="[('plan_id', '=', False)]"/>
+                </filter>
+                
+                <xpath expr="//group" position="inside">
+                    <filter string="Space" name="group_by_space" context="{'group_by': 'space_id'}"/>
+                    <filter string="Plan" name="group_by_plan" context="{'group_by': 'plan_id'}"/>
+                </xpath>
+            </field>
+        </record>
+
+    </data>
+</odoo>

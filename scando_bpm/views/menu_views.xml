@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Root Menu - Vigor -->
+    <menuitem id="menu_pcf_root" 
+              name="Vigor"
+              web_icon="scando_bpm,static/description/icon.png"
+              sequence="10"/>
+
+    <!-- Level 1 Menus -->
+    
+    <!-- Companies - First priority menu -->
+    <menuitem id="menu_enrolled_companies"
+              name="Companies"
+              parent="menu_pcf_root"
+              action="action_enrolled_company"
+              sequence="10"/>
+    
+    <!-- Operations Management -->
+    <menuitem id="menu_pcf_operation"
+              name="Operations"
+              parent="menu_pcf_root"
+              sequence="20"/>
+    
+
+    <!-- Configuration Menu -->
+    <menuitem id="menu_pcf_configuration"
+              name="Configuration"
+              parent="menu_pcf_root"
+              sequence="40"/>
+
+    <!-- Level 2 Menus under Operations -->
+    
+    <menuitem id="menu_business_line"
+              name="Business Lines"
+              parent="menu_pcf_operation"
+              action="action_business_line"
+              sequence="20"/>
+
+    <menuitem id="menu_business_line_operations"
+              name="Activities"
+              parent="menu_pcf_operation"
+              action="action_business_line_operations"
+              sequence="25"/>
+
+
+    <!-- Level 2 Menus under Configuration -->
+    
+    <!-- PCF Section Menu (non-clickable) -->
+    <menuitem id="menu_pcf_section"
+              name="PCFs"
+              parent="menu_pcf_configuration"
+              sequence="10"/>
+
+    <!-- Others Section Menu -->
+
+    <!-- Level 3 Menus under PCF Section -->
+    
+    <menuitem id="menu_pcf"
+              name="PCF Verisons"
+              parent="menu_pcf_section"
+              action="action_pcf"
+              sequence="10"/>
+
+    <menuitem id="menu_pcf_category"
+              name="Categories"
+              parent="menu_pcf_section"
+              action="action_pcf_category"
+              sequence="20"/>
+
+    <menuitem id="menu_pcf_group"
+              name="Groups"
+              parent="menu_pcf_section"
+              action="action_pcf_group"
+              sequence="30"/>
+
+    <menuitem id="menu_pcf_process"
+              name="Processes"
+              parent="menu_pcf_section"
+              action="action_pcf_process"
+              sequence="30"/>
+
+    <menuitem id="menu_pcf_activity"
+              name="Activities"
+              parent="menu_pcf_section"
+              action="action_pcf_activity"
+              sequence="40"/>
+
+    <!-- Configuration: other menus -->
+    <!-- Digital Tools menu moved to scando_bpm_review -->
+
+    <!-- Reviews moved to scando_bpm_review -->
+
+</odoo>

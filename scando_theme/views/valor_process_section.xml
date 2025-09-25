@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Valor Process Section - Professional Work Process Showcase -->
+    <template id="s_valor_process_section" name="Valor Our Process">
+        <section class="ve-process-wrapper s_allow_columns" data-snippet="s_valor_process_section" data-name="Valor Our Process">
+            <!-- Background Elements -->
+            <div class="ve-process-bg-elements">
+                <div class="ve-gradient-orb ve-orb-1"></div>
+                <div class="ve-gradient-orb ve-orb-2"></div>
+                <div class="ve-floating-element ve-element-1"></div>
+                <div class="ve-floating-element ve-element-2"></div>
+                <!-- Decorative Lines -->
+                <div class="ve-decorative-lines">
+                    <div class="ve-line ve-line-1"></div>
+                    <div class="ve-line ve-line-2"></div>
+                    <div class="ve-line ve-line-3"></div>
+                </div>
+            </div>
+            
+            <div class="container">
+                <!-- Section Header -->
+                <div class="ve-process-header">
+                    <h2 class="ve-process-title">Our Proven Work Process</h2>
+                    <p class="ve-process-subtitle">
+                        A systematic approach to ensure your success from enrollment to career advancement, designed through years of industry expertise and refined by thousands of successful outcomes.
+                    </p>
+                </div>
+                
+                <!-- Process Steps -->
+                <div class="ve-process-steps">
+                    <!-- Step 1: Assessment -->
+                    <div class="ve-process-step" data-step="1">
+                        <div class="ve-step-connector"></div>
+                        <div class="ve-step-content">
+                            <h3 class="ve-step-title">Assessment</h3>
+                            <p class="ve-step-description">
+                                Comprehensive skills evaluation and career goal analysis to understand your current capabilities, identify knowledge gaps, and establish clear learning objectives tailored to your professional aspirations.
+                            </p>
+                            <div class="ve-step-features">
+                                <div class="ve-feature-tag">Skills Mapping</div>
+                                <div class="ve-feature-tag">Goal Setting</div>
+                                <div class="ve-feature-tag">Gap Analysis</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 2: Customization -->
+                    <div class="ve-process-step" data-step="2">
+                        <div class="ve-step-connector"></div>
+                        <div class="ve-step-content">
+                            <h3 class="ve-step-title">Customization</h3>
+                            <p class="ve-step-description">
+                                Personalized learning path creation based on your specific needs, industry requirements, and career timeline. We design a curriculum that maximizes learning efficiency while fitting your schedule and learning preferences.
+                            </p>
+                            <div class="ve-step-features">
+                                <div class="ve-feature-tag">Custom Curriculum</div>
+                                <div class="ve-feature-tag">Flexible Scheduling</div>
+                                <div class="ve-feature-tag">Learning Preferences</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 3: Training -->
+                    <div class="ve-process-step" data-step="3">
+                        <div class="ve-step-connector"></div>
+                        <div class="ve-step-content">
+                            <h3 class="ve-step-title">Training</h3>
+                            <p class="ve-step-description">
+                                Interactive learning experience with expert instructors and hands-on practice. Our comprehensive training combines theoretical knowledge with practical application through real-world case studies and simulation exercises.
+                            </p>
+                            <div class="ve-step-features">
+                                <div class="ve-feature-tag">Expert Instruction</div>
+                                <div class="ve-feature-tag">Hands-on Practice</div>
+                                <div class="ve-feature-tag">Case Studies</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 4: Certification -->
+                    <div class="ve-process-step" data-step="4">
+                        <div class="ve-step-connector"></div>
+                        <div class="ve-step-content">
+                            <h3 class="ve-step-title">Certification</h3>
+                            <p class="ve-step-description">
+                                Industry-recognized certification and ongoing career support to validate your expertise and accelerate your professional growth. We provide continuous guidance even after certification completion.
+                            </p>
+                            <div class="ve-step-features">
+                                <div class="ve-feature-tag">Global Recognition</div>
+                                <div class="ve-feature-tag">Career Support</div>
+                                <div class="ve-feature-tag">Ongoing Guidance</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Call to Action -->
+                <div class="ve-process-cta">
+                    <h3 class="ve-cta-title">Ready to Start Your Journey?</h3>
+                    <p class="ve-cta-description">
+                        Experience our proven process and join thousands of professionals who have transformed their careers with Valor Training.
+                    </p>
+                    <div class="ve-cta-buttons">
+                        <a href="/assessment" class="ve-cta-primary">
+                            <span>Start Assessment</span>
+                            <div class="ve-btn-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                                    <path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                        </a>
+                        <a href="/process" class="ve-cta-secondary">Learn More About Our Process</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </template>
+</odoo>

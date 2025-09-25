@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- List View: Defines how PCFs will appear in list/tree view -->
+    <record id="view_pcf_list" model="ir.ui.view">
+        <field name="name">pcf.list</field>          <!-- Technical name for the view -->
+        <field name="model">pcf</field>              <!-- Links to your PCF model -->
+        <field name="priority">16</field>            <!-- View loading priority -->
+        <field name="arch" type="xml">
+            <list>                                   <!-- Defines columns in list view -->
+                <field name="name"/>                 <!-- PCF Name column -->
+                <field name="version"/>              <!-- Version column -->
+                <field name="industry"/>             <!-- Industry column -->
+                <field name="issuer_id"/> <!-- Issuer IDs column -->
+            </list>
+        </field>
+    </record>
+
+    <!-- Form View: Defines how a single PCF record looks when editing -->
+    <record id="view_pcf_form" model="ir.ui.view">
+        <field name="name">pcf.form</field>         <!-- Technical name for form view -->
+        <field name="model">pcf</field>             <!-- Links to your PCF model -->
+        <field name="priority">16</field>           <!-- View loading priority -->
+        <field name="arch" type="xml">
+            <form>
+                <sheet>                              <!-- Main content area -->
+                    <div class="oe_title">
+                        <h1>
+                            <field name="name" placeholder="PCF Name"/>
+                        </h1>
+                    </div>
+                    <group>                          <!-- Groups fields together -->
+                        <group>
+                            <field name="version"/>      <!-- Version field -->
+                            <field name="industry"/>     <!-- Industry field -->
+                        </group>
+                        <group>
+                            <field name="issuer_id"/> <!-- Issuer IDs field -->
+                        </group>
+                    </group>
+                </sheet>
+                <chatter/> <!-- Replace the o_chatter div and fields with this -->
+            </form>
+        </field>
+    </record>
+
+    <!-- Action: Defines what happens when menu item is clicked -->
+    <record id="action_pcf" model="ir.actions.act_window">
+        <field name="name">PCFs</field>             <!-- Action display name -->
+        <field name="res_model">pcf</field>         <!-- Model to use -->
+        <field name="view_mode">list,form</field>   <!-- Available view types -->
+        <field name="help" type="html">             <!-- Empty state message -->
+            <p class="o_view_nocontent_smiling_face">
+                Create your first PCF
+            </p>
+        </field>
+    </record>
+
+
+
+    <template id="pcf_list" name="PCF List">
+        <div class="container">
+            <h1>Process Classification Frameworks</h1>
+            <div class="row">
+                <!-- Loop through PCF records -->
+                <t t-foreach="pcfs" t-as="pcf">     <!-- Template loop -->
+                    <div class="col-md-4">
+                        <div class="card">
+                            <div class="card-body">
+                                <!-- Display PCF data -->
+                                <h5 class="card-title"><t t-esc="pcf.name"/></h5>
+                                <p class="card-text">
+                                    Version: <t t-esc="pcf.version"/><br/>
+                                    Industry: <t t-esc="pcf.industry"/>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </t>
+            </div>
+        </div>
+    </template>
+</odoo>

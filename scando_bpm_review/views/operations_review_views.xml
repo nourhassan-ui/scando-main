@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Tree View -->
+    <record id="view_operations_review_tree" model="ir.ui.view">
+        <field name="name">bpm.operations_review.tree</field>
+        <field name="model">bpm.operations_review</field>
+        <field name="arch" type="xml">
+            <tree>
+                <field name="name"/>
+                <field name="scheduled_date"/>
+                <field name="review_date"/>
+                <field name="responsible_id"/>
+                <field name="business_line_id"/>
+                <field name="review_type_id"/>
+                <field name="status" widget="badge" 
+                       decoration-info="status == 'draft'"
+                       decoration-warning="status == 'scheduled'"
+                       decoration-danger="status == 'in_progress'"
+                       decoration-success="status == 'completed'"/>
+            </tree>
+        </field>
+    </record>
+
+    <!-- Form View -->
+    <record id="view_operations_review_form" model="ir.ui.view">
+        <field name="name">bpm.operations_review.form</field>
+        <field name="model">bpm.operations_review</field>
+        <field name="arch" type="xml">
+            <form>
+                <header>
+                    <button name="action_schedule" string="Schedule" type="object" 
+                            invisible="status != 'draft'" class="oe_highlight"/>
+                    <button name="action_start_review" string="Start Review" type="object"
+                            invisible="status != 'scheduled'" class="oe_highlight"/>
+                    <button name="action_complete_review" string="Complete Review" type="object"
+                            invisible="status != 'in_progress'" class="oe_highlight"/>
+                    <button name="action_reset_draft" string="Reset to Draft" type="object"
+                            invisible="status not in ('scheduled', 'in_progress')"/>
+                    <field name="status" widget="statusbar" statusbar_visible="draft,scheduled,in_progress,completed"/>
+                </header>
+                <sheet>
+                    <div class="oe_title">
+                        <h1>
+                            <field name="name" placeholder="Review Name" readonly="status != 'draft'"/>
+                        </h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="scheduled_date" readonly="status != 'draft'"/>
+                            <field name="review_date" readonly="status != 'draft'"/>
+                            <field name="review_type_id" readonly="status != 'draft'"/>
+                        </group>
+                        <group>
+                            <field name="responsible_id" readonly="status != 'draft'"/>
+                            <field name="business_line_id" readonly="status != 'draft'"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Review Lines">
+                            <field name="review_lines" readonly="status != 'draft'">
+                                <tree editable="bottom">
+                                    <field name="operation_id"/>
+                                    <field name="digital_tool_ids" widget="many2many_tags"/>
+                                    <field name="total_score"/>
+                                    <field name="status" widget="badge" 
+                                           decoration-info="status == 'pending'"
+                                           decoration-warning="status == 'in_progress'"
+                                           decoration-success="status == 'completed'"/>
+                                    <button name="action_view_operation" 
+                                            string="View"
+                                            type="object"
+                                            class="btn-link"
+                                            invisible="parent.status != 'in_progress'"/>
+                                </tree>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <!-- Action -->
+    <record id="action_operations_review" model="ir.actions.act_window">
+        <field name="name">Operations Reviews</field>
+        <field name="res_model">bpm.operations_review</field>
+        <field name="view_mode">list,form</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                Create your first operations review
+            </p>
+        </field>
+    </record>
+
+</odoo>

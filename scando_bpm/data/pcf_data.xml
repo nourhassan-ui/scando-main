@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Description: PCF (Process Classification Framework) master data -->
+<!-- Version: 1.0 -->
+<!-- Last Updated: 2024-03-07 -->
+<odoo>
+	<data noupdate="1">
+		<!-- Create Partners for PCF Issuers -->
+		<record id="partner_apqc" model="res.partner">
+			<field name="name">APQC Organization</field>
+			<field name="email">contact@apqc.org</field>
+			<field name="website">https://www.apqc.org</field>
+		</record>
+		<!-- Existing APQC PCF record - now linked to APQC partner -->
+		<record id="demo_pcf_1" model="pcf">
+			<field name="name">APQC PCF V7.3 Cross Industry</field>
+			<field name="version">7.3.0</field>
+			<field name="industry">Cross Industry</field>
+			<field name="issuer_id" ref="partner_apqc"/>
+		</record>
+	</data>
+</odoo>

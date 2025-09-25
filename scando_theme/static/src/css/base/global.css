@@ -1,0 +1,59 @@
+/* ===== GLOBAL STYLES ===== */
+
+/* Global overflow prevention */
+body {
+    overflow-x: hidden;
+}
+
+html, body {
+    max-width: 100%;
+}
+
+/* Main Container - Only apply to our specific wrappers, not Odoo's container system */
+.ve-hero-wrapper .container,
+.ve-pathways-wrapper .container,
+.ve-services-wrapper .container,
+.ve-why-us-wrapper .container,
+.ve-mission-vision-wrapper .container,
+.ve-process-wrapper .container,
+.ve-clients-wrapper .container {
+    position: relative;
+    z-index: var(--ve-z-content);
+    overflow-x: hidden;
+}
+
+/* Common layout classes */
+.min-vh-80 {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+}
+
+/* Common button styles base */
+.ve-btn-base {
+    display: inline-flex;
+    align-items: center;
+    padding: 1.2rem 2.5rem;
+    border-radius: var(--ve-border-radius-xl);
+    font-weight: var(--ve-font-weight-semibold);
+    font-size: var(--ve-font-size-base);
+    transition: all var(--ve-transition-fast);
+    text-decoration: none;
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    border: none;
+}
+
+/* Common section badge styles */
+.ve-section-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--ve-spacing-xs);
+    padding: 0.75rem 1.5rem;
+    border-radius: 25px;
+    margin-bottom: 1.5rem;
+    backdrop-filter: blur(10px);
+    font-weight: var(--ve-font-weight-semibold);
+    font-size: var(--ve-font-size-sm);
+}

@@ -1,0 +1,58 @@
+/* ===== LEGACY COMPATIBILITY CLASSES ===== */
+/* These classes are kept for backward compatibility with existing content */
+
+/* Legacy utility classes for other blocks */
+.valor-shadow {
+    box-shadow: var(--ve-shadow-sm);
+}
+
+.valor-gradient-primary {
+    background: linear-gradient(135deg, var(--ve-primary-purple) 0%, var(--ve-secondary-purple) 100%);
+}
+
+.valor-gradient-secondary {
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+}
+
+.valor-rounded {
+    border-radius: var(--ve-border-radius-xl);
+}
+
+.valor-hover-lift {
+    transition: transform var(--ve-transition-fast), box-shadow var(--ve-transition-fast);
+}
+
+.valor-hover-lift:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--ve-shadow-md);
+}
+
+/* Legacy badge classes */
+.ve-badge-icon {
+    font-size: 1rem;
+}
+
+.ve-badge-text {
+    font-weight: var(--ve-font-weight-semibold);
+    color: var(--ve-primary-purple);
+    font-size: var(--ve-font-size-sm);
+}
+
+/* Website Builder Compatibility Fixes */
+.ve-pathways-wrapper[contenteditable="true"] .ve-tab-btn {
+    pointer-events: none;
+}
+
+.ve-pathways-wrapper:not([contenteditable="true"]) .ve-tab-btn {
+    pointer-events: auto;
+}
+
+/* Ensure proper loading in edit mode */
+.o_editable .ve-pathways-wrapper {
+    min-height: 400px;
+}
+
+/* Fix for snippet options selector conflicts */
+.ve-pathways-wrapper .o_snippet_option_invisible {
+    display: none !important;
+}

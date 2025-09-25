@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- List View for Business Line Operations -->
+    <record id="view_business_line_operations_list" model="ir.ui.view">
+        <field name="name">bpm.business.line.operations.list</field>
+        <field name="model">bpm.business.line.operations</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="display_name"/>
+                <field name="business_line_id"/>
+                <field name="operation_id" string="Activity"/>
+                <field name="process_id"/>
+                <field name="process_group"/>
+                <field name="process_category"/>
+                <field name="pcf_version"/>
+            </list>
+        </field>
+    </record>
+
+    <!-- Form View for Business Line Operations -->
+    <record id="view_business_line_operations_form" model="ir.ui.view">
+        <field name="name">bpm.business.line.operations.form</field>
+        <field name="model">bpm.business.line.operations</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <div class="oe_title">
+                        <h1>
+                            <field name="display_name"/>
+                        </h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="business_line_id"/>
+                            <field name="operation_id" string="Activity"/>
+                            <field name="process_id"/>
+                        </group>
+                        <group>
+                            <field name="process_group"/>
+                            <field name="process_category"/>
+                            <field name="pcf_version"/>
+                        </group>
+                    </group>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <!-- Action for Business Line Operations -->
+    <record id="action_business_line_operations" model="ir.actions.act_window">
+        <field name="name">Activities</field>
+        <field name="res_model">bpm.business.line.operations</field>
+        <field name="view_mode">list,form</field>
+        <field name="view_id" ref="view_business_line_operations_list"/>  <!-- Link to the list view -->
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                Create your first Business Line Activity
+            </p>
+        </field>
+    </record>
+
+
+
+    <!-- Search View for Business Line Operations -->
+    <record id="view_business_line_operations_search" model="ir.ui.view">
+        <field name="name">bpm.business.line.operations.search</field>
+        <field name="model">bpm.business.line.operations</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="display_name"/>
+                <field name="business_line_id"/>
+                <field name="operation_id" string="Activity"/>
+                <field name="process_id"/>
+                <field name="process_group"/>
+                <field name="process_category"/>
+                <field name="pcf_version"/>
+                <group expand="0" string="Group By">
+                    <filter string="Business Line" name="group_by_business_line" context="{'group_by': 'business_line_id'}"/>
+                    <filter string="Process" name="group_by_process" context="{'group_by': 'process_id'}"/>
+                    <filter string="Activity" name="group_by_activity" context="{'group_by': 'operation_id'}"/>
+                    <filter string="Process Group" name="group_by_process_group" context="{'group_by': 'process_group'}"/>
+                    <filter string="Process Category" name="group_by_process_category" context="{'group_by': 'process_category'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+</odoo>

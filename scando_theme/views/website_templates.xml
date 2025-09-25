@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- 
+    Valor Theme - Website Templates Index
+    
+    This file serves as the main index for all Valor theme website templates.
+    Individual template sections are organized in separate files for better maintainability:
+    
+    - valor_hero_section.xml: Educational hero section with animations
+    - valor_pathways_section.xml: Professional tabbed pathways navigation
+    - valor_premium_courses.xml: Premium courses showcase section
+    
+    All templates are automatically loaded by Odoo when the module is installed.
+    -->
+    
+    <!-- Base template configurations and shared components can be added here if needed -->
+    
+</odoo>

@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Valor Why Us Section - Professional Benefits Showcase -->
+   <section className="py-16 px-4 sm:px-6 lg:px-8">
+        <div className="max-w-7xl mx-auto">
+          <div className="text-center mb-16">
+            <h2 className="text-3xl md:text-4xl font-serif font-bold text-foreground mb-4">Your Journey with Scando</h2>
+            <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+              A step-by-step process designed to deliver exceptional results
+            </p>
+          </div>
+
+          {/* Timeline Navigation */}
+          <div className="flex flex-wrap justify-center gap-4 mb-12">
+            {journeySteps.map((step, index) => (
+              <button
+                key={step.id}
+                onClick={() => setActiveStep(index)}
+                className={`px-4 py-2 rounded-full text-sm font-medium transition-all duration-300 ${
+                  activeStep === index
+                    ? "bg-primary text-primary-foreground shadow-lg scale-105"
+                    : "bg-muted text-muted-foreground hover:bg-muted/80"
+                }`}
+              >
+                Step {step.id}
+              </button>
+            ))}
+          </div>
+
+          {/* Active Step Display */}
+          <div className="grid lg:grid-cols-2 gap-12 items-center">
+            {/* Step Details */}
+            <div
+              className={`transition-all duration-500 ${isVisible ? "opacity-100 translate-x-0" : "opacity-0 -translate-x-8"}`}
+            >
+              <div className="flex items-center gap-4 mb-6">
+                <div
+                  className={`w-16 h-16 rounded-2xl bg-gradient-to-br ${journeySteps[activeStep].color} flex items-center justify-center shadow-lg`}
+                >
+                  <ActiveIcon className="w-8 h-8 text-white" />
+                </div>
+                <div>
+                  <Badge variant="secondary" className="mb-2">
+                    Step {journeySteps[activeStep].id}
+                  </Badge>
+                  <h3 className="text-2xl font-serif font-bold text-foreground">{journeySteps[activeStep].title}</h3>
+                  <p className="text-accent font-medium">{journeySteps[activeStep].subtitle}</p>
+                </div>
+              </div>
+
+              <p className="text-lg text-muted-foreground mb-6 leading-relaxed">
+                {journeySteps[activeStep].description}
+              </p>
+
+              <div className="flex items-center gap-6 mb-6">
+                <div className="flex items-center gap-2">
+                  <Clock className="w-5 h-5 text-accent" />
+                  <span className="text-sm font-medium text-foreground">{journeySteps[activeStep].duration}</span>
+                </div>
+                <div className="flex items-center gap-2">
+                  <Target className="w-5 h-5 text-accent" />
+                  <span className="text-sm font-medium text-foreground">
+                    {journeySteps[activeStep].deliverables.length} Deliverables
+                  </span>
+                </div>
+              </div>
+
+              <div className="space-y-3">
+                <h4 className="font-semibold text-foreground flex items-center gap-2">
+                  <Zap className="w-4 h-4 text-accent" />
+                  Key Deliverables
+                </h4>
+                <div className="grid gap-2">
+                  {journeySteps[activeStep].deliverables.map((deliverable, index) => (
+                    <div key={index} className="flex items-center gap-3 p-3 bg-muted/50 rounded-lg">
+                      <CheckCircle className="w-4 h-4 text-green-500 flex-shrink-0" />
+                      <span className="text-sm text-foreground">{deliverable}</span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </div>
+
+            {/* Visual Timeline */}
+            <div className="relative">
+              <div className="space-y-6">
+                {journeySteps.map((step, index) => {
+                  const StepIcon = step.icon
+                  return (
+                    <div
+                      key={step.id}
+                      className={`relative flex items-center gap-4 p-4 rounded-xl transition-all duration-500 ${
+                        index === activeStep
+                          ? "bg-card border-2 border-primary shadow-lg scale-105"
+                          : index < activeStep
+                            ? "bg-muted/30 opacity-60"
+                            : "bg-muted/20 opacity-40"
+                      }`}
+                    >
+                      <div
+                        className={`w-12 h-12 rounded-xl flex items-center justify-center transition-all duration-300 ${
+                          index === activeStep
+                            ? `bg-gradient-to-br ${step.color} shadow-lg`
+                            : index < activeStep
+                              ? "bg-green-500"
+                              : "bg-muted"
+                        }`}
+                      >
+                        {index < activeStep ? (
+                          <CheckCircle className="w-6 h-6 text-white" />
+                        ) : (
+                          <StepIcon
+                            className={`w-6 h-6 ${index === activeStep ? "text-white" : "text-muted-foreground"}`}
+                          />
+                        )}
+                      </div>
+                      <div className="flex-1">
+                        <h4
+                          className={`font-semibold ${index === activeStep ? "text-foreground" : "text-muted-foreground"}`}
+                        >
+                          {step.title}
+                        </h4>
+                        <p
+                          className={`text-sm ${index === activeStep ? "text-muted-foreground" : "text-muted-foreground/60"}`}
+                        >
+                          {step.subtitle}
+                        </p>
+                      </div>
+                      {index === activeStep && <ArrowRight className="w-5 h-5 text-primary animate-pulse" />}
+                    </div>
+                  )
+                })}
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+</odoo>

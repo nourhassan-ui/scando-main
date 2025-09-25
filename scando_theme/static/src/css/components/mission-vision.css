@@ -1,0 +1,703 @@
+/* ===== MISSION & VISION SECTION - PROFESSIONAL PURPOSE SHOWCASE ===== */
+
+.ve-mission-vision-wrapper {
+    position: relative;
+    padding: 5rem 0;
+    background: linear-gradient(135deg, var(--ve-off-white) 0%, #ffffff 50%, var(--ve-light-purple) 100%);
+    overflow: hidden;
+    color: var(--ve-dark-blue);
+}
+
+/* Background Elements */
+.ve-mission-vision-bg-elements {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: var(--ve-z-background);
+}
+
+/* Section Header */
+.ve-mission-vision-header {
+    text-align: center;
+    margin-bottom: 4rem;
+    animation: missionVisionHeaderSlideIn 0.8s ease-out;
+}
+
+.ve-mission-vision-header .ve-section-badge {
+    background: linear-gradient(135deg, rgba(139, 92, 246, 0.1), rgba(192, 132, 252, 0.1));
+    border: 1px solid rgba(139, 92, 246, 0.2);
+    color: var(--ve-primary-purple);
+}
+
+.ve-mission-vision-title {
+    font-size: clamp(2.5rem, 6vw, 4rem);
+    font-weight: var(--ve-font-weight-extrabold);
+    color: var(--ve-dark-blue);
+    margin-bottom: 1.5rem;
+    background: linear-gradient(135deg, var(--ve-dark-blue) 0%, var(--ve-primary-purple) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.ve-mission-vision-subtitle {
+    font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+    color: var(--ve-light-gray);
+    line-height: var(--ve-line-height-relaxed);
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* Mission & Vision Cards Container */
+.ve-cards-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2.5rem;
+    margin-bottom: 4rem;
+    animation: missionVisionCardsSlideIn 0.8s ease-out 0.3s both;
+}
+
+/* Mission Card */
+.ve-mission-card {
+    position: relative;
+    background: linear-gradient(135deg, #ddd6fe 0%, #e9d5ff 50%, var(--ve-very-light-purple) 100%);
+    border-radius: var(--ve-border-radius-3xl);
+    padding: 3rem;
+    min-height: 300px;
+    overflow: hidden;
+    transition: all var(--ve-transition-smooth);
+    border: 1px solid rgba(139, 92, 246, 0.2);
+}
+
+.ve-mission-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--ve-shadow-xl);
+}
+
+/* Vision Card */
+.ve-vision-card {
+    position: relative;
+    background: linear-gradient(135deg, var(--ve-dark-blue) 0%, var(--ve-slate-blue) 50%, var(--ve-dark-blue) 100%);
+    color: white;
+    border-radius: var(--ve-border-radius-3xl);
+    padding: 3rem;
+    min-height: 300px;
+    overflow: hidden;
+    transition: all var(--ve-transition-smooth);
+    border: 1px solid rgba(139, 92, 246, 0.3);
+}
+
+.ve-vision-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--ve-shadow-2xl);
+}
+
+/* Decorative Elements */
+.ve-card-decorative-element {
+    position: absolute;
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    opacity: 0.3;
+    transition: all 0.4s ease;
+}
+
+.ve-mission-decoration {
+    background: linear-gradient(135deg, var(--ve-primary-purple), var(--ve-secondary-purple));
+    top: -30px;
+    right: -30px;
+}
+
+.ve-vision-decoration {
+    background: linear-gradient(135deg, var(--ve-secondary-purple), var(--ve-primary-purple));
+    bottom: -30px;
+    left: -30px;
+}
+
+.ve-mission-card:hover .ve-mission-decoration,
+.ve-vision-card:hover .ve-vision-decoration {
+    transform: scale(1.2) rotate(15deg);
+    opacity: 0.4;
+}
+
+/* Card Content */
+.ve-card-content {
+    position: relative;
+    z-index: var(--ve-z-content);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.ve-card-header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.ve-card-icon {
+    font-size: 2rem;
+    filter: drop-shadow(0 2px 4px rgba(0,0,0,0.1));
+}
+
+.ve-card-title {
+    font-size: 2rem;
+    font-weight: var(--ve-font-weight-bold);
+    margin: 0;
+    line-height: var(--ve-line-height-tight);
+}
+
+.ve-mission-card .ve-card-title {
+    color: var(--ve-tertiary-purple);
+}
+
+.ve-vision-card .ve-card-title {
+    color: var(--ve-secondary-purple);
+}
+
+.ve-card-description {
+    font-size: var(--ve-font-size-lg);
+    line-height: var(--ve-line-height-relaxed);
+    margin-bottom: 2rem;
+    flex-grow: 1;
+}
+
+.ve-mission-card .ve-card-description {
+    color: #5b21b6;
+}
+
+.ve-vision-card .ve-card-description {
+    color: var(--ve-lightest-gray);
+}
+
+/* Highlights */
+.ve-mission-highlights,
+.ve-vision-highlights {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.ve-highlight-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    border-radius: var(--ve-border-radius-round);
+    font-size: 0.9rem;
+    font-weight: var(--ve-font-weight-medium);
+    transition: all var(--ve-transition-fast);
+}
+
+.ve-mission-card .ve-highlight-item {
+    background: rgba(139, 92, 246, 0.2);
+    color: #6d28d9;
+    border: 1px solid rgba(139, 92, 246, 0.3);
+}
+
+.ve-vision-card .ve-highlight-item {
+    background: rgba(192, 132, 252, 0.2);
+    color: #e2e8f0;
+    border: 1px solid rgba(192, 132, 252, 0.3);
+}
+
+.ve-highlight-icon {
+    font-size: var(--ve-font-size-xs);
+}
+
+/* Core Values Section */
+.ve-core-values {
+    margin-bottom: 4rem;
+    animation: missionVisionValuesSlideIn 0.8s ease-out 0.6s both;
+}
+
+.ve-values-title {
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: var(--ve-font-weight-bold);
+    color: var(--ve-dark-blue);
+    margin-bottom: 3rem;
+    background: linear-gradient(135deg, var(--ve-dark-blue) 0%, var(--ve-primary-purple) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.ve-values-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.ve-value-item {
+    text-align: center;
+    padding: 2rem;
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(20px);
+    border-radius: var(--ve-border-radius-2xl);
+    border: 1px solid rgba(139, 92, 246, 0.1);
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.ve-value-item::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(139, 92, 246, 0.02), rgba(192, 132, 252, 0.02));
+    transition: all 0.4s ease;
+    z-index: var(--ve-z-background);
+}
+
+.ve-value-item:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--ve-shadow-xl);
+    border-color: rgba(139, 92, 246, 0.2);
+}
+
+.ve-value-item:hover::before {
+    background: linear-gradient(135deg, rgba(139, 92, 246, 0.05), rgba(192, 132, 252, 0.05));
+}
+
+.ve-value-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    display: block;
+}
+
+.ve-value-name {
+    font-size: 1.3rem;
+    font-weight: var(--ve-font-weight-bold);
+    color: var(--ve-primary-purple);
+    margin-bottom: 1rem;
+}
+
+.ve-value-description {
+    font-size: 0.95rem;
+    color: var(--ve-light-gray);
+    line-height: var(--ve-line-height-relaxed);
+    margin: 0;
+}
+
+/* Impact Section */
+.ve-impact-section {
+    margin-bottom: 4rem;
+    padding: 3rem;
+    background: linear-gradient(135deg, rgba(139, 92, 246, 0.05), rgba(192, 132, 252, 0.05));
+    border-radius: var(--ve-border-radius-3xl);
+    border: 1px solid rgba(139, 92, 246, 0.1);
+    backdrop-filter: blur(10px);
+    animation: missionVisionImpactSlideIn 0.8s ease-out 0.9s both;
+}
+
+.ve-impact-title {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: var(--ve-font-weight-bold);
+    color: var(--ve-dark-blue);
+    margin-bottom: 2rem;
+}
+
+.ve-impact-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+}
+
+.ve-impact-stat {
+    text-align: center;
+    padding: 1.5rem;
+    background: rgba(255, 255, 255, 0.6);
+    border-radius: var(--ve-border-radius-xl);
+    transition: all var(--ve-transition-fast);
+}
+
+.ve-impact-stat:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--ve-shadow-sm);
+}
+
+.ve-impact-number {
+    font-size: 2.5rem;
+    font-weight: var(--ve-font-weight-extrabold);
+    color: var(--ve-primary-purple);
+    line-height: 1;
+    margin-bottom: 0.5rem;
+}
+
+.ve-impact-label {
+    font-size: 0.9rem;
+    color: var(--ve-light-gray);
+    font-weight: var(--ve-font-weight-medium);
+    line-height: var(--ve-line-height-normal);
+}
+
+/* Call to Action */
+.ve-mission-vision-cta {
+    text-align: center;
+    padding: 3rem 2rem;
+    background: linear-gradient(135deg, rgba(139, 92, 246, 0.08), rgba(192, 132, 252, 0.08));
+    border-radius: var(--ve-border-radius-3xl);
+    border: 1px solid rgba(139, 92, 246, 0.1);
+    backdrop-filter: blur(10px);
+    animation: missionVisionCtaSlideIn 0.8s ease-out 1.2s both;
+}
+
+.ve-mission-vision-cta .ve-cta-title {
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    font-weight: var(--ve-font-weight-bold);
+    color: var(--ve-dark-blue);
+    margin-bottom: 1rem;
+}
+
+.ve-mission-vision-cta .ve-cta-description {
+    font-size: var(--ve-font-size-lg);
+    color: var(--ve-light-gray);
+    line-height: var(--ve-line-height-relaxed);
+    margin-bottom: 2rem;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* ===== MOBILE RESPONSIVENESS ===== */
+
+/* Large Tablets */
+@media (max-width: 1200px) {
+    .ve-mission-vision-wrapper {
+        padding: 4rem 0;
+    }
+    
+    .ve-mission-vision-header {
+        margin-bottom: 3rem;
+    }
+    
+    .ve-cards-container {
+        gap: 2rem;
+        margin-bottom: 3rem;
+    }
+    
+    .ve-mission-card,
+    .ve-vision-card {
+        padding: 2.5rem;
+        min-height: 280px;
+    }
+    
+    .ve-values-grid {
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 1.5rem;
+    }
+    
+    .ve-impact-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+    }
+}
+
+/* Tablets */
+@media (max-width: 992px) {
+    .ve-mission-vision-wrapper {
+        padding: 3rem 0;
+    }
+    
+    .ve-mission-vision-header {
+        margin-bottom: 2.5rem;
+    }
+    
+    .ve-cards-container {
+        gap: 1.5rem;
+        margin-bottom: 2.5rem;
+    }
+    
+    .ve-mission-card,
+    .ve-vision-card {
+        padding: 2rem;
+        min-height: 250px;
+    }
+    
+    .ve-card-title {
+        font-size: 1.75rem;
+    }
+    
+    .ve-card-description {
+        font-size: var(--ve-font-size-base);
+    }
+    
+    .ve-core-values {
+        margin-bottom: 3rem;
+    }
+    
+    .ve-values-title {
+        font-size: 2rem;
+        margin-bottom: 2rem;
+    }
+    
+    .ve-values-grid {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    }
+    
+    .ve-value-item {
+        padding: 1.5rem;
+    }
+    
+    .ve-impact-section {
+        padding: 2rem;
+        margin-bottom: 3rem;
+    }
+    
+    .ve-impact-title {
+        font-size: 1.75rem;
+    }
+}
+
+/* Mobile Landscape and Portrait */
+@media (max-width: 768px) {
+    .ve-mission-vision-wrapper {
+        padding: 2rem 0;
+    }
+    
+    .ve-mission-vision-header {
+        margin-bottom: 2rem;
+    }
+    
+    /* Stack cards vertically on mobile */
+    .ve-cards-container {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        margin-bottom: 2rem;
+    }
+    
+    .ve-mission-card,
+    .ve-vision-card {
+        padding: 1.5rem;
+        min-height: auto;
+    }
+    
+    .ve-card-header {
+        gap: 0.75rem;
+        margin-bottom: 1rem;
+    }
+    
+    .ve-card-icon {
+        font-size: 1.5rem;
+    }
+    
+    .ve-card-title {
+        font-size: 1.5rem;
+    }
+    
+    .ve-card-description {
+        font-size: var(--ve-font-size-sm);
+        margin-bottom: 1.5rem;
+    }
+    
+    /* Improve highlights layout on mobile */
+    .ve-mission-highlights,
+    .ve-vision-highlights {
+        gap: 0.5rem;
+    }
+    
+    .ve-highlight-item {
+        padding: 0.4rem 0.8rem;
+        font-size: 0.8rem;
+    }
+    
+    /* Decorative elements - reduce size on mobile */
+    .ve-card-decorative-element {
+        width: 80px;
+        height: 80px;
+    }
+    
+    .ve-mission-decoration {
+        top: -20px;
+        right: -20px;
+    }
+    
+    .ve-vision-decoration {
+        bottom: -20px;
+        left: -20px;
+    }
+    
+    .ve-core-values {
+        margin-bottom: 2rem;
+    }
+    
+    .ve-values-title {
+        font-size: 1.75rem;
+        margin-bottom: 1.5rem;
+    }
+    
+    .ve-values-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    
+    .ve-value-item {
+        padding: 1.25rem;
+    }
+    
+    .ve-value-icon {
+        font-size: 2.5rem;
+    }
+    
+    .ve-value-name {
+        font-size: 1.1rem;
+    }
+    
+    .ve-value-description {
+        font-size: 0.9rem;
+    }
+    
+    .ve-impact-section {
+        padding: 1.5rem;
+        margin-bottom: 2rem;
+    }
+    
+    .ve-impact-title {
+        font-size: 1.5rem;
+        margin-bottom: 1.5rem;
+    }
+    
+    .ve-impact-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    
+    .ve-impact-stat {
+        padding: 1rem;
+    }
+    
+    .ve-impact-number {
+        font-size: 2rem;
+    }
+    
+    .ve-impact-label {
+        font-size: 0.85rem;
+    }
+    
+    .ve-mission-vision-cta {
+        padding: 2rem 1rem;
+    }
+}
+
+/* Small Mobile */
+@media (max-width: 576px) {
+    .ve-mission-vision-wrapper {
+        padding: 1.5rem 0;
+    }
+    
+    .ve-mission-vision-header {
+        margin-bottom: 1.5rem;
+    }
+    
+    .ve-cards-container {
+        gap: 1rem;
+        margin-bottom: 1.5rem;
+    }
+    
+    .ve-mission-card,
+    .ve-vision-card {
+        padding: 1rem;
+    }
+    
+    .ve-card-title {
+        font-size: 1.25rem;
+    }
+    
+    .ve-card-description {
+        font-size: 0.9rem;
+        margin-bottom: 1rem;
+    }
+    
+    .ve-highlight-item {
+        padding: 0.3rem 0.6rem;
+        font-size: 0.75rem;
+    }
+    
+    /* Hide decorative elements on small mobile for cleaner look */
+    .ve-card-decorative-element {
+        display: none;
+    }
+    
+    .ve-values-title {
+        font-size: 1.5rem;
+        margin-bottom: 1rem;
+    }
+    
+    .ve-value-item {
+        padding: 1rem;
+    }
+    
+    .ve-value-icon {
+        font-size: 2rem;
+    }
+    
+    .ve-value-name {
+        font-size: 1rem;
+    }
+    
+    .ve-value-description {
+        font-size: 0.85rem;
+    }
+    
+    .ve-impact-section {
+        padding: 1rem;
+    }
+    
+    .ve-impact-title {
+        font-size: 1.25rem;
+    }
+    
+    .ve-impact-number {
+        font-size: 1.75rem;
+    }
+    
+    .ve-impact-label {
+        font-size: 0.8rem;
+    }
+    
+    .ve-mission-vision-cta {
+        padding: 1.5rem 0.75rem;
+    }
+}
+
+/* Extra Small Mobile */
+@media (max-width: 400px) {
+    .ve-mission-card,
+    .ve-vision-card {
+        padding: 0.75rem;
+    }
+    
+    .ve-card-title {
+        font-size: 1.1rem;
+    }
+    
+    .ve-card-description {
+        font-size: 0.85rem;
+    }
+    
+    .ve-highlight-item {
+        padding: 0.25rem 0.5rem;
+        font-size: 0.7rem;
+    }
+    
+    .ve-value-item {
+        padding: 0.75rem;
+    }
+    
+    .ve-impact-section {
+        padding: 0.75rem;
+    }
+    
+    .ve-mission-vision-cta {
+        padding: 1rem 0.5rem;
+    }
+}

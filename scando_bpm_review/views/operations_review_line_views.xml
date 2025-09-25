@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Review Lines Tree View -->
+    <record id="view_operations_review_line_tree" model="ir.ui.view">
+        <field name="name">bpm.operations_review.line.tree</field>
+        <field name="model">bpm.operations_review.line</field>
+        <field name="arch" type="xml">
+            <tree>
+                <field name="operation_id"/>
+                <field name="review_id"/>
+                <field name="review_type_id"/>
+                <field name="digital_tool_ids" widget="many2many_tags"/>
+                <field name="total_score" widget="percent"/>
+                <field name="status" widget="badge" 
+                       decoration-info="status == 'pending'"
+                       decoration-warning="status == 'in_progress'"
+                       decoration-success="status == 'completed'"/>
+            </tree>
+        </field>
+    </record>
+
+    <!-- Review Lines Form View -->
+    <record id="view_operations_review_line_form" model="ir.ui.view">
+        <field name="name">bpm.operations_review.line.form</field>
+        <field name="model">bpm.operations_review.line</field>
+        <field name="arch" type="xml">
+            <form>
+                <header>
+                    <button name="action_start_review" type="object" string="Start"
+                            class="btn-primary" invisible="status != 'pending'" />
+                    <button name="action_mark_as_done" type="object" string="Mark as Done"
+                            class="btn-primary" invisible="status != 'in_progress'"/>
+                    <button name="action_generate_context_notes" type="object" string="Give Context"
+                            class="btn-secondary" invisible="status != 'in_progress'"/>
+                    <field name="status" widget="statusbar"
+                           statusbar_visible="pending,in_progress,completed"
+                           readonly="1"/>
+                </header>
+                <sheet>
+                    <group>
+                        <field name="operation_id" readonly="status == 'pending' or status == 'completed'"/>
+                        <field name="review_id" readonly="status == 'pending' or status == 'completed'"/>
+                        <field name="review_type_id" readonly="status == 'pending' or status == 'completed'"/>
+                        <field name="digital_tool_ids" widget="many2many_tags" readonly="status == 'completed'"/>
+                        <field name="total_score" widget="percent" readonly="status == 'pending' or status == 'completed'"/>
+                    </group>
+                    <notebook>
+                        <page string="Metrics" name="metrics">
+                            <field name="bpm_operations_review_line_metric_line_ids" widget="one2many_list" readonly="status == 'pending' or status == 'completed'">
+                                <tree editable="bottom">
+                                    <field name="metric_id" domain="[('review_type_id', '=', parent.review_type_id)]"/>
+                                    <field name="score" widget="percent"/>
+                                    <field name="weight" widget="percent"/>
+                                    <field name="overall_score" widget="percent"/>
+                                    <field name="notes"/>
+                                </tree>
+                            </field>
+                        </page>
+                        <page string="Notes" name="notes">
+                            <field name="notes" nolabel="1" readonly="status == 'pending' or status == 'completed'"/>
+                        </page>
+                    </notebook>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <!-- Review Lines Action -->
+    <record id="action_operations_review_line" model="ir.actions.act_window">
+        <field name="name">Review Lines</field>
+        <field name="res_model">bpm.operations_review.line</field>
+        <field name="view_mode">list,form</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                No review lines found
+            </p>
+        </field>
+    </record>
+</odoo>

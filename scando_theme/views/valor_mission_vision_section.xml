@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Valor Mission & Vision Section - Professional Mission and Vision Cards -->
+    <template id="s_valor_mission_vision_section" name="Valor Mission &amp; Vision">
+        <section class="ve-mission-vision-wrapper s_allow_columns" data-snippet="s_valor_mission_vision_section" data-name="Valor Mission &amp; Vision">
+            <!-- Background Elements -->
+            <div class="ve-mission-vision-bg-elements">
+                <div class="ve-gradient-orb ve-orb-1"></div>
+                <div class="ve-gradient-orb ve-orb-2"></div>
+                <div class="ve-floating-element ve-element-1"></div>
+                <div class="ve-floating-element ve-element-2"></div>
+            </div>
+            
+            <div class="container">
+                <!-- Section Header -->
+                <div class="ve-mission-vision-header">
+                    <h2 class="ve-mission-vision-title">Mission &amp; Vision</h2>
+                    <p class="ve-mission-vision-subtitle">
+                        Driving excellence in professional development and organizational transformation across the Middle East and beyond.
+                    </p>
+                </div>
+                
+                <!-- Mission &amp; Vision Cards -->
+                <div class="ve-cards-container">
+                    <!-- Mission Card -->
+                    <div class="ve-mission-card">
+                        <div class="ve-card-decorative-element ve-mission-decoration"></div>
+                        <div class="ve-card-content">
+                            <div class="ve-card-header">
+                                <div class="ve-card-icon">🎯</div>
+                                <h3 class="ve-card-title">Our Mission</h3>
+                            </div>
+                            <p class="ve-card-description">
+                                We empower organizations to optimize their operational efficiency by redefining their approaches to procurement, sales, marketing, and overall business operations through innovative training solutions and expert consulting services.
+                            </p>
+                            <div class="ve-mission-highlights">
+                                <div class="ve-highlight-item">
+                                    <span class="ve-highlight-icon">✨</span>
+                                    <span class="ve-highlight-text">Operational Excellence</span>
+                                </div>
+                                <div class="ve-highlight-item">
+                                    <span class="ve-highlight-icon">🚀</span>
+                                    <span class="ve-highlight-text">Innovation-Driven</span>
+                                </div>
+                                <div class="ve-highlight-item">
+                                    <span class="ve-highlight-icon">🎓</span>
+                                    <span class="ve-highlight-text">Knowledge Transfer</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Vision Card -->
+                    <div class="ve-vision-card">
+                        <div class="ve-card-decorative-element ve-vision-decoration"></div>
+                        <div class="ve-card-content">
+                            <div class="ve-card-header">
+                                <div class="ve-card-icon">🌟</div>
+                                <h3 class="ve-card-title">Our Vision</h3>
+                            </div>
+                            <p class="ve-card-description">
+                                To be the center of excellence for professional development in the Middle East, with international links to prominent institutions, suppliers, and service providers in the same fields, creating a global network of expertise.
+                            </p>
+                            <div class="ve-vision-highlights">
+                                <div class="ve-highlight-item">
+                                    <span class="ve-highlight-icon">🌍</span>
+                                    <span class="ve-highlight-text">Global Network</span>
+                                </div>
+                                <div class="ve-highlight-item">
+                                    <span class="ve-highlight-icon">🏆</span>
+                                    <span class="ve-highlight-text">Regional Leadership</span>
+                                </div>
+                                <div class="ve-highlight-item">
+                                    <span class="ve-highlight-icon">🤝</span>
+                                    <span class="ve-highlight-text">Strategic Partnerships</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </template>
+</odoo>

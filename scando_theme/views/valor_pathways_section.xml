@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Valor Pathways Section - Clean 2-Column Design -->
+    <template id="s_valor_pathways_section" name="Valor Pathways">
+        <section class="ve-pathways-wrapper" data-snippet="s_valor_pathways_section" data-name="Valor Pathways">
+            <!-- Subtle Background Elements -->
+            <div class="ve-pathways-bg-elements">
+                <div class="ve-gradient-orb ve-orb-1"></div>
+                <div class="ve-gradient-orb ve-orb-2"></div>
+            </div>
+            
+            <div class="container">
+                <!-- Section Header -->
+                <div class="ve-pathways-header">
+                    <h2 class="ve-pathways-title">Educational Pathways</h2>
+                    <p class="ve-pathways-subtitle">Whether you're an individual looking to advance your career or an organization seeking to develop your team, we have the right solution for you.</p>
+                </div>
+                
+                <!-- Two Column Layout -->
+                <div class="ve-pathways-grid">
+                    <!-- Individual Pathway Column -->
+                    <div class="ve-pathway-column ve-individual-column">
+                        <div class="ve-column-header">
+                            <h3 class="ve-column-title">For Individuals</h3>
+                            <p class="ve-column-subtitle">Build your expertise and advance your pharmaceutical career</p>
+                        </div>
+                        
+                        <div class="ve-column-content">
+                            <!-- Learn & Grow Group -->
+                            <div class="ve-pathway-group">
+                                <h4 class="ve-group-title">
+                                    <span class="ve-group-icon">🎓</span>
+                                    Learn &amp; Grow
+                                </h4>
+                                <div class="ve-pathway-tags">
+                                    <span class="ve-pathway-tag">Pharmaceutical Courses</span>
+                                    <span class="ve-pathway-tag">GMP Training Programs</span>
+                                    <span class="ve-pathway-tag">Specialized Credentials</span>
+                                    <span class="ve-pathway-tag">Clinical Research Training</span>
+                                    <span class="ve-pathway-tag">Regulatory Affairs</span>
+                                </div>
+                            </div>
+                            
+                            <!-- Certify & Validate Group -->
+                            <div class="ve-pathway-group">
+                                <h4 class="ve-group-title">
+                                    <span class="ve-group-icon">🏆</span>
+                                    Certify &amp; Validate
+                                </h4>
+                                <div class="ve-pathway-tags">
+                                    <span class="ve-pathway-tag">Professional Certifications</span>
+                                    <span class="ve-pathway-tag">Certification Preparation</span>
+                                    <span class="ve-pathway-tag">Career Path Guidance</span>
+                                    <span class="ve-pathway-tag">Industry Recognition</span>
+                                </div>
+                            </div>
+                            
+                            <!-- Connect & Support Group -->
+                            <div class="ve-pathway-group">
+                                <h4 class="ve-group-title">
+                                    <span class="ve-group-icon">🤝</span>
+                                    Connect &amp; Support
+                                </h4>
+                                <div class="ve-pathway-tags">
+                                    <span class="ve-pathway-tag">Professional Community</span>
+                                    <span class="ve-pathway-tag">Career Planning Support</span>
+                                    <span class="ve-pathway-tag">Industry Insights</span>
+                                    <span class="ve-pathway-tag">Networking Opportunities</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Organization Pathway Column -->
+                    <div class="ve-pathway-column ve-organization-column">
+                        <div class="ve-column-header">
+                            <h3 class="ve-column-title">For Organizations</h3>
+                            <p class="ve-column-subtitle">Develop your team and enhance organizational capabilities</p>
+                        </div>
+                        
+                        <div class="ve-column-content">
+                            <!-- Corporate Training Group -->
+                            <div class="ve-pathway-group">
+                                <h4 class="ve-group-title">
+                                    <span class="ve-group-icon">🎯</span>
+                                    Corporate Training
+                                </h4>
+                                <div class="ve-pathway-tags">
+                                    <span class="ve-pathway-tag">Custom Training Programs</span>
+                                    <span class="ve-pathway-tag">Team Development Solutions</span>
+                                    <span class="ve-pathway-tag">Leadership Development</span>
+                                    <span class="ve-pathway-tag">Skills Enhancement</span>
+                                </div>
+                            </div>
+                            
+                            <!-- Compliance & Quality Group -->
+                            <div class="ve-pathway-group">
+                                <h4 class="ve-group-title">
+                                    <span class="ve-group-icon">⚖️</span>
+                                    Compliance &amp; Quality
+                                </h4>
+                                <div class="ve-pathway-tags">
+                                    <span class="ve-pathway-tag">Compliance Training</span>
+                                    <span class="ve-pathway-tag">Quality Management</span>
+                                    <span class="ve-pathway-tag">Regulatory Updates</span>
+                                    <span class="ve-pathway-tag">Industry Standards</span>
+                                </div>
+                            </div>
+                            
+                            <!-- Strategic Partnership Group -->
+                            <div class="ve-pathway-group">
+                                <h4 class="ve-group-title">
+                                    <span class="ve-group-icon">💼</span>
+                                    Strategic Partnership
+                                </h4>
+                                <div class="ve-pathway-tags">
+                                    <span class="ve-pathway-tag">Consultation Services</span>
+                                    <span class="ve-pathway-tag">Partnership Opportunities</span>
+                                    <span class="ve-pathway-tag">Industry Resources</span>
+                                    <span class="ve-pathway-tag">Strategic Planning</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Bottom CTA -->
+                <div class="ve-pathways-bottom-cta">
+                    <div class="ve-bottom-cta-content">
+                        <h3 class="ve-bottom-cta-title">Not Sure Which Path Is Right for You?</h3>
+                        <p class="ve-bottom-cta-description">Let our experts help you find the perfect educational pathway tailored to your goals and needs.</p>
+                        <a href="/general-consultation" class="ve-cta-consultation">
+                            <span>Get Free Consultation</span>
+                            <span class="ve-cta-icon">💬</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </template>
+</odoo>

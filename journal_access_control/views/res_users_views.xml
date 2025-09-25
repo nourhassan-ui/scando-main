@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        
+        <!-- Inherit User Form View to Add Allowed Journals Field -->
+        <record id="view_users_form_journal_access" model="ir.ui.view">
+            <field name="name">res.users.form.journal.access</field>
+            <field name="model">res.users</field>
+            <field name="inherit_id" ref="base.view_users_form"/>
+            <field name="arch" type="xml">
+                <page name="access_rights" position="after">
+                    <page name="journal_access" string="Journal Access">
+                        <group>
+                            <field name="allowed_journal_ids" widget="many2many_tags">
+                                <list>
+                                    <field name="name"/>
+                                    <field name="type"/>
+                                    <field name="company_id" groups="base.group_multi_company"/>
+                                </list>
+                            </field>
+                        </group>
+                        <div class="alert alert-info" role="alert">
+                            <strong>Note:</strong>
+                            <ul>
+                                <li>If no journals are selected, the user will have access to all journals.</li>
+                                <li>If specific journals are selected, the user will be restricted to only those journals.</li>
+                                <li>This affects journal visibility, journal entries, and journal items access.</li>
+                            </ul>
+                        </div>
+                    </page>
+                </page>
+            </field>
+        </record>
+
+    </data>
+</odoo>

@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        
+        <!-- Record Rule: Journal Access Control for Bookkeepers -->
+        <!-- This rule restricts Bookkeepers to only access journals they are allowed to -->
+        <record id="journal_access_rule_bookkeeper" model="ir.rule">
+            <field name="name">Journal Access Control - Bookkeeper</field>
+            <field name="model_id" ref="account.model_account_journal"/>
+            <field name="domain_force">[('id', 'in', user.allowed_journal_ids.ids if user.allowed_journal_ids else [])]</field>
+            <field name="perm_read" eval="True"/>
+            <field name="perm_write" eval="True"/>
+            <field name="perm_create" eval="True"/>
+            <field name="perm_unlink" eval="True"/>
+            <field name="groups" eval="[(4, ref('account.group_account_user'))]"/>
+        </record>
+
+        <!-- Record Rule: Journal Access Control Override for Administrators -->
+        <!-- This rule gives Administrators full access to all journals, overriding the bookkeeper rule -->
+        <record id="journal_access_rule_admin_override" model="ir.rule">
+            <field name="name">Journal Access Control - Admin Override</field>
+            <field name="model_id" ref="account.model_account_journal"/>
+            <field name="domain_force">[(1, '=', 1)]</field>
+            <field name="perm_read" eval="True"/>
+            <field name="perm_write" eval="True"/>
+            <field name="perm_create" eval="True"/>
+            <field name="perm_unlink" eval="True"/>
+            <field name="groups" eval="[(4, ref('account.group_account_manager'))]"/>
+        </record>
+
+        <!-- Record Rule: Journal Entry Access Control for Bookkeepers -->
+        <!-- This rule restricts Bookkeepers to only access journal entries from allowed journals -->
+        <record id="journal_entry_access_rule_bookkeeper" model="ir.rule">
+            <field name="name">Journal Entry Access Control - Bookkeeper</field>
+            <field name="model_id" ref="account.model_account_move"/>
+            <field name="domain_force">[('journal_id', 'in', user.allowed_journal_ids.ids if user.allowed_journal_ids else [])]</field>
+            <field name="perm_read" eval="True"/>
+            <field name="perm_write" eval="True"/>
+            <field name="perm_create" eval="True"/>
+            <field name="perm_unlink" eval="True"/>
+            <field name="groups" eval="[(4, ref('account.group_account_user'))]"/>
+        </record>
+
+        <!-- Record Rule: Journal Entry Access Control Override for Administrators -->
+        <!-- This rule gives Administrators full access to all journal entries, overriding the bookkeeper rule -->
+        <record id="journal_entry_access_rule_admin_override" model="ir.rule">
+            <field name="name">Journal Entry Access Control - Admin Override</field>
+            <field name="model_id" ref="account.model_account_move"/>
+            <field name="domain_force">[(1, '=', 1)]</field>
+            <field name="perm_read" eval="True"/>
+            <field name="perm_write" eval="True"/>
+            <field name="perm_create" eval="True"/>
+            <field name="perm_unlink" eval="True"/>
+            <field name="groups" eval="[(4, ref('account.group_account_manager'))]"/>
+        </record>
+
+        <!-- Record Rule: Journal Item Access Control for Bookkeepers -->
+        <!-- This rule restricts Bookkeepers to only access journal items from allowed journals -->
+        <record id="journal_item_access_rule_bookkeeper" model="ir.rule">
+            <field name="name">Journal Item Access Control - Bookkeeper</field>
+            <field name="model_id" ref="account.model_account_move_line"/>
+            <field name="domain_force">[('journal_id', 'in', user.allowed_journal_ids.ids if user.allowed_journal_ids else [])]</field>
+            <field name="perm_read" eval="True"/>
+            <field name="perm_write" eval="True"/>
+            <field name="perm_create" eval="True"/>
+            <field name="perm_unlink" eval="True"/>
+            <field name="groups" eval="[(4, ref('account.group_account_user'))]"/>
+        </record>
+
+        <!-- Record Rule: Journal Item Access Control Override for Administrators -->
+        <!-- This rule gives Administrators full access to all journal items, overriding the bookkeeper rule -->
+        <record id="journal_item_access_rule_admin_override" model="ir.rule">
+            <field name="name">Journal Item Access Control - Admin Override</field>
+            <field name="model_id" ref="account.model_account_move_line"/>
+            <field name="domain_force">[(1, '=', 1)]</field>
+            <field name="perm_read" eval="True"/>
+            <field name="perm_write" eval="True"/>
+            <field name="perm_create" eval="True"/>
+            <field name="perm_unlink" eval="True"/>
+            <field name="groups" eval="[(4, ref('account.group_account_manager'))]"/>
+        </record>
+        
+    </data>
+</odoo>

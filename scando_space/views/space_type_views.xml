@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Space Type Form View -->
+    <record id="view_space_type_form" model="ir.ui.view">
+        <field name="name">space.type.form</field>
+        <field name="model">space.type</field>
+        <field name="arch" type="xml">
+            <form string="Space Type">
+                <sheet>
+                    <group>
+                        <field name="name"/>
+                    </group>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <!-- Space Type List View -->
+    <record id="view_space_type_list" model="ir.ui.view">
+        <field name="name">space.type.list</field>
+        <field name="model">space.type</field>
+        <field name="arch" type="xml">
+            <list string="Space Types" editable="bottom">
+                <field name="name"/>
+            </list>
+        </field>
+    </record>
+
+    <!-- Space Type Search View -->
+    <record id="view_space_type_search" model="ir.ui.view">
+        <field name="name">space.type.search</field>
+        <field name="model">space.type</field>
+        <field name="arch" type="xml">
+            <search string="Space Types">
+                <field name="name"/>
+                <filter string="Active" name="active" domain="[('active', '=', True)]"/>
+                <filter string="Archived" name="inactive" domain="[('active', '=', False)]"/>
+                <separator/>
+                <filter string="All" name="all" domain="['|', ('active', '=', True), ('active', '=', False)]"/>
+                <separator/>
+                <filter string="In Use" name="in_use" domain="[('space_ids', '!=', False)]"/>
+                <filter string="Not Used" name="not_used" domain="[('space_ids', '=', False)]"/>
+            </search>
+        </field>
+    </record>
+
+    <!-- Space Type Action -->
+    <record id="action_space_type" model="ir.actions.act_window">
+        <field name="name">Space Types</field>
+        <field name="res_model">space.type</field>
+        <field name="view_mode">list,form</field>
+        <field name="domain">[('active', '=', True)]</field>
+        <field name="context">{'search_default_active': 1}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                Create a new space type
+            </p>
+            <p>
+                Define different types of spaces to categorize your spaces effectively.
+            </p>
+        </field>
+    </record>
+
+    <!-- Menu for Space Types -->
+    <menuitem id="menu_space_type"
+              name="Space Types"
+              parent="space_configuration_menu"
+              action="action_space_type"
+              sequence="10"/>
+</odoo>

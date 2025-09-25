@@ -1,0 +1,697 @@
+/* ===== WHY US SECTION - PROFESSIONAL BENEFITS SHOWCASE ===== */
+
+.ve-why-us-wrapper {
+    position: relative;
+    padding: 5rem 0;
+    background: linear-gradient(135deg, var(--ve-dark-blue) 0%, var(--ve-slate-blue) 50%, var(--ve-dark-blue) 100%);
+    overflow: hidden;
+    color: white;
+}
+
+/* Background Elements */
+.ve-why-us-bg-elements {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: var(--ve-z-background);
+}
+
+.ve-why-us-bg-elements .ve-gradient-orb {
+    background: radial-gradient(circle, rgba(139, 92, 246, 0.1) 0%, rgba(139, 92, 246, 0.05) 50%, transparent 100%);
+}
+
+.ve-why-us-bg-elements .ve-floating-element {
+    background: linear-gradient(135deg, var(--ve-primary-purple), var(--ve-secondary-purple));
+    opacity: 0.05;
+}
+
+/* Section Header */
+.ve-why-us-header {
+    text-align: center;
+    margin-bottom: 4rem;
+    animation: whyUsHeaderSlideIn 0.8s ease-out;
+}
+
+.ve-why-us-header .ve-section-badge {
+    background: linear-gradient(135deg, rgba(139, 92, 246, 0.2), rgba(192, 132, 252, 0.2));
+    border: 1px solid rgba(139, 92, 246, 0.3);
+    color: var(--ve-secondary-purple);
+}
+
+.ve-why-us-title {
+    font-size: clamp(2.5rem, 6vw, 4rem);
+    font-weight: var(--ve-font-weight-extrabold);
+    color: white;
+    margin-bottom: 1.5rem;
+    background: linear-gradient(135deg, #ffffff 0%, var(--ve-secondary-purple) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.ve-why-us-subtitle {
+    font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+    color: var(--ve-lightest-gray);
+    line-height: var(--ve-line-height-relaxed);
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* Benefits Grid */
+.ve-benefits-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    margin-bottom: 4rem;
+    animation: whyUsBenefitsSlideIn 0.8s ease-out 0.3s both;
+}
+
+.ve-benefits-column {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+/* Benefit Item */
+.ve-benefit-item {
+    display: flex;
+    gap: 1.5rem;
+    padding: 2rem;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(20px);
+    border-radius: var(--ve-border-radius-2xl);
+    border: 1px solid rgba(139, 92, 246, 0.1);
+    transition: all var(--ve-transition-smooth);
+    position: relative;
+    overflow: hidden;
+}
+
+.ve-benefit-item::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(139, 92, 246, 0.02), rgba(192, 132, 252, 0.02));
+    transition: all 0.4s ease;
+    z-index: var(--ve-z-background);
+}
+
+.ve-benefit-item:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--ve-shadow-2xl);
+    border-color: rgba(139, 92, 246, 0.3);
+}
+
+.ve-benefit-item:hover::before {
+    background: linear-gradient(135deg, rgba(139, 92, 246, 0.08), rgba(192, 132, 252, 0.08));
+}
+
+/* Benefit Icon */
+.ve-benefit-icon-wrapper {
+    position: relative;
+    width: 60px;
+    height: 60px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ve-benefit-icon-bg {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, var(--ve-primary-purple), var(--ve-secondary-purple));
+    border-radius: var(--ve-border-radius-xl);
+    opacity: 0.15;
+    transition: all 0.4s ease;
+    z-index: var(--ve-z-background);
+}
+
+.ve-benefit-item:hover .ve-benefit-icon-bg {
+    opacity: 0.25;
+    transform: scale(1.1) rotate(5deg);
+}
+
+.ve-benefit-icon {
+    font-size: 1.8rem;
+    z-index: var(--ve-z-content);
+    transition: all 0.4s ease;
+    filter: drop-shadow(0 2px 4px rgba(0,0,0,0.2));
+}
+
+.ve-benefit-item:hover .ve-benefit-icon {
+    transform: scale(1.1);
+}
+
+/* Benefit Content */
+.ve-benefit-content {
+    flex-grow: 1;
+}
+
+.ve-benefit-title {
+    font-size: 1.25rem;
+    font-weight: var(--ve-font-weight-bold);
+    color: var(--ve-secondary-purple);
+    margin-bottom: 0.75rem;
+    line-height: var(--ve-line-height-tight);
+}
+
+.ve-benefit-description {
+    font-size: 0.95rem;
+    color: var(--ve-lightest-gray);
+    line-height: var(--ve-line-height-relaxed);
+    margin: 0;
+}
+
+/* Statistics Showcase */
+.ve-stats-showcase {
+    margin-bottom: 4rem;
+    animation: whyUsStatsSlideIn 0.8s ease-out 0.6s both;
+}
+
+.ve-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+    padding: 2.5rem;
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: var(--ve-border-radius-3xl);
+    border: 1px solid rgba(139, 92, 246, 0.1);
+    backdrop-filter: blur(20px);
+}
+
+.ve-stat-item {
+    text-align: center;
+    padding: 1rem;
+    transition: all var(--ve-transition-fast);
+}
+
+.ve-stat-item:hover {
+    transform: translateY(-3px);
+}
+
+.ve-stat-number {
+    font-size: 2.5rem;
+    font-weight: var(--ve-font-weight-extrabold);
+    color: var(--ve-secondary-purple);
+    line-height: 1;
+    margin-bottom: 0.5rem;
+    background: linear-gradient(135deg, var(--ve-secondary-purple), var(--ve-primary-purple));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.ve-stat-label {
+    font-size: var(--ve-font-size-base);
+    font-weight: var(--ve-font-weight-semibold);
+    color: white;
+    margin-bottom: 0.25rem;
+    line-height: var(--ve-line-height-tight);
+}
+
+.ve-stat-sublabel {
+    font-size: var(--ve-font-size-xs);
+    color: var(--ve-lighter-gray);
+    font-weight: var(--ve-font-weight-medium);
+}
+
+/* Testimonial Highlight */
+.ve-testimonial-highlight {
+    margin-bottom: 4rem;
+    animation: whyUsTestimonialSlideIn 0.8s ease-out 0.9s both;
+}
+
+.ve-testimonial-content {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 3rem;
+    background: linear-gradient(135deg, rgba(139, 92, 246, 0.1), rgba(192, 132, 252, 0.05));
+    border-radius: var(--ve-border-radius-3xl);
+    border: 1px solid rgba(139, 92, 246, 0.2);
+    backdrop-filter: blur(20px);
+    text-align: center;
+    position: relative;
+}
+
+.ve-testimonial-content::before {
+    content: '"';
+    position: absolute;
+    top: -10px;
+    left: 30px;
+    font-size: 4rem;
+    color: var(--ve-primary-purple);
+    font-family: serif;
+    line-height: 1;
+    opacity: 0.5;
+}
+
+.ve-testimonial-quote {
+    font-size: 1.2rem;
+    color: #e2e8f0;
+    line-height: var(--ve-line-height-relaxed);
+    margin-bottom: 2rem;
+    font-style: italic;
+}
+
+.ve-testimonial-author {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.ve-author-info {
+    text-align: left;
+}
+
+.ve-author-name {
+    font-size: var(--ve-font-size-base);
+    font-weight: var(--ve-font-weight-bold);
+    color: var(--ve-secondary-purple);
+    margin-bottom: 0.25rem;
+}
+
+.ve-author-title {
+    font-size: 0.85rem;
+    color: var(--ve-lighter-gray);
+    line-height: var(--ve-line-height-tight);
+}
+
+.ve-testimonial-rating {
+    display: flex;
+    gap: 0.25rem;
+}
+
+.ve-star {
+    font-size: 1.2rem;
+    color: var(--ve-accent-yellow);
+}
+
+/* Call to Action */
+.ve-why-us-cta {
+    text-align: center;
+    padding: 3rem 2rem;
+    background: linear-gradient(135deg, rgba(139, 92, 246, 0.08), rgba(192, 132, 252, 0.08));
+    border-radius: var(--ve-border-radius-3xl);
+    border: 1px solid rgba(139, 92, 246, 0.2);
+    backdrop-filter: blur(10px);
+    animation: whyUsCtaSlideIn 0.8s ease-out 1.2s both;
+}
+
+.ve-why-us-cta .ve-cta-title {
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    font-weight: var(--ve-font-weight-bold);
+    color: white;
+    margin-bottom: 1rem;
+}
+
+.ve-why-us-cta .ve-cta-description {
+    font-size: var(--ve-font-size-lg);
+    color: var(--ve-lightest-gray);
+    line-height: var(--ve-line-height-relaxed);
+    margin-bottom: 2rem;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* CTA Buttons */
+.ve-cta-buttons {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.ve-why-us-cta .ve-cta-primary {
+    box-shadow: var(--ve-shadow-2xl);
+}
+
+.ve-why-us-cta .ve-cta-primary:hover {
+    box-shadow: 0 12px 35px rgba(139, 92, 246, 0.4);
+}
+
+.ve-why-us-cta .ve-cta-secondary {
+    color: var(--ve-secondary-purple);
+    border-color: var(--ve-primary-purple);
+}
+
+.ve-why-us-cta .ve-cta-secondary:hover {
+    background: var(--ve-primary-purple);
+    box-shadow: var(--ve-shadow-2xl);
+}
+
+/* ===== MOBILE RESPONSIVENESS ===== */
+
+/* Large Tablets */
+@media (max-width: 1200px) {
+    .ve-why-us-wrapper {
+        padding: 4rem 0;
+    }
+    
+    .ve-why-us-header {
+        margin-bottom: 3rem;
+    }
+    
+    .ve-benefits-grid {
+        gap: 2rem;
+        margin-bottom: 3rem;
+    }
+    
+    .ve-benefit-item {
+        padding: 1.75rem;
+    }
+    
+    .ve-stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+        padding: 2rem;
+    }
+    
+    .ve-testimonial-content {
+        padding: 2.5rem;
+    }
+}
+
+/* Tablets */
+@media (max-width: 992px) {
+    .ve-why-us-wrapper {
+        padding: 3rem 0;
+    }
+    
+    .ve-why-us-header {
+        margin-bottom: 2.5rem;
+    }
+    
+    .ve-benefits-grid {
+        gap: 1.5rem;
+        margin-bottom: 2.5rem;
+    }
+    
+    .ve-benefit-item {
+        padding: 1.5rem;
+        gap: 1rem;
+    }
+    
+    .ve-benefit-icon-wrapper {
+        width: 50px;
+        height: 50px;
+    }
+    
+    .ve-benefit-icon {
+        font-size: 1.5rem;
+    }
+    
+    .ve-benefit-title {
+        font-size: 1.1rem;
+    }
+    
+    .ve-benefit-description {
+        font-size: 0.9rem;
+    }
+    
+    .ve-stats-showcase {
+        margin-bottom: 3rem;
+    }
+    
+    .ve-stats-grid {
+        padding: 1.75rem;
+    }
+    
+    .ve-stat-number {
+        font-size: 2rem;
+    }
+    
+    .ve-testimonial-highlight {
+        margin-bottom: 3rem;
+    }
+    
+    .ve-testimonial-content {
+        padding: 2rem;
+    }
+    
+    .ve-testimonial-quote {
+        font-size: 1.1rem;
+    }
+}
+
+/* Mobile Landscape and Portrait */
+@media (max-width: 768px) {
+    .ve-why-us-wrapper {
+        padding: 2rem 0;
+    }
+    
+    .ve-why-us-header {
+        margin-bottom: 2rem;
+    }
+    
+    /* Stack benefits in single column on mobile */
+    .ve-benefits-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+        margin-bottom: 2rem;
+    }
+    
+    .ve-benefits-column {
+        gap: 1rem;
+    }
+    
+    .ve-benefit-item {
+        padding: 1.25rem;
+        gap: 0.75rem;
+        flex-direction: column; /* Stack icon and content vertically */
+        text-align: center;
+    }
+    
+    .ve-benefit-icon-wrapper {
+        width: 60px;
+        height: 60px;
+        align-self: center;
+    }
+    
+    .ve-benefit-icon {
+        font-size: 1.75rem;
+    }
+    
+    .ve-benefit-content {
+        text-align: center;
+    }
+    
+    .ve-benefit-title {
+        font-size: 1.1rem;
+        margin-bottom: 0.5rem;
+    }
+    
+    .ve-benefit-description {
+        font-size: 0.9rem;
+    }
+    
+    /* Hide background orbs on mobile for performance */
+    .ve-why-us-bg-elements .ve-gradient-orb,
+    .ve-why-us-bg-elements .ve-floating-element {
+        display: none;
+    }
+    
+    .ve-stats-showcase {
+        margin-bottom: 2rem;
+    }
+    
+    .ve-stats-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+        padding: 1.5rem;
+    }
+    
+    .ve-stat-item {
+        padding: 0.75rem;
+    }
+    
+    .ve-stat-number {
+        font-size: 1.75rem;
+    }
+    
+    .ve-stat-label {
+        font-size: 0.9rem;
+    }
+    
+    .ve-stat-sublabel {
+        font-size: 0.8rem;
+    }
+    
+    .ve-testimonial-highlight {
+        margin-bottom: 2rem;
+    }
+    
+    .ve-testimonial-content {
+        padding: 1.5rem;
+    }
+    
+    .ve-testimonial-content::before {
+        top: -5px;
+        left: 20px;
+        font-size: 3rem;
+    }
+    
+    .ve-testimonial-quote {
+        font-size: 1rem;
+        margin-bottom: 1.5rem;
+    }
+    
+    .ve-testimonial-author {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .ve-author-info {
+        text-align: center;
+    }
+    
+    .ve-why-us-cta {
+        padding: 2rem 1rem;
+    }
+    
+    .ve-cta-buttons {
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+    }
+    
+    .ve-cta-buttons .ve-cta-primary,
+    .ve-cta-buttons .ve-cta-secondary {
+        width: 100%;
+        max-width: 280px;
+        justify-content: center;
+    }
+}
+
+/* Small Mobile */
+@media (max-width: 576px) {
+    .ve-why-us-wrapper {
+        padding: 1.5rem 0;
+    }
+    
+    .ve-why-us-header {
+        margin-bottom: 1.5rem;
+    }
+    
+    .ve-benefits-grid {
+        gap: 0.75rem;
+        margin-bottom: 1.5rem;
+    }
+    
+    .ve-benefit-item {
+        padding: 1rem;
+        gap: 0.5rem;
+    }
+    
+    .ve-benefit-icon-wrapper {
+        width: 50px;
+        height: 50px;
+    }
+    
+    .ve-benefit-icon {
+        font-size: 1.5rem;
+    }
+    
+    .ve-benefit-title {
+        font-size: 1rem;
+    }
+    
+    .ve-benefit-description {
+        font-size: 0.85rem;
+    }
+    
+    .ve-stats-grid {
+        padding: 1rem;
+        gap: 0.75rem;
+    }
+    
+    .ve-stat-number {
+        font-size: 1.5rem;
+    }
+    
+    .ve-stat-label {
+        font-size: 0.85rem;
+    }
+    
+    .ve-stat-sublabel {
+        font-size: 0.75rem;
+    }
+    
+    .ve-testimonial-content {
+        padding: 1rem;
+    }
+    
+    .ve-testimonial-content::before {
+        font-size: 2.5rem;
+        top: 0;
+        left: 15px;
+    }
+    
+    .ve-testimonial-quote {
+        font-size: 0.9rem;
+        margin-bottom: 1rem;
+    }
+    
+    .ve-why-us-cta {
+        padding: 1.5rem 0.75rem;
+    }
+    
+    .ve-cta-buttons .ve-cta-primary,
+    .ve-cta-buttons .ve-cta-secondary {
+        max-width: 260px;
+        padding: 0.75rem 1rem;
+        font-size: 0.9rem;
+    }
+}
+
+/* Extra Small Mobile */
+@media (max-width: 400px) {
+    .ve-benefit-item {
+        padding: 0.75rem;
+    }
+    
+    .ve-benefit-icon-wrapper {
+        width: 40px;
+        height: 40px;
+    }
+    
+    .ve-benefit-icon {
+        font-size: 1.25rem;
+    }
+    
+    .ve-benefit-title {
+        font-size: 0.95rem;
+    }
+    
+    .ve-benefit-description {
+        font-size: 0.8rem;
+    }
+    
+    .ve-stats-grid {
+        padding: 0.75rem;
+    }
+    
+    .ve-testimonial-content {
+        padding: 0.75rem;
+    }
+    
+    .ve-why-us-cta {
+        padding: 1rem 0.5rem;
+    }
+    
+    .ve-cta-buttons .ve-cta-primary,
+    .ve-cta-buttons .ve-cta-secondary {
+        max-width: 240px;
+        padding: 0.65rem 0.85rem;
+        font-size: 0.85rem;
+    }
+}

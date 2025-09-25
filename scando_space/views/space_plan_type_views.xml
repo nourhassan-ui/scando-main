@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+
+        <record id="space_plan_type_view_list" model="ir.ui.view">
+            <field name="name">space.plan.type.list</field>
+            <field name="model">space.plan.type</field>
+            <field name="arch" type="xml">
+                <list string="Plan Types" editable="bottom">
+                    <field name="name"/>
+                    <field name="definition"/>
+                </list>
+            </field>
+        </record>
+
+        <record id="space_plan_type_view_search" model="ir.ui.view">
+            <field name="name">space.plan.type.search</field>
+            <field name="model">space.plan.type</field>
+            <field name="arch" type="xml">
+                <search string="Plan Types">
+                    <field name="name"/>
+                    <field name="definition"/>
+                    <filter string="Active" name="active" domain="[('active', '=', True)]"/>
+                    <filter string="Archived" name="inactive" domain="[('active', '=', False)]"/>
+                    <separator/>
+                    <filter string="All" name="all" domain="['|', ('active', '=', True), ('active', '=', False)]"/>
+                    <separator/>
+                    <filter string="In Use" name="in_use" domain="[('plan_ids', '!=', False)]"/>
+                    <filter string="Not Used" name="not_used" domain="[('plan_ids', '=', False)]"/>
+                </search>
+            </field>
+        </record>
+
+        <record id="space_plan_type_action" model="ir.actions.act_window">
+            <field name="name">Plan Types</field>
+            <field name="res_model">space.plan.type</field>
+            <field name="view_mode">list</field>
+            <field name="domain">[('active', '=', True)]</field>
+            <field name="context">{'search_default_active': 1}</field>
+        </record>
+
+        <menuitem id="space_plan_type_menu" name="Plan Types" parent="space_configuration_menu" action="space_plan_type_action" sequence="30"/>
+
+    </data>
+</odoo>

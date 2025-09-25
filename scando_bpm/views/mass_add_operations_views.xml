@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Mass Add Operations Wizard Form View -->
+    <record id="view_mass_add_operations_wizard_form" model="ir.ui.view">
+        <field name="name">mass.add.operations.wizard.form</field>
+        <field name="model">mass.add.operations.wizard</field>
+        <field name="arch" type="xml">
+            <form>
+                <group>
+                    <field name="business_line_id"/>
+                    <field name="operation_ids" 
+                           widget="many2many_tags"
+                           string="Activities"
+                           domain="[('pcf_id', '=', context.get('pcf_id')), ('id', 'not in', context.get('business_line_operations', []))]"
+                           options="{'color_field': 'process_id', 'no_create': True}"/>
+                </group>
+                <footer>
+                    <button name="action_add_operations" string="Add Activities" type="object" class="btn-primary" close="1"/>
+                    <button string="Cancel" class="btn-secondary" special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+</odoo>

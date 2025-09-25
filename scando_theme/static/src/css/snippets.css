@@ -1,0 +1,117 @@
+/* Snippet Editor Styles */
+
+/* Styles for snippet previews in the website builder */
+.s_valor_hero_section.oe_snippet_thumbnail {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 20px;
+    min-height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.s_valor_hero_section.oe_snippet_thumbnail::before {
+    content: "Hero Section";
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.s_valor_services_section.oe_snippet_thumbnail {
+    background: linear-gradient(135deg, #8b5cf6 0%, #c084fc 100%);
+    color: white;
+    padding: 20px;
+    min-height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.s_valor_services_section.oe_snippet_thumbnail::before {
+    content: "Professional Services";
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.s_valor_why_us_section.oe_snippet_thumbnail {
+    background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+    color: white;
+    padding: 20px;
+    min-height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.s_valor_why_us_section.oe_snippet_thumbnail::before {
+    content: "Why Choose Us";
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.s_valor_mission_vision_section.oe_snippet_thumbnail {
+    background: linear-gradient(135deg, #ddd6fe 0%, #1e293b 100%);
+    color: white;
+    padding: 20px;
+    min-height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.s_valor_mission_vision_section.oe_snippet_thumbnail::before {
+    content: "Mission & Vision";
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.s_valor_process_section.oe_snippet_thumbnail {
+    background: linear-gradient(135deg, #ddd6fe 0%, #e9d5ff 100%);
+    color: #7c3aed;
+    padding: 20px;
+    min-height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.s_valor_process_section.oe_snippet_thumbnail::before {
+    content: "Our Process";
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.s_valor_clients_section.oe_snippet_thumbnail {
+    background: linear-gradient(135deg, #ffffff 0%, #f8faff 100%);
+    color: #1e293b;
+    padding: 20px;
+    min-height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border: 2px solid #8b5cf6;
+}
+
+.s_valor_clients_section.oe_snippet_thumbnail::before {
+    content: "Our Clients";
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* General snippet hover effects in editor */
+.oe_snippet_thumbnail {
+    transition: all 0.3s ease;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.oe_snippet_thumbnail:hover {
+    transform: scale(1.02);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}

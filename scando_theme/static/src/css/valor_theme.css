@@ -1,0 +1,24 @@
+/* ===== VALOR THEME - MODULAR CSS ARCHITECTURE ===== */
+
+/* Base Styles */
+@import url('base/variables.css');
+@import url('base/global.css');
+@import url('base/animations.css');
+@import url('base/utilities.css');
+
+/* Layout Styles */
+@import url('layout/containers.css');
+@import url('layout/responsive.css');
+
+/* Component Styles */
+@import url('components/hero.css');
+@import url('components/pathways.css');
+@import url('components/services.css');
+@import url('components/why-us.css');
+@import url('components/mission-vision.css');
+@import url('components/process.css');
+@import url('components/clients.css');
+@import url('components/footer.css');
+
+/* Legacy Compatibility */
+@import url('base/legacy.css');

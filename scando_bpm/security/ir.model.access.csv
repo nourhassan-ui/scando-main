@@ -1,0 +1,14 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_pcf_user,pcf.user,model_pcf,base.group_user,1,1,1,0
+access_pcf_manager,pcf.manager,model_pcf,base.group_system,1,1,1,1
+access_pcf_category_user,pcf.category.user,model_pcf_category,base.group_user,1,1,1,0
+access_pcf_category_manager,pcf.category.manager,model_pcf_category,base.group_system,1,1,1,1
+access_pcf_group_user,pcf.group.user,model_pcf_group,base.group_user,1,1,1,1
+access_pcf_process_user,pcf.process.user,model_pcf_process,base.group_user,1,1,1,1
+access_pcf_activity_user,pcf.activity.user,model_pcf_activity,base.group_user,1,1,1,1
+access_business_line_user,bpm.business.line.user,model_bpm_business_line,base.group_user,1,1,1,1
+access_business_line_operations_user,bpm.business.line.operations.user,model_bpm_business_line_operations,base.group_user,1,1,1,1
+access_enrolled_company_user,bmp.enrolled.company.user,model_bmp_enrolled_company,base.group_user,1,1,1,0
+access_enrolled_company_manager,bmp.enrolled.company.manager,model_bmp_enrolled_company,base.group_system,1,1,1,1
+access_digital_tools_manager,digital.tools.manager,model_bpm_digital_tools,base.group_user,1,1,1,1
+access_mass_add_operations_wizard_user,mass.add.operations.wizard.user,model_mass_add_operations_wizard,base.group_user,1,1,1,1

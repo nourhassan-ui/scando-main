@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+
+        <record id="space_stakeholder_view_form" model="ir.ui.view">
+            <field name="name">space.stakeholder.form</field>
+            <field name="model">space.stakeholder</field>
+            <field name="arch" type="xml">
+                <form string="Stakeholder">
+                    <sheet>
+                        <group>
+                            <field name="space_id"/>
+                            <field name="partner_id"/>
+                            <field name="job_position"/>
+                            <field name="project_role"/>
+                            <field name="email"/>
+                            <field name="phone"/>
+                        </group>
+                    </sheet>
+                    <chatter/>
+                </form>
+            </field>
+        </record>
+
+        <record id="space_stakeholder_view_list" model="ir.ui.view">
+            <field name="name">space.stakeholder.list</field>
+            <field name="model">space.stakeholder</field>
+            <field name="arch" type="xml">
+                <list string="Stakeholders">
+                    <field name="space_id"/>
+                    <field name="partner_id"/>
+                    <field name="job_position"/>
+                    <field name="project_role"/>
+                </list>
+            </field>
+        </record>
+
+        <record id="space_stakeholder_view_search" model="ir.ui.view">
+            <field name="name">space.stakeholder.search</field>
+            <field name="model">space.stakeholder</field>
+            <field name="arch" type="xml">
+                <search string="Stakeholders">
+                    <field name="partner_id"/>
+                    <field name="space_id"/>
+                    <field name="project_role"/>
+                    <field name="job_position"/>
+                    <field name="email"/>
+                    <field name="phone"/>
+                    <filter string="With Email" name="with_email" domain="[('email', '!=', False)]"/>
+                    <filter string="With Phone" name="with_phone" domain="[('phone', '!=', False)]"/>
+                    <separator/>
+                    <group expand="0" string="Group By">
+                        <filter string="Space" name="group_by_space" context="{'group_by': 'space_id'}"/>
+                        <filter string="Project Role" name="group_by_project_role" context="{'group_by': 'project_role'}"/>
+                        <filter string="Job Position" name="group_by_job_position" context="{'group_by': 'job_position'}"/>
+                    </group>
+                </search>
+            </field>
+        </record>
+
+        <record id="space_stakeholder_action" model="ir.actions.act_window">
+            <field name="name">Stakeholders</field>
+            <field name="res_model">space.stakeholder</field>
+            <field name="view_mode">list,form</field>
+        </record>
+
+        <menuitem id="space_stakeholder_menu" name="Stakeholders" parent="space_menu_root" action="space_stakeholder_action" sequence="40"/>
+
+    </data>
+</odoo>
